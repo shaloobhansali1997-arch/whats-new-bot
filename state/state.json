@@ -1,5 +1,478 @@
 {
- "items": {},
+ "items": {
+  "0af43157eb": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Evaluates emotion steering in LLM-based virtual patients for clinical communication training.",
+   "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06575",
+   "why": "Explores precise behavioral control in interactive agent applications."
+  },
+  "0b2eba8cf0": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "Amazon Bedrock AgentCore Gateway unifies multi-service authentication behind a single Model Context Protocol endpoint.",
+   "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+   "topics": [
+    "dev-tools",
+    "agents"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+   "why": "Simplifies secure backend integrations for developers building multi-service AI agents."
+  },
+  "1f3765cf46": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "Practical Ecommerce",
+   "status": "sent",
+   "summary": "Explores how agentic commerce complicates traditional boundaries between user authentication and payment authorization.",
+   "title": "AI Agents Blur Ecommerce Authorization",
+   "topics": [
+    "retail-ai",
+    "payments-logistics",
+    "agents"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
+   "why": "Addresses core structural challenges in retail payment workflows for AI agents."
+  },
+  "2a73172689": {
+   "domain": "ecommerce",
+   "llm_score": 6.5,
+   "source": "Modern Retail",
+   "status": "sent",
+   "summary": "Home Depot plans to open 40-50 new SRS Distribution branches to expand its professional contractor market share.",
+   "title": "New Home Depot CEO Richard McPhail bets big on the $700 billion pro market",
+   "topics": [
+    "marketplaces",
+    "ecommerce-trends"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Retail strategy update for a major home improvement platform."
+  },
+  "34f941cf0a": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Practical Ecommerce",
+   "status": "sent",
+   "summary": "Google Search Console's Generative AI report now includes traffic clicks originating from AI Overviews and AI Mode.",
+   "title": "Track Google AI Traffic to Your Store",
+   "topics": [
+    "search-recsys",
+    "retail-ai"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://www.practicalecommerce.com/track-google-ai-traffic-to-your-store",
+   "why": "Essential for tracking and measuring the direct impact of generative search on ecommerce store traffic."
+  },
+  "4056056750": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces the Adaptation Validity Protocol to test whether bias and toxicity benchmarks remain comparable after language adaptation.",
+   "title": "Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable",
+   "topics": [
+    "research"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06498",
+   "why": "Methodological research on cross-lingual safety evaluation."
+  },
+  "40bcf391c4": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Hugging Face blog post discusses harness adapters for models.",
+   "title": "Harness Adapters for All, Now!",
+   "topics": [
+    "dev-tools",
+    "open-source"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "why": "Too thin on details to provide concrete engineering value."
+  },
+  "41199a7d18": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces OwnPI, a research agent architecture designed to handle end-to-end scientific workflows from questions to manuscripts.",
+   "title": "OwnPI: Your Own Principal Investigator",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06341",
+   "why": "Demonstrates advanced autonomous agent coordination for complex multi-step tasks."
+  },
+  "4ac54195fe": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "sent",
+   "summary": "EasySwitch helps streaming avatars switch between reference subjects for e-commerce ads while keeping backgrounds consistent.",
+   "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+   "topics": [
+    "retail-ai",
+    "multimodal"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://huggingface.co/papers/2612.05000",
+   "why": "Solves practical visual consistency challenges for AI-generated e-commerce advertising avatars."
+  },
+  "4e05c7e476": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "Commonwealth Bank of Australia built an agentic data lineage tool on AWS that answers natural-language queries in seconds.",
+   "title": "How Commonwealth Bank of Australia built agentic data lineage",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "why": "Demonstrates enterprise architecture patterns for production-grade agentic data systems."
+  },
+  "5054b89088": {
+   "domain": "ecommerce",
+   "llm_score": 5.5,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "U.S.-based small businesses selling on Temu are hiring extra warehouse and customer service staff to handle holiday volume.",
+   "title": "Small U.S. Sellers Hire as Holiday Orders Grow on Temu",
+   "topics": [
+    "marketplaces",
+    "ecommerce-trends"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://www.digitalcommerce360.com/2026/12/07/hed-small-u-s-sellers-hire-as-holiday-orders-grow-on-temu/",
+   "why": "Highlights scaling trends for small merchants on cross-border discount marketplaces."
+  },
+  "57f715b733": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Saturday Night Live lampooned a Senate hearing featuring Jensen Huang.",
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "topics": [],
+   "ts": 1796665757.7199414,
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "why": "Cultural satire with no technical or ecommerce substance."
+  },
+  "59c6f2f7c7": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "YouTube is demonetizing fully AI-generated music and launching a likeness detection tool for voice imitators.",
+   "title": "YouTube is demonetizing AI music",
+   "topics": [
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "why": "Platform policy shift addressing generative AI content and copyright."
+  },
+  "5a0e934a84": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "Introduces a diagnostic framework to test whether personalized LLM assistants successfully adapt to implicit preference shifts.",
+   "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06323",
+   "why": "Crucial for long-term user alignment in agentic applications."
+  },
+  "664c1a72d8": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "AWS introduced a multi-tiered caching architecture using Bedrock AgentCore and ElastiCache to accelerate document agent queries.",
+   "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+   "topics": [
+    "dev-tools",
+    "agents"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "why": "Provides practical infrastructure patterns for lowering latency and inference costs in RAG systems."
+  },
+  "7e6dd98f87": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Vibe-coding startup Anything is shutting down its AI app builder and recommending migration to Replit.",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "topics": [
+    "ai-business",
+    "dev-tools"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "why": "Reflects market shifts in AI-powered application development tooling."
+  },
+  "83f1f1c85c": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Analysis of holiday campaigns reveals shifting approaches to creator marketing heading into next year.",
+   "title": "What 2026’s holiday campaigns reveal about the future of creator marketing",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Highlights trends in digital retail marketing channels."
+  },
+  "8627cf47ea": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "MiniMax Sparse Attention 2 optimizes long-context modeling by co-designing sparse attention with GPU hardware constraints.",
+   "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+   "topics": [
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://huggingface.co/papers/2612.07395",
+   "why": "Improves long-context inference speed and efficiency on modern hardware."
+  },
+  "879cadf79f": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes Nomi-Mem, a sparse-dense memory self-organization method inspired by brain architecture to improve long-term associative access for LLM agents.",
+   "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06375",
+   "why": "Improves long-term memory management for production agents."
+  },
+  "8f1c82b2bf": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Datasette Apps allows building custom HTML and JavaScript applications inside Datasette with controlled database query access.",
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "why": "Useful developer tooling update for local data exploration apps."
+  },
+  "9f4d02c551": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Cohere has updated its open-source transcription model and introduced a new nano version with a speech-cleaning mode.",
+   "title": "Cohere updates its open-source transcription model, launches a nano version",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "why": "Provides lightweight, open-source transcription options for voice-enabled developer applications."
+  },
+  "a17e105b2f": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "sent",
+   "summary": "Researchers explore continuous latent reasoning as an alternative to explicit chain-of-thought tokens, identifying representation collapse risks.",
+   "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06444",
+   "why": "Relevant to inference efficiency and architectural changes for LLM reasoning."
+  },
+  "b9b8f94e0c": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "Presents Structured Workflow Optimization (SWO), an evaluation-driven framework for iteratively optimizing AI agent workflows.",
+   "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06334",
+   "why": "Practical framework for debugging and improving complex production agent architectures."
+  },
+  "baa1270d3f": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "sent",
+   "summary": "ORGWorld evaluates AI agents across 56 simulated nine-hour company workdays to test collaborative capabilities.",
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://huggingface.co/papers/2612.04464",
+   "why": "Crucial benchmark for testing complex, multi-step agentic workflows in real organizational environments."
+  },
+  "c8e4942567": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "A collection of UI design 'smells' highlights recurring aesthetic and structural patterns in AI-generated interfaces.",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "why": "Useful awareness for developers building clean, non-generic LLM user interfaces."
+  },
+  "cd4c629de4": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "The NSA is reportedly weighing restrictions on AI-powered cryptography work.",
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "why": "Regulatory and security policy development affecting AI builders."
+  },
+  "ce96d387f3": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Tests LLMs on decision analysis using an influence diagram, finding narrow single-step tasks reliable but end-to-end integration challenging.",
+   "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06327",
+   "why": "Evaluates complex multi-step reasoning boundaries in frontier models."
+  },
+  "ceda3742fa": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes TRACE to benchmark agentic causal estimation from text under covariate and posterior shift.",
+   "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06351",
+   "why": "Advances evaluation standards for causal reasoning in text-based agent tasks."
+  },
+  "d9fc9d8a0d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A new belief-function fusion method structures retrieved facts as a knowledge graph to improve LLM factuality in RAG.",
+   "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06456",
+   "why": "Addresses RAG reliability and evidence evaluation for agentic workflows."
+  },
+  "de9e873ad9": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "The Verge AI",
+   "status": "sent",
+   "summary": "Reports suggest Apple may build a dedicated App Store or bundling strategy for third-party AI agent extensions in Siri.",
+   "title": "Apple could build an App Store for AI agents",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "why": "Major platform move for consumer AI agent distribution and developer ecosystems."
+  },
+  "e6a78c58a5": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study on on-policy distillation shows how out-of-domain prompts improve cross-domain benchmarks while shifting specific student behaviors.",
+   "title": "What Does Cross-Source On-Policy Distillation Transfer?",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06556",
+   "why": "Provides insights into model distillation and training dynamics."
+  },
+  "ffeb3bcfc1": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Examines a 'Rashomon Effect' in medical LLMs where models agree on diagnoses but disagree on supporting evidence maps.",
+   "title": "Same Diagnosis, Different Evidence Maps: A \"Rashomon Effect\" in Clinical Evidence Appraisal",
+   "topics": [
+    "research"
+   ],
+   "ts": 1796665757.7199414,
+   "url": "https://arxiv.org/abs/2612.06563",
+   "why": "Highlights interpretability and evidence reliability gaps in clinical LLMs."
+  }
+ },
  "offset": 282111906,
  "votes": {}
 }
