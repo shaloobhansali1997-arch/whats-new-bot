@@ -30,6 +30,35 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
    "why": "Simplifies secure backend integrations for developers building multi-service AI agents."
   },
+  "1e268d722e": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Presents MeterPrint, a method for black-box LLM version identification via token-usage side channels. It helps clients detect if an endpoint silently substitutes a cheaper model version.",
+   "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://arxiv.org/abs/2612.06667",
+   "why": "Helps developers verify API authenticity and prevent silent model substitution by resellers."
+  },
+  "1ef36927e5": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes BRYCE, a small Bayesian network integrating multimodal clinical modalities through foundation models, compared against MedGemma in oncology decisions.",
+   "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+   "topics": [
+    "research"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://arxiv.org/abs/2612.06564",
+   "why": "Compares LLM agent setups with traditional Bayesian decision models in healthcare."
+  },
   "1f3765cf46": {
    "domain": "ecommerce",
    "llm_score": 8.0,
@@ -45,6 +74,50 @@
    "ts": 1796665757.7199414,
    "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
    "why": "Addresses core structural challenges in retail payment workflows for AI agents."
+  },
+  "20d0291355": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Studies persona-conditioned memory construction for long-term role-playing agents using a new dataset called RoleMemo. It focuses on reasoning over dispersed evidence in long conversations.",
+   "title": "Persona-Conditioned Memory Construction for Long-Term Role-Playing Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://arxiv.org/abs/2612.06745",
+   "why": "Relevant for developing agents with consistent, character-driven long-term memory."
+  },
+  "24f4682613": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "PokéWorld evaluates long-horizon video world models over hours of gameplay using the PokéLogic benchmark.",
+   "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://huggingface.co/papers/2612.07628",
+   "why": "Tests long-horizon memory and state consistency in complex interactive environments."
+  },
+  "2a38e38936": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "U.S. attorney general defends Nvidia on Sunday news shows, stating he does not think they committed crimes.",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "why": "Political commentary unrelated to technical developments or ecommerce."
   },
   "2a73172689": {
    "domain": "ecommerce",
@@ -75,6 +148,38 @@
    "ts": 1796665757.7199414,
    "url": "https://www.practicalecommerce.com/track-google-ai-traffic-to-your-store",
    "why": "Essential for tracking and measuring the direct impact of generative search on ecommerce store traffic."
+  },
+  "3512e873a6": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "An AWS architecture guide demonstrates combining dashboards, datasets, and agents into a single conversation using MCP and AgentCore.",
+   "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+   "topics": [
+    "agents",
+    "search-recsys",
+    "dev-tools"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+   "why": "Shows practical enterprise pattern integration for conversational data interfaces."
+  },
+  "3f1b15fb07": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "The Verge AI",
+   "status": "sent",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing new 'Interoperable Context' standards to connect AI agents across platforms.",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "ai-business"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "why": "Major industry-wide collaboration on agent interoperability standards directly impacts multi-platform agent architecture"
   },
   "4056056750": {
    "domain": "ai",
@@ -222,6 +327,36 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
    "why": "Provides practical infrastructure patterns for lowering latency and inference costs in RAG systems."
   },
+  "6a108e10fd": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "CodeV couples code-driven spatiotemporal proxy generation to improve fine-grained directorial control in video models.",
+   "title": "CodeV: Taming Video Generation via Agentic Coding",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://huggingface.co/papers/2612.07890",
+   "why": "Advanced video generation control architectures for creative and media tech."
+  },
+  "6dc9b97b95": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Presents RednoteMT, a social media translation framework using cultural effectiveness as a shared objective for evaluation and post-training. It combines an Agent Judger for contextual adaptation.",
+   "title": "RednoteMT:Technical Report",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://arxiv.org/abs/2612.06874",
+   "why": "Specialized approach to maintaining cultural tone in social media translation tasks."
+  },
   "7e6dd98f87": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -250,6 +385,21 @@
    "ts": 1796665757.7199414,
    "url": "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Highlights trends in digital retail marketing channels."
+  },
+  "8541d150bc": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes an unlabeled prompt optimization method using multi-agent clustering of execution trajectories. It aims to mitigate task misalignment as LLMs operate more autonomously.",
+   "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://arxiv.org/abs/2612.06387",
+   "why": "Addresses prompt optimization and alignment for autonomous agent workflows."
   },
   "8627cf47ea": {
    "domain": "ai",
@@ -325,6 +475,36 @@
    "url": "https://arxiv.org/abs/2612.06444",
    "why": "Relevant to inference efficiency and architectural changes for LLM reasoning."
   },
+  "a7a049a0ea": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Investigates tandem training using chess as a model system to improve reasoning reliability in LLMs. It addresses inconsistencies between models' reasoning steps and their final answers.",
+   "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://arxiv.org/abs/2612.06546",
+   "why": "Aims to fix reasoning reliability issues in reinforcement learning with verifiable rewards."
+  },
+  "b23b693aad": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes Evolving Belief Memory (EBM) to help continual learning agents carry forward propositions with incomplete evidential support across task boundaries.",
+   "title": "EBM: Evolving Belief Memory for Continual Learning Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://arxiv.org/abs/2612.06712",
+   "why": "Advances long-term memory management for autonomous agents operating in dynamic environments."
+  },
   "b9b8f94e0c": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -354,6 +534,22 @@
    "ts": 1796665757.7199414,
    "url": "https://huggingface.co/papers/2612.04464",
    "why": "Crucial benchmark for testing complex, multi-step agentic workflows in real organizational environments."
+  },
+  "bb7c53c0d7": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "MobileWorld-Safety benchmarks mobile UI agents to evaluate compliance and safety across personal data, payments, and settings.",
+   "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "multimodal"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://huggingface.co/papers/2612.07271",
+   "why": "Provides crucial evaluation frameworks for agents handling sensitive device operations and payments."
   },
   "c8e4942567": {
    "domain": "ai",
@@ -443,6 +639,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
    "why": "Major platform move for consumer AI agent distribution and developer ecosystems."
   },
+  "e370963c9c": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "This paper investigates why standard cross-encoder and LLM rerankers fail on multi-hop RAG queries. It introduces Grounded-Bridge Reranking to better handle evidence chained across passages.",
+   "title": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://arxiv.org/abs/2612.06892",
+   "why": "Directly improves multi-hop RAG retrieval performance for complex applications."
+  },
   "e6a78c58a5": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -457,6 +668,66 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06556",
    "why": "Provides insights into model distillation and training dynamics."
+  },
+  "ec4a295db2": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Analyzes how model selection rules can reverse refusal-removal (abliteration) tool comparisons on Qwen2.5 models. It highlights inconsistencies in how weight-editing tools are evaluated.",
+   "title": "The Selection Rule Can Reverse LLM Abliteration Tool Comparisons: A Case Study of Heretic 1.x and 2.0 on Qwen2.5",
+   "topics": [
+    "open-source",
+    "research"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://arxiv.org/abs/2612.06691",
+   "why": "Niche insight into open-weight model safety un-alignment evaluation methods."
+  },
+  "edd33ae5f1": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS details how to enforce content safety at the Amazon Bedrock AgentCore Gateway using native guardrails.",
+   "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "infra-cost"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+   "why": "Practical gateway-level security tooling for production AI agents."
+  },
+  "f53fbe3f03": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces HARNESS-SHIFT, a procedure for self-evolving LLM agents to revise decision rules under workflow distribution shifts. It saves consensus fallbacks when admissible edits disagree.",
+   "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://arxiv.org/abs/2612.06385",
+   "why": "Crucial for building robust, self-improving agents that handle production environment shifts."
+  },
+  "fb3623615b": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "The CEO of Pangram states that their AI detection tool should not be treated as infallible.",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796669684.2523828,
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "why": "General commentary on AI detection limitations with little technical substance."
   },
   "ffeb3bcfc1": {
    "domain": "ai",
