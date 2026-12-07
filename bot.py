@@ -36,7 +36,7 @@ UA = "Mozilla/5.0 (compatible; personal-news-bot/1.0)"
 IST = ZoneInfo("Asia/Kolkata")
 DOMAINS = ("ai", "ecommerce")
 # Tried in order; first one the key can use wins. Override with the GEMINI_MODEL variable.
-DEFAULT_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+DEFAULT_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.8-flash"]
 
 
 def log(*a):
@@ -137,7 +137,8 @@ def collect(cfg, state, now):
         try:
             items = FETCHERS[f.get("type", "rss")](f)
         except Exception as e:  # one broken source must not stop the run
-            log(f"[warn] {f['name']}: {type(e).__name__}")
+            code = getattr(getattr(e, "response", None), "status_code", "")
+            log(f"[warn] {f['name']}: {type(e).__name__} {code}")
             continue
         kw = f.get("keywords")
         rx = re.compile(r"\b(" + "|".join(map(re.escape, kw)) + r")\b", re.I) if kw else None
@@ -218,7 +219,7 @@ def call_gemini(models, prompt):
             "generationConfig": {"temperature": 0.2, "maxOutputTokens": 8192,
                                  "responseMimeType": "application/json"}}
     for model in models:
-        for attempt in range(2):
+        for attempt in range(3):
             try:
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
@@ -233,13 +234,14 @@ def call_gemini(models, prompt):
                 except (KeyError, IndexError, ValueError):
                     log(f"[warn] gemini {model}: empty/blocked response")
                     return None
-            if r.status_code == 429 and attempt == 0:  # rate limit: wait once, then retry
-                log(f"[warn] gemini {model}: rate-limited, waiting 30s")
-                time.sleep(30)
-                continue
-            if r.status_code == 429:
-                log(f"[warn] gemini {model}: quota exhausted; will retry next run")
-                return None
+            if r.status_code in (429, 500, 502, 503, 504):  # busy / rate-limited: back off, retry
+                if attempt < 2:
+                    wait = (20, 45)[attempt]
+                    log(f"[warn] gemini {model}: HTTP {r.status_code}, retrying in {wait}s")
+                    time.sleep(wait)
+                    continue
+                log(f"[warn] gemini {model}: still HTTP {r.status_code}; trying next model")
+                break
             log(f"[warn] gemini {model}: HTTP {r.status_code}; trying next model")
             break  # 400/403/404 etc: model not usable for this key -> next model
     return None
@@ -453,7 +455,11 @@ def main():
                 cands.append(({**it, "id": iid}, final_score(it, src_b, top_b)))
             chosen = select_digest(cands, s)
             date = datetime.now(IST).strftime("%a %d %b %Y")
-            if not chosen:
+            if not chosen and new and not scored:
+                tg.send(f"⚠️ <b>Digest — {date}</b>\nThe AI scoring service was unavailable, so nothing "
+                        f"could be ranked. {len(new)} items are queued and will be retried automatically "
+                        f"(or re-run the workflow manually).")
+            elif not chosen:
                 tg.send(f"☀️ <b>Digest — {date}</b>\nNothing above your quality bar today.")
             else:
                 tg.send(f"☀️ <b>AI &amp; Ecommerce Digest — {date}</b>\n"
