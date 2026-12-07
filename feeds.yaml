@@ -1,0 +1,77 @@
+# Edit freely. A broken feed is skipped automatically (see the Actions log for "[warn]").
+settings:
+  digest_size: 12            # items in the daily digest
+  min_per_domain: 4          # guarantee at least this many AI and Ecommerce items (if good ones exist)
+  max_per_source: 3          # avoid one site dominating
+  min_digest_score: 5.5      # below this (0-10) never appears in the digest
+  alert_threshold: 9.0       # score needed for an instant 🚨 alert
+  max_item_age_hours: 40     # ignore older items
+  pending_ttl_hours: 40      # unsent items stay eligible for the digest this long
+  max_new_items_per_run: 80  # cost cap per run
+
+topics:
+  - llm-models
+  - agents
+  - research
+  - open-source
+  - infra-cost
+  - multimodal
+  - dev-tools
+  - policy-safety
+  - ai-business
+  - retail-ai
+  - search-recsys
+  - marketplaces
+  - payments-logistics
+  - ecommerce-trends
+
+feeds:
+  # ---- AI / LLM: labs and primary sources
+  - {name: OpenAI News,        url: "https://openai.com/news/rss.xml", max_items: 6}
+  - {name: Google DeepMind,    url: "https://deepmind.google/blog/rss.xml", max_items: 5}
+  - {name: Google AI Blog,     url: "https://blog.google/technology/ai/rss/", max_items: 5}
+  - {name: Hugging Face Blog,  url: "https://huggingface.co/blog/feed.xml", max_items: 6}
+  - {name: NVIDIA Blog,        url: "https://blogs.nvidia.com/feed/", max_items: 4, keywords: [AI, LLM, inference, agent, agents, generative, model]}
+  - {name: AWS ML Blog,        url: "https://aws.amazon.com/blogs/machine-learning/feed/", max_items: 4}
+  - {name: Microsoft AI Blog,  url: "https://blogs.microsoft.com/ai/feed/", max_items: 4}
+
+  # ---- AI / LLM: papers
+  - {name: HF Daily Papers,    type: hf_papers, max_items: 8}
+  - name: arXiv cs.CL
+    url: "https://rss.arxiv.org/rss/cs.CL"
+    max_items: 6
+    keywords: [LLM, LLMs, "language model", "language models", agent, agents, reasoning, RAG, retrieval, "e-commerce", recommendation, benchmark]
+  - name: arXiv cs.AI
+    url: "https://rss.arxiv.org/rss/cs.AI"
+    max_items: 6
+    keywords: [LLM, LLMs, "language model", agent, agents, "e-commerce", recommendation, "foundation model"]
+
+  # ---- AI / LLM: newsletters, blogs, tech press
+  - {name: Simon Willison,     url: "https://simonwillison.net/atom/everything/", max_items: 4}
+  - {name: Import AI,          url: "https://importai.substack.com/feed", max_items: 2}
+  - {name: TechCrunch AI,      url: "https://techcrunch.com/category/artificial-intelligence/feed/", max_items: 6}
+  - {name: VentureBeat AI,     url: "https://venturebeat.com/category/ai/feed/", max_items: 5}
+  - {name: The Verge AI,       url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", max_items: 5}
+  - {name: MIT Tech Review AI, url: "https://www.technologyreview.com/topic/artificial-intelligence/feed", max_items: 4}
+
+  # ---- Community signal (filtered to relevant topics)
+  - name: Hacker News
+    type: hn
+    min_points: 80
+    max_items: 8
+    keywords: [AI, LLM, LLMs, GPT, Claude, Gemini, OpenAI, Anthropic, agent, agents, model, models, ecommerce, "e-commerce", Shopify, Amazon, retail, checkout]
+  - {name: r/MachineLearning,  url: "https://www.reddit.com/r/MachineLearning/top/.rss?t=day", max_items: 4}
+  - {name: r/LocalLLaMA,       url: "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day", max_items: 4}
+  - {name: r/ecommerce,        url: "https://www.reddit.com/r/ecommerce/top/.rss?t=day", max_items: 3}
+
+  # ---- Ecommerce / retail
+  - {name: Modern Retail,         url: "https://www.modernretail.co/feed/", max_items: 6}
+  - {name: Retail Dive,           url: "https://www.retaildive.com/feeds/news/", max_items: 6}
+  - {name: Digital Commerce 360,  url: "https://www.digitalcommerce360.com/feed/", max_items: 6}
+  - {name: Practical Ecommerce,   url: "https://www.practicalecommerce.com/feed", max_items: 4}
+  - {name: TechCrunch Commerce,   url: "https://techcrunch.com/tag/e-commerce/feed/", max_items: 4}
+
+  # ---- Engineering blogs (ecommerce-scale AI/infra)
+  - {name: Netflix Tech Blog,  url: "https://netflixtechblog.com/feed", max_items: 3}
+  - {name: Cloudflare Blog,    url: "https://blog.cloudflare.com/rss/", max_items: 3, keywords: [AI, LLM, agent, agents, inference]}
+  - {name: Amazon Science,     url: "https://www.amazon.science/index.rss", max_items: 3}
