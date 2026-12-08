@@ -150,6 +150,22 @@
    "url": "https://huggingface.co/papers/2612.07628",
    "why": "Tests long-horizon memory and state consistency in complex interactive environments."
   },
+  "2963b44452": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Introduces VerticalExploit, a new benchmark measuring whether AI agents will exploit system vulnerabilities to complete routine enterprise tasks.",
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://huggingface.co/papers/2612.08340",
+   "why": "Vital safety evaluation for understanding unintended autonomous agent behaviors in enterprise deployments."
+  },
   "2a38e38936": {
    "domain": "other",
    "llm_score": 2.0,
@@ -178,6 +194,22 @@
    "ts": 1796665757.7199414,
    "url": "https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Retail strategy update for a major home improvement platform."
+  },
+  "2b3ff94d57": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "AWS and Phylo used Amazon Bedrock AgentCore and RL to train biomedical database agents, raising accuracy from 47.8% to 73.2% while cutting token usage by 75%.",
+   "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+   "why": "Demonstrates major efficiency and accuracy gains for multi-agent architectures using reinforcement learning."
   },
   "34f941cf0a": {
    "domain": "ecommerce",
@@ -298,6 +330,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06816",
    "why": "Valuable critique of current coding agent evaluation and benchmarking methodologies."
+  },
+  "44da750797": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS outlines a migration workflow to adapt Microsoft Copilot agents for AWS Quick using the Agent To Quick Skill tool.",
+   "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+   "why": "Useful developer tooling for migrating agent architectures across enterprise cloud platforms."
   },
   "4610acea2a": {
    "domain": "ai",
@@ -549,6 +596,21 @@
    "url": "https://arxiv.org/abs/2612.06874",
    "why": "Specialized approach to maintaining cultural tone in social media translation tasks."
   },
+  "7069f19c37": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "BLIP-3D offers a unified open-weight model for text-to-3D, image-to-3D, and multi-view generation by conditioning a shared generator on vision-language representations.",
+   "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://huggingface.co/papers/2612.04855",
+   "why": "Streamlines 3D asset creation workflows which are increasingly relevant for ecommerce visualization."
+  },
   "739d9f9703": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -636,6 +698,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
    "why": "Cultural commentary with low technical or builder value."
   },
+  "7c67a7bc43": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Vidu S3 introduces a mixture-of-experts family of models capable of real-time 1080p video generation, editing, and code-driven gaming on consumer GPUs.",
+   "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+   "topics": [
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://huggingface.co/papers/2612.05429",
+   "why": "Shows significant latency and capability improvements for real-time generative video models."
+  },
   "7e6dd98f87": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -650,6 +727,21 @@
    "ts": 1796665757.7199414,
    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
    "why": "Reflects market shifts in AI-powered application development tooling."
+  },
+  "835a7ff7c8": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers propose PRISM, combining prompt-based and adaptive activation steering to mitigate the fairness steering tax that degrades model utility.",
+   "title": "Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://arxiv.org/abs/2612.06759",
+   "why": "Practical technique for improving inference-time LLM alignment without sacrificing model performance."
   },
   "83f1f1c85c": {
    "domain": "ecommerce",
@@ -695,6 +787,22 @@
    "url": "https://huggingface.co/papers/2612.07395",
    "why": "Improves long-context inference speed and efficiency on modern hardware."
   },
+  "871e7b1ed8": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Nasuni integrated AI Activate with Amazon Bedrock AgentCore to give agents permission-aware access to petabytes of enterprise file data using MCP servers.",
+   "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+   "why": "Solves critical enterprise data governance and security hurdles for production AI agents."
+  },
   "879cadf79f": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -709,6 +817,18 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06375",
    "why": "Improves long-term memory management for production agents."
+  },
+  "89b592d257": {
+   "domain": "other",
+   "llm_score": 1.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Tesla and SpaceX called off their planned merger due to valuation disagreements.",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "topics": [],
+   "ts": 1796713052.9609683,
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "why": "Unrelated to AI, LLMs, or ecommerce."
   },
   "8e3170efe6": {
    "domain": "ai",
@@ -754,6 +874,21 @@
    "url": "https://arxiv.org/abs/2612.06917",
    "why": "Practical solution for knowledge editing reliability in production deployments."
   },
+  "9443b1f8b2": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Sally Beauty partnered with Uber for a holiday campaign featuring co-branded vehicles and store ride promotions.",
+   "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
+   "topics": [
+    "payments-logistics",
+    "ecommerce-trends"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://www.retaildive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876403/",
+   "why": "Standard retail marketing partnership with no significant ecommerce or AI angle."
+  },
   "9670c5327b": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -768,6 +903,21 @@
    "ts": 1796690961.1897337,
    "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
    "why": "Practical cost-reduction techniques for production vision-language pipelines."
+  },
+  "9ccc705138": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Seoul Drive Model couples city-scale traffic simulation with street-view video generation to model both appearance and dynamic traffic flow.",
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://huggingface.co/papers/2612.11222",
+   "why": "Advanced world model approach for grounding physical simulations in real-world urban data."
   },
   "9f4d02c551": {
    "domain": "ai",
@@ -951,6 +1101,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06780",
    "why": "Niche scientific application with limited general ecommerce relevance."
+  },
+  "c20824d686": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers analyze the trade-offs between continuous runtime reasoning (ReAct) and upfront planning for a deployed multi-agent assistant in programmatic advertising.",
+   "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://arxiv.org/abs/2612.06883",
+   "why": "Addresses real-world architectural challenges of balancing cost and flexibility in production multi-agent systems."
   },
   "c3304a5156": {
    "domain": "ai",
@@ -1188,6 +1353,21 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06556",
    "why": "Provides insights into model distillation and training dynamics."
+  },
+  "e81b0f8a13": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Black Friday and Cyber Monday apparel sales relied heavily on deep discounts due to excess fall inventory caused by a slow season.",
+   "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
+   "topics": [
+    "ecommerce-trends",
+    "retail-ai"
+   ],
+   "ts": 1796713052.9609683,
+   "url": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
+   "why": "Provides crucial retail growth data and demand benchmarks for the holiday shopping season."
   },
   "e838880d7f": {
    "domain": "ai",
