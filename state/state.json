@@ -1,5 +1,35 @@
 {
  "items": {
+  "007e03f65a": {
+   "domain": "ai",
+   "llm_score": 3.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "A local AWS user group hosted a hands-on workshop focused on building agents, workflows, and schedules.",
+   "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+   "why": "Community event recap lacking novel architectural insights or practical breakthroughs."
+  },
+  "09ad38f391": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Ouroboros is a framework that uses three distinct agents to manage, write, revise, and retire tools, skills, and memories.",
+   "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://arxiv.org/abs/2612.08291",
+   "why": "Addresses agent memory and skill asset lifecycle management for production systems."
+  },
   "0af43157eb": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -29,6 +59,21 @@
    "ts": 1796665757.7199414,
    "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
    "why": "Simplifies secure backend integrations for developers building multi-service AI agents."
+  },
+  "0d0d957bf3": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Inco AI raised $45 million to use AI agents to optimize and speed up AI inference costs.",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "topics": [
+    "infra-cost",
+    "ai-business"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "why": "Addresses high inference infrastructure costs using agentic acceleration."
   },
   "0e506c819b": {
    "domain": "ai",
@@ -180,6 +225,20 @@
    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
    "why": "Political commentary unrelated to technical developments or ecommerce."
   },
+  "2a6aa98b1d": {
+   "domain": "ecommerce",
+   "llm_score": 3.5,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "An analysis explores the permitting and utility capacity challenges retailers face when installing EV chargers.",
+   "title": "The permitting maze behind EV charging rollouts: What retailers need to know before breaking ground",
+   "topics": [
+    "payments-logistics"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://www.retaildive.com/spons/the-permitting-maze-behind-ev-charging-rollouts-what-retailers-need-to-kno/874159/",
+   "why": "Physical retail infrastructure and permitting details fall outside core AI and ecommerce tech."
+  },
   "2a73172689": {
    "domain": "ecommerce",
    "llm_score": 6.5,
@@ -210,6 +269,20 @@
    "ts": 1796713052.9609683,
    "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
    "why": "Demonstrates major efficiency and accuracy gains for multi-agent architectures using reinforcement learning."
+  },
+  "325140267a": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Grove Collaborative faces a potential NYSE delisting due to declining sales and failing the minimum trading price requirement.",
+   "title": "Grove Collaborative at risk of NYSE delisting, again",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://www.retaildive.com/news/grove-collaborative-risk-delisting-nyse-notice/876552/",
+   "why": "Financial distress of a single small e-commerce brand carries little broader relevance."
   },
   "34f941cf0a": {
    "domain": "ecommerce",
@@ -242,6 +315,22 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
    "why": "Shows practical enterprise pattern integration for conversational data interfaces."
   },
+  "3c635c6b1a": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study evaluating coding agent optimizers finds that simple prompt rewriting often beats complex agentic search over skill edits.",
+   "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://arxiv.org/abs/2612.08318",
+   "why": "Practical insight for builders optimizing coding agent performance and workflows."
+  },
   "3ca74cf96b": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -255,6 +344,21 @@
    "ts": 1796704435.7626834,
    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
    "why": "Provides administrative control over LLM usage within Datasette deployments."
+  },
+  "3d4a1f5ce8": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "This post advocates prioritizing the surrounding system, data, and tools before training custom foundation models.",
+   "title": "Foundation first: an agentic approach to foundation model development",
+   "topics": [
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+   "why": "Practical engineering strategy for deploying agentic systems and evaluating model necessity."
   },
   "3f1b15fb07": {
    "domain": "ai",
@@ -405,6 +509,36 @@
    "ts": 1796665757.7199414,
    "url": "https://huggingface.co/papers/2612.05000",
    "why": "Solves practical visual consistency challenges for AI-generated e-commerce advertising avatars."
+  },
+  "4ae5e03d43": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Research analyzes the trade-offs between exposing tools directly to client agent LLMs versus wrapping them in an inner agent (Agent-as-a-Tool).",
+   "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://arxiv.org/abs/2612.08227",
+   "why": "Informs architectural decisions for multi-agent tool use and token efficiency."
+  },
+  "4bb387ccff": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "TraceGate provides a local-first trace substrate and layered evaluation protocol for normalizing runtimes across heterogeneous local agents.",
+   "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://arxiv.org/abs/2612.08011",
+   "why": "Crucial infrastructure for debugging and evaluating local agent execution paths."
   },
   "4cce778329": {
    "domain": "ecommerce",
@@ -830,6 +964,22 @@
    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
    "why": "Unrelated to AI, LLMs, or ecommerce."
   },
+  "89e57fcc67": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS details the architecture of an agentic OS using a deterministic coordinator, isolated workers, and durable event-log sessions, while open-sourcing related code.",
+   "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+   "topics": [
+    "agents",
+    "infra-cost",
+    "open-source"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+   "why": "Important architectural patterns for running reliable, long-running production AI agents."
+  },
   "8e3170efe6": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -1160,6 +1310,21 @@
    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
    "why": "Useful awareness for developers building clean, non-generic LLM user interfaces."
   },
+  "c98b6d0aad": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "A new architectural sample on Amazon Bedrock centralizes authentication, IAM policies, and per-user quotas for multiple foundation models.",
+   "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+   "topics": [
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+   "why": "Useful pattern for platform and IT teams governing multi-model enterprise LLM deployments."
+  },
   "cd4c629de4": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -1249,6 +1414,18 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
    "why": "Streamlines infrastructure management for machine learning builders."
   },
+  "d4327896f5": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News discussion debates whether traditional AI skill is becoming irrelevant.",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "topics": [],
+   "ts": 1796734714.903192,
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "why": "Speculative forum discussion without primary research or technical substance."
+  },
   "d9fc9d8a0d": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1278,6 +1455,20 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06943",
    "why": "Crucial for persistent memory reliability in autonomous agents."
+  },
+  "dde32f4c69": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "OpenAI is seeking to dismiss lawsuits related to a school shooting, while a judge refused to seal chat logs.",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "why": "Legal and liability news with limited direct impact on AI builders or ecommerce tech."
   },
   "de9e873ad9": {
    "domain": "ai",
@@ -1446,6 +1637,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
    "why": "Practical gateway-level security tooling for production AI agents."
   },
+  "edff56ef65": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Prompt2adapter converts task descriptions and examples into active LoRAs for served LLMs, aiming to bridge small model reasoning and system efficiency.",
+   "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+   "topics": [
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://arxiv.org/abs/2612.08325",
+   "why": "Provides a developer tool to optimize model serving performance for specific tasks."
+  },
   "efa09eb4f9": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -1506,6 +1712,20 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06726",
    "why": "Important evaluation framework for advanced agentic self-improvement and weight modification."
+  },
+  "f83139c333": {
+   "domain": "ecommerce",
+   "llm_score": 4.5,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Unseasonably warm weather in October negatively impacted Q3 cold-weather apparel sales and forced discounting.",
+   "title": "Unseasonably warm weather hurt Q3 sales — was it preventable?",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1796734714.903192,
+   "url": "https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Macro retail operational challenge, but lacks any technological or AI angle."
   },
   "fb3623615b": {
    "domain": "ai",
