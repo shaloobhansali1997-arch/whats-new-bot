@@ -90,6 +90,21 @@
    "url": "https://arxiv.org/abs/2612.06745",
    "why": "Relevant for developing agents with consistent, character-driven long-term memory."
   },
+  "2343c14ddc": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Instinct and DoorDash are partnering to enable agent-led food delivery orders.",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "topics": [
+    "agents",
+    "retail-ai"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "why": "Brings agentic commerce closer to consumer food delivery automation."
+  },
   "24f4682613": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -225,6 +240,35 @@
    "url": "https://arxiv.org/abs/2612.06341",
    "why": "Demonstrates advanced autonomous agent coordination for complex multi-step tasks."
   },
+  "443182d92e": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "The paper shows step-limit leaderboards can misrank coding agents because completion-only scoring ignores valid code left behind at timeout.",
+   "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+   "topics": [
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06816",
+   "why": "Valuable critique of current coding agent evaluation and benchmarking methodologies."
+  },
+  "4a5c1bceea": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "An AI writer generating million-token texts shows that models can reproduce long-range statistical patterns of book-scale human writing.",
+   "title": "Natural in form, artificial in meaning: AI writing at book scale",
+   "topics": [
+    "research"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06971",
+   "why": "Interesting long-context evaluation, but limited immediate builder application."
+  },
   "4ac54195fe": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -239,6 +283,21 @@
    "ts": 1796665757.7199414,
    "url": "https://huggingface.co/papers/2612.05000",
    "why": "Solves practical visual consistency challenges for AI-generated e-commerce advertising avatars."
+  },
+  "4cce778329": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "Ikea rolled out Made4net omnichannel fulfillment software across 25 stores in 10 countries to turn them into mini fulfillment centers.",
+   "title": "Ikea expands stores’ roles in fulfillment with Made4net software rollout",
+   "topics": [
+    "payments-logistics",
+    "ecommerce-trends"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://www.digitalcommerce360.com/2026/12/07/ikea-expands-stores-roles-in-fulfillment-with-made4net-software-rollout/",
+   "why": "Major supply chain and logistics tech upgrades optimize store-based retail fulfillment."
   },
   "4e05c7e476": {
    "domain": "ai",
@@ -269,6 +328,20 @@
    "ts": 1796665757.7199414,
    "url": "https://www.digitalcommerce360.com/2026/12/07/hed-small-u-s-sellers-hire-as-holiday-orders-grow-on-temu/",
    "why": "Highlights scaling trends for small merchants on cross-border discount marketplaces."
+  },
+  "575b485e5a": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "The paper explores Procrustes-aligned embeddings to initialize new LLM pretraining using parameters from existing models.",
+   "title": "Embedding Initialization from Pre-trained Language Models: Procrustes-Aligned Embeddings for Improved Training",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06578",
+   "why": "Useful infrastructure optimization for reducing large language model training costs."
   },
   "57f715b733": {
    "domain": "other",
@@ -311,6 +384,20 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06323",
    "why": "Crucial for long-term user alignment in agentic applications."
+  },
+  "5a3da60e49": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Import AI",
+   "status": "pending",
+   "summary": "This update covers semi-autonomous AI research, a cell LLM from Google, and general AI commentary.",
+   "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+   "why": "Too high-level and lacks actionable technical or ecommerce details."
   },
   "664c1a72d8": {
    "domain": "ai",
@@ -356,6 +443,77 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06874",
    "why": "Specialized approach to maintaining cultural tone in social media translation tasks."
+  },
+  "768d5fffc4": {
+   "domain": "other",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "QIZ Security has raised a $19M Series A funding round focused on encryption improvements.",
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "topics": [],
+   "ts": 1796690961.1897337,
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "why": "General security funding announcement without direct AI or ecommerce focus."
+  },
+  "779e4d3c7e": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "OpenAI chief scientist Jakub Pachocki warns that unchecked AI development risks triggering a dangerous industry arms race.",
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "why": "Key regulatory and safety perspective from a major AI lab leader."
+  },
+  "7888d4b7c5": {
+   "domain": "ecommerce",
+   "llm_score": 9.0,
+   "source": "Digital Commerce 360",
+   "status": "sent",
+   "summary": "Home Depot is expanding its Material List Builder AI tool with new tasks designed for Pro customers.",
+   "title": "Home Depot rolls out out new features to its Material List Builder AI tool",
+   "topics": [
+    "retail-ai",
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://www.digitalcommerce360.com/2026/12/07/home-depot-material-list-builder-ai-features/",
+   "why": "Demonstrates successful, high-value AI feature expansion for B2B/Pro retail ecommerce."
+  },
+  "7918dc0a6e": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A new 600-scenario benchmark evaluates how effectively LLM agents manage memory control operations like deletion and isolation across tasks.",
+   "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06827",
+   "why": "Directly relevant to building reliable, stateful agentic systems."
+  },
+  "7afd873653": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Public backlash against AI-generated assets in entertainment is fueling widespread consumer paranoia and studio opaqueness.",
+   "title": "Welcome to the age of AI paranoia",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "why": "Cultural commentary with low technical or builder value."
   },
   "7e6dd98f87": {
    "domain": "ai",
@@ -445,6 +603,36 @@
    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
    "why": "Useful developer tooling update for local data exploration apps."
   },
+  "937fd07d86": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "RSR-Edit uses stage-specific refinement to prevent LLMs from reverting to outdated facts when prompted with conflicting contexts.",
+   "title": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06917",
+   "why": "Practical solution for knowledge editing reliability in production deployments."
+  },
+  "9670c5327b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS outlines prompt engineering and multi-judge evaluation strategies to reduce image summarization inference costs.",
+   "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+   "why": "Practical cost-reduction techniques for production vision-language pipelines."
+  },
   "9f4d02c551": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -489,6 +677,21 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06546",
    "why": "Aims to fix reasoning reliability issues in reinforcement learning with verifiable rewards."
+  },
+  "b0d6f245ce": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "WHISPER is a new backdoor attack vector that compromises LLMs through hidden token distributions during public distribution.",
+   "title": "Whispers of the One Ring: Backdooring LLMs through Hidden Token Distributions",
+   "topics": [
+    "policy-safety",
+    "open-source"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.07057",
+   "why": "Important security consideration for teams adopting open-source or third-party models."
   },
   "b23b693aad": {
    "domain": "ai",
@@ -551,6 +754,49 @@
    "url": "https://huggingface.co/papers/2612.07271",
    "why": "Provides crucial evaluation frameworks for agents handling sensitive device operations and payments."
   },
+  "c0a2f834c4": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "MSA-Evolver reformulates protein conformation prediction as a combinatorial search problem in multiple sequence alignment space.",
+   "title": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
+   "topics": [
+    "research"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06780",
+   "why": "Niche scientific application with limited general ecommerce relevance."
+  },
+  "c3304a5156": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "CoEvo-RSI introduces a recursive self-improvement framework that updates both foundation models and execution harnesses iteratively.",
+   "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06756",
+   "why": "Addresses coordination mismatches in long-horizon agent architectures."
+  },
+  "c6af3db0a2": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Retailers should anticipate middle-income households tightening budgets by 2027 due to rising living costs.",
+   "title": "Consumer spending beyond the holidays",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://www.retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997/",
+   "why": "Relevant macro retail data for medium-term strategic planning."
+  },
   "c8e4942567": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -578,6 +824,21 @@
    "ts": 1796665757.7199414,
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "why": "Regulatory and security policy development affecting AI builders."
+  },
+  "cd7295f4a8": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers introduce FT-GRPO to fix repetition collapse in vision-language models by using visual-attention-based probes in rewards.",
+   "title": "Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06666",
+   "why": "Directly addresses failure modes in reasoning multimodal models."
   },
   "ce96d387f3": {
    "domain": "ai",
@@ -609,6 +870,21 @@
    "url": "https://arxiv.org/abs/2612.06351",
    "why": "Advances evaluation standards for causal reasoning in text-based agent tasks."
   },
+  "d081aecc0d": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Amazon SageMaker HyperPod integrated training job submission, deployment, and observability into SageMaker Studio.",
+   "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "why": "Streamlines infrastructure management for machine learning builders."
+  },
   "d9fc9d8a0d": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -623,6 +899,21 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06456",
    "why": "Addresses RAG reliability and evidence evaluation for agentic workflows."
+  },
+  "da9f703521": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "DoubtMem introduces operation-level faithfulness rewards to prevent hallucinated entries in multi-session LLM agent memory pipelines.",
+   "title": "DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06943",
+   "why": "Crucial for persistent memory reliability in autonomous agents."
   },
   "de9e873ad9": {
    "domain": "ai",
@@ -669,6 +960,37 @@
    "url": "https://arxiv.org/abs/2612.06556",
    "why": "Provides insights into model distillation and training dynamics."
   },
+  "ebacc5aff5": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Cohere released the Apache 2.0-licensed Transcribe 2 speech-to-text models in full and nano sizes.",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "topics": [
+    "llm-models",
+    "open-source",
+    "multimodal"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "why": "New open-source speech models offer flexible audio integration options for developers."
+  },
+  "ec0e6e4af4": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Discovery Net proposes a peer-to-peer research graph for independent AI agents to collaborate on incremental scientific problems.",
+   "title": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06715",
+   "why": "Relevant architectural pattern for multi-agent collaborative workflows."
+  },
   "ec4a295db2": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -700,6 +1022,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
    "why": "Practical gateway-level security tooling for production AI agents."
   },
+  "efa09eb4f9": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Reports indicate DeepSeek utilized technology tied to a secret Nvidia-Beijing deal to train a frontier LLM.",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "why": "Highlights geopolitical and regulatory complexities in frontier AI hardware access."
+  },
   "f53fbe3f03": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -714,6 +1051,22 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06385",
    "why": "Crucial for building robust, self-improving agents that handle production environment shifts."
+  },
+  "f60b9bf801": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "AWE-bench evaluates how reliably LLM agents can directly edit other language model weights through sandboxed execution.",
+   "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+   "topics": [
+    "agents",
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1796690961.1897337,
+   "url": "https://arxiv.org/abs/2612.06726",
+   "why": "Important evaluation framework for advanced agentic self-improvement and weight modification."
   },
   "fb3623615b": {
    "domain": "ai",
