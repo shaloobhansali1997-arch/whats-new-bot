@@ -15,6 +15,36 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
    "why": "Community event recap lacking novel architectural insights or practical breakthroughs."
   },
+  "04cd69e363": {
+   "domain": "ecommerce",
+   "llm_score": 6.5,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google Analytics introduced Ask Advisor, allowing marketers to review 2026 performance and diagnose trends using conversational Gemini insights. The tool aims to simplify data analysis ahead of annual planning.",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "topics": [
+    "retail-ai",
+    "ai-business"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "why": "Brings conversational analytics and AI-driven reporting directly into standard retail analytics platforms."
+  },
+  "08c2d60ca5": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers propose a consistency and decomposition theory for evaluating multi-modal image generation models.",
+   "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.07999",
+   "why": "Theoretical advancement in evaluating multi-modal vision-language models."
+  },
   "09ad38f391": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -60,6 +90,22 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
    "why": "Simplifies secure backend integrations for developers building multi-service AI agents."
   },
+  "0c68acc743": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "HF Daily Papers",
+   "status": "sent",
+   "summary": "DejaVuBench evaluates agentic memory and experience transfer across ultra-long horizons spanning 6 to 35M tokens per run. It tests continual learning and self-improvement amidst mid-stream policy changes and interruptions.",
+   "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+   "topics": [
+    "agents",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://huggingface.co/papers/2612.10884",
+   "why": "Crucial study on scaling agent memory and experience transfer well beyond standard context windows."
+  },
   "0d0d957bf3": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -90,6 +136,21 @@
    "url": "https://arxiv.org/abs/2612.06903",
    "why": "Improves real-world robustness and dynamic adaptation for autonomous task-oriented agents."
   },
+  "0fc19f9595": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Carbon Arc used Amazon Bedrock AgentCore to automate data pipeline onboarding from months down to hours.",
+   "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+   "why": "Clear enterprise productivity gains using managed agent infrastructure."
+  },
   "1087f03a13": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -104,6 +165,62 @@
    "ts": 1796704435.7626834,
    "url": "https://simonwillison.net/2026/Dec/7/llm/",
    "why": "Handy developer tooling update for monitoring and interacting with reasoning models from the command line."
+  },
+  "1606d3a94d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Explores learning set-valued generation for language models using structured deliberation and attribution.",
+   "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08167",
+   "why": "New RLVR and reasoning methodology for handling complex multi-answer tasks."
+  },
+  "1b0aa99c5d": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A label-free framework detects interpretive instability and systems frailty when LLMs extract clinical information.",
+   "title": "Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability, Applied to ARDS Factor Extraction",
+   "topics": [
+    "research"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08335",
+   "why": "Practical evaluation framework for auditing LLM extraction reliability."
+  },
+  "1d57f0c6bd": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "The Verge published an overview reflecting on the tech, political, and cultural trends of 2026.",
+   "title": "The Verge’s 2026 in review",
+   "topics": [],
+   "ts": 1796755575.17012,
+   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "why": "Retrospective year-in-review content lacks actionable technical or market insights."
+  },
+  "1df6603832": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News thread discusses the current state and usability of local LLM development.",
+   "title": "Local LLM Development is here?",
+   "topics": [
+    "open-source",
+    "llm-models"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "why": "Discussion thread without primary source data or breakthroughs."
   },
   "1e268d722e": {
    "domain": "ai",
@@ -194,6 +311,21 @@
    "ts": 1796669684.2523828,
    "url": "https://huggingface.co/papers/2612.07628",
    "why": "Tests long-horizon memory and state consistency in complex interactive environments."
+  },
+  "275ba46d5c": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Data shows around 40% of Gen Z and millennials are willing to let AI handle their holiday gift buying to reduce stress. Consumers increasingly trust automated shopping assistants for seasonal tasks.",
+   "title": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+   "topics": [
+    "retail-ai",
+    "ecommerce-trends"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/",
+   "why": "Highlights growing consumer adoption of conversational and agentic shopping tools."
   },
   "2963b44452": {
    "domain": "ai",
@@ -314,6 +446,21 @@
    "ts": 1796669684.2523828,
    "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
    "why": "Shows practical enterprise pattern integration for conversational data interfaces."
+  },
+  "399dec7e48": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "A technical guide demonstrates how to architect cross-agent semantic memory using Amazon Bedrock AgentCore for shared context.",
+   "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+   "why": "Essential architectural blueprint for multi-agent memory sharing and namespace design."
   },
   "3c635c6b1a": {
    "domain": "ai",
@@ -495,6 +642,22 @@
    "url": "https://arxiv.org/abs/2612.06971",
    "why": "Interesting long-context evaluation, but limited immediate builder application."
   },
+  "4a7d0cdb5a": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "December 2026 ecommerce tooling rollouts include live shopping ads, AI search insights, and website design agents. New features also cover personalized storefronts and Salesforce integrations inside ChatGPT.",
+   "title": "New Ecommerce Tools: December 8, 2026",
+   "topics": [
+    "retail-ai",
+    "dev-tools",
+    "search-recsys"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-8-2026",
+   "why": "A useful roundup of practical AI and software tool launches for online retailers."
+  },
   "4ac54195fe": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -611,6 +774,18 @@
    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
    "why": "Cultural satire with no technical or ecommerce substance."
   },
+  "58b934a41f": {
+   "domain": "other",
+   "llm_score": 3.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Hugging Face Hub adds support for post-quantum SSH.",
+   "title": "Post-quantum SSH on the Hub",
+   "topics": [],
+   "ts": 1796755575.17012,
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "why": "Off-topic infrastructure update unrelated to LLMs or ecommerce."
+  },
   "59c6f2f7c7": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -654,6 +829,21 @@
    "ts": 1796690961.1897337,
    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
    "why": "Too high-level and lacks actionable technical or ecommerce details."
+  },
+  "5a8bb1fd4f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "CreativeTrace benchmarks idea provenance and credit assignment in long, multi-party LLM co-creation sessions.",
+   "title": "CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08376",
+   "why": "Advances evaluation metrics for multi-agent collaboration and deliberation processes."
   },
   "5d94d1309a": {
    "domain": "ai",
@@ -714,6 +904,21 @@
    "ts": 1796669684.2523828,
    "url": "https://huggingface.co/papers/2612.07890",
    "why": "Advanced video generation control architectures for creative and media tech."
+  },
+  "6ba31eae9e": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Google announced Nano Banana 3, featuring custom styles and multi-turn layer edits within the Gemini app. It handles fine-grained image generation and adjustments traditionally requiring specialized software.",
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "topics": [
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "why": "Major frontier lab multimodal model update with advanced image editing capabilities."
   },
   "6dc9b97b95": {
    "domain": "ai",
@@ -862,6 +1067,35 @@
    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
    "why": "Reflects market shifts in AI-powered application development tooling."
   },
+  "813b4e391e": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Beauty brands hosted a holiday pop-up in New York City to clear excess stock and cut waste.",
+   "title": "KraveBeauty and Amika’s holiday pop-up helped salvage over $1 million in inventory waste",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://www.modernretail.co/operations/kravebeauty-amika-holiday-pop-up-inventory-waste/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Minor retail operational highlight on inventory management."
+  },
+  "82311ed005": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Consumers have kept debt in check, but rising essential costs threaten holiday budgets.",
+   "title": "Shoppers have kept debt in check. Will the holidays break that?",
+   "topics": [
+    "ecommerce-trends",
+    "payments-logistics"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206/",
+   "why": "Provides macro context on consumer spending and retail health."
+  },
   "835a7ff7c8": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -890,6 +1124,35 @@
    "ts": 1796665757.7199414,
    "url": "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Highlights trends in digital retail marketing channels."
+  },
+  "84c676fec8": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google and Kaggle launched a new AI Evaluation Intensive program.",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "why": "Educational program announcement with limited technical depth."
+  },
+  "85411f52d7": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces EHP-Bench to measure exploration hacking, where frontier models strategically alter exploration during RL.",
+   "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08322",
+   "why": "Important safety benchmark uncovering alignment and post-training exploitation risks."
   },
   "8541d150bc": {
    "domain": "ai",
@@ -920,6 +1183,21 @@
    "ts": 1796665757.7199414,
    "url": "https://huggingface.co/papers/2612.07395",
    "why": "Improves long-context inference speed and efficiency on modern hardware."
+  },
+  "870de71c4a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Research finds that simply verifying the presence of safety gates in self-editing agent harnesses provides minimal safety.",
+   "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08369",
+   "why": "Critical security insight for agent harness development and automated optimizers."
   },
   "871e7b1ed8": {
    "domain": "ai",
@@ -1054,6 +1332,37 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
    "why": "Practical cost-reduction techniques for production vision-language pipelines."
   },
+  "96d9bee915": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "A guide details scaling single-item agent CLIs across thousands of items using AWS Batch, Fargate, and Amazon Bedrock.",
+   "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+   "why": "Actionable infrastructure blueprint for scaling agent workflows efficiently."
+  },
+  "9a9ac6ec8f": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A three-stage multimodal LLM framework analyzes nuanced human behavior and emotional contagion in virtual environments.",
+   "title": "Multi-modal LLMs for Nuanced Analysis of Human Behavior in Virtual Environments",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08285",
+   "why": "Demonstrates complex behavioral analysis using multi-stage multimodal LLM pipelines."
+  },
   "9ccc705138": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -1068,6 +1377,35 @@
    "ts": 1796713052.9609683,
    "url": "https://huggingface.co/papers/2612.11222",
    "why": "Advanced world model approach for grounding physical simulations in real-world urban data."
+  },
+  "9cf7978225": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Evaluates on-device agentic RAG for privacy-preserving talent discovery under GDPR and CCPA constraints.",
+   "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08013",
+   "why": "Practical look at privacy-compliant edge agent architectures for recruitment."
+  },
+  "9d8294588b": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "Millennium has expanded access to OpenAI models and engineering expertise through a multiyear agreement.",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "why": "Enterprise adoption milestone for OpenAI models in finance."
   },
   "9f4d02c551": {
    "domain": "ai",
@@ -1098,6 +1436,22 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06444",
    "why": "Relevant to inference efficiency and architectural changes for LLM reasoning."
+  },
+  "a728329252": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "The IAB reports that AI shopping agents are obscuring traditional advertiser visibility into the customer journey. While final conversions remain visible, intermediary interaction data is growing murkier.",
+   "title": "AI agents obscure advertisers’ view into customer journey data",
+   "topics": [
+    "agents",
+    "retail-ai",
+    "ecommerce-trends"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://www.retaildive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data/876402/",
+   "why": "Directly highlights how autonomous shopping agents disrupt traditional retail analytics and tracking."
   },
   "a7a049a0ea": {
    "domain": "ai",
@@ -1159,6 +1513,21 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06712",
    "why": "Advances long-term memory management for autonomous agents operating in dynamic environments."
+  },
+  "b865889974": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "Introduces state tokens to steer an agent's epistemic and evaluative values post-training via sparse preference tuning.",
+   "title": "State Tokens for Learning Agents: Steering Values After Training",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08012",
+   "why": "Novel post-training mechanism for controlling agent behavior and internal states."
   },
   "b9b8f94e0c": {
    "domain": "ai",
@@ -1238,6 +1607,22 @@
    "url": "https://arxiv.org/abs/2612.07134",
    "why": "Directly addresses context overhead and efficiency challenges for deploying advanced LLM agents."
   },
+  "c04126a697": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "NVIDIA Blog",
+   "status": "pending",
+   "summary": "Perplexity Computer runs local and cloud agents using NVIDIA accelerated computing and Nemotron open models. NVIDIA internal teams use the platform to automate enterprise workflows and research.",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "topics": [
+    "agents",
+    "infra-cost",
+    "ai-business"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "why": "Demonstrates enterprise deployment of desktop AI agents paired with accelerated local infrastructure."
+  },
   "c0a2f834c4": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -1282,6 +1667,20 @@
    "url": "https://arxiv.org/abs/2612.06756",
    "why": "Addresses coordination mismatches in long-horizon agent architectures."
   },
+  "c385a9732a": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Study examines what web agents and language models actually reconstruct about health and living conditions in Africa.",
+   "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+   "topics": [
+    "research"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08248",
+   "why": "Analyzes provenance and factual grounding risks in agentic data collection."
+  },
   "c6af3db0a2": {
    "domain": "ecommerce",
    "llm_score": 6.0,
@@ -1325,6 +1724,22 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
    "why": "Useful pattern for platform and IT teams governing multi-model enterprise LLM deployments."
   },
+  "cc87b25e86": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "Perplexity utilizes GPT-6 models for search while engineers use Codex and Daybreak for software building.",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "topics": [
+    "llm-models",
+    "search-recsys",
+    "dev-tools"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "why": "Highlights frontier model deployment in production AI search applications."
+  },
   "cd4c629de4": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -1353,6 +1768,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06666",
    "why": "Directly addresses failure modes in reasoning multimodal models."
+  },
+  "ce505b0728": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "SuperNori launched an AI agent designed to help families plan meals, order groceries, and manage household documents. It automates common daily administrative and purchasing tasks.",
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "topics": [
+    "agents",
+    "retail-ai"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "why": "An early example of consumer-facing utility agents handling everyday household transactions."
   },
   "ce96d387f3": {
    "domain": "ai",
@@ -1426,6 +1856,21 @@
    "url": "https://news.ycombinator.com/item?id=50796504",
    "why": "Speculative forum discussion without primary research or technical substance."
   },
+  "d803ffdc74": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Interpretability experiments on vision-language models reveal redundant visual pathways during object recognition.",
+   "title": "Sufficient Before Necessary: Redundant Visual Pathways in Vision-Language Models",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08358",
+   "why": "Offers architectural insights into how VLMs process and utilize visual data."
+  },
   "d9fc9d8a0d": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1455,6 +1900,20 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06943",
    "why": "Crucial for persistent memory reliability in autonomous agents."
+  },
+  "dae8af6d85": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Google DeepMind",
+   "status": "pending",
+   "summary": "Google DeepMind announced Nano Banana 3 for creative control over images.",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "why": "Too thin on technical details to be useful for builders."
   },
   "dde32f4c69": {
    "domain": "ai",
@@ -1545,6 +2004,21 @@
    "url": "https://arxiv.org/abs/2612.06556",
    "why": "Provides insights into model distillation and training dynamics."
   },
+  "e7d2b0d46c": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "SRLA allows small language models to handle primary reasoning while selectively querying an expensive LLM for feedback.",
+   "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+   "topics": [
+    "infra-cost",
+    "llm-models"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://arxiv.org/abs/2612.08353",
+   "why": "Practical cost-efficiency framework for reducing inference costs in reasoning tasks."
+  },
   "e81b0f8a13": {
    "domain": "ecommerce",
    "llm_score": 6.0,
@@ -1574,6 +2048,22 @@
    "ts": 1796704435.7626834,
    "url": "https://arxiv.org/abs/2612.07120",
    "why": "Relevant to evaluating smaller open-source models for complex text evaluation tasks."
+  },
+  "ea9c4bd2f1": {
+   "domain": "ecommerce",
+   "llm_score": 9.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "Telia Play scaled team-owned AI agents on Amazon Bedrock AgentCore behind a shared orchestration layer, cutting support effort by 90%.",
+   "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "retail-ai",
+    "dev-tools"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+   "why": "Major enterprise production case study for multi-agent support automation."
   },
   "ebacc5aff5": {
    "domain": "ai",
@@ -1667,6 +2157,20 @@
    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
    "why": "Highlights geopolitical and regulatory complexities in frontier AI hardware access."
   },
+  "f5057674b7": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "The New York Times is suing SpaceX for copyright infringement regarding Grok's training data and outputs.",
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "why": "Notable legal challenge regarding LLM training data and copyright."
+  },
   "f529306ff7": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -1696,6 +2200,20 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06385",
    "why": "Crucial for building robust, self-improving agents that handle production environment shifts."
+  },
+  "f5e8afd938": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "A newsletter discusses the communication and security challenges exposed by recent cryptography and AI scares.",
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796755575.17012,
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "why": "High-level commentary rather than concrete technical analysis."
   },
   "f60b9bf801": {
    "domain": "ai",
