@@ -30,6 +30,36 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
    "why": "Simplifies secure backend integrations for developers building multi-service AI agents."
   },
+  "0e506c819b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "PAIRS uses test-time paired action attribution to help action-conditioned world model agents adapt to changing environment dynamics.",
+   "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.06903",
+   "why": "Improves real-world robustness and dynamic adaptation for autonomous task-oriented agents."
+  },
+  "1087f03a13": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Simon Willison updates the LLM CLI tool to include reasoning token display, OpenAI endpoints, and Datasette integration.",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "topics": [
+    "dev-tools",
+    "llm-models"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "why": "Handy developer tooling update for monitoring and interacting with reasoning models from the command line."
+  },
   "1e268d722e": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -94,7 +124,7 @@
    "domain": "ecommerce",
    "llm_score": 7.0,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "Instinct and DoorDash are partnering to enable agent-led food delivery orders.",
    "title": "Instinct and DoorDash team up for agent-led deliveries",
    "topics": [
@@ -168,7 +198,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "sent",
    "summary": "An AWS architecture guide demonstrates combining dashboards, datasets, and agents into a single conversation using MCP and AgentCore.",
    "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
    "topics": [
@@ -179,6 +209,20 @@
    "ts": 1796669684.2523828,
    "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
    "why": "Shows practical enterprise pattern integration for conversational data interfaces."
+  },
+  "3ca74cf96b": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Releases datasette-llm 0.3a0 with granular permissions and model management controls stored in an internal database.",
+   "title": "datasette-llm 0.3a0",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "why": "Provides administrative control over LLM usage within Datasette deployments."
   },
   "3f1b15fb07": {
    "domain": "ai",
@@ -229,7 +273,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "Introduces OwnPI, a research agent architecture designed to handle end-to-end scientific workflows from questions to manuscripts.",
    "title": "OwnPI: Your Own Principal Investigator",
    "topics": [
@@ -254,6 +298,37 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06816",
    "why": "Valuable critique of current coding agent evaluation and benchmarking methodologies."
+  },
+  "4610acea2a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Align-SQL improves schema grounding for small open-source Text2SQL models to cut latency and token costs.",
+   "title": "Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL",
+   "topics": [
+    "dev-tools",
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.06867",
+   "why": "Useful optimization for deploying cheap, high-performance database querying with smaller models."
+  },
+  "4945a78c42": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "CNX Resources built a governed enterprise assistant on Amazon Bedrock to answer plain-language questions across massive documents and data lakes.",
+   "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+   "topics": [
+    "ai-business",
+    "search-recsys"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+   "why": "Real-world enterprise RAG architecture pattern using secure internal data sources."
   },
   "4a5c1bceea": {
    "domain": "ai",
@@ -288,7 +363,7 @@
    "domain": "ecommerce",
    "llm_score": 7.5,
    "source": "Digital Commerce 360",
-   "status": "pending",
+   "status": "sent",
    "summary": "Ikea rolled out Made4net omnichannel fulfillment software across 25 stores in 10 countries to turn them into mini fulfillment centers.",
    "title": "Ikea expands stores’ roles in fulfillment with Made4net software rollout",
    "topics": [
@@ -399,6 +474,36 @@
    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
    "why": "Too high-level and lacks actionable technical or ecommerce details."
   },
+  "5d94d1309a": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "Shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI to measure performance and cost savings.",
+   "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+   "topics": [
+    "infra-cost",
+    "dev-tools",
+    "llm-models"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+   "why": "Practical guide on optimizing inference costs and throughput for open-weight models."
+  },
+  "64add71e3a": {
+   "domain": "ecommerce",
+   "llm_score": 6.5,
+   "source": "Netflix Tech Blog",
+   "status": "sent",
+   "summary": "Netflix details its methodologies for measuring the incremental impact of ads on brand awareness and conversion across its growing global tier.",
+   "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+   "why": "Valuable ad-tech measurement approach for large-scale digital platforms."
+  },
   "664c1a72d8": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -443,6 +548,22 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06874",
    "why": "Specialized approach to maintaining cultural tone in social media translation tasks."
+  },
+  "739d9f9703": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "GraphGram compresses LLM input embeddings by reusing hidden representations across token spellings that share constituent parts.",
+   "title": "GraphGram: Compressing LLM Input Embeddings with Shared Spelling Graphs",
+   "topics": [
+    "infra-cost",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.07240",
+   "why": "Novel architectural compression technique aimed at reducing model memory and inference overhead."
   },
   "768d5fffc4": {
    "domain": "other",
@@ -490,7 +611,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "A new 600-scenario benchmark evaluates how effectively LLM agents manage memory control operations like deletion and isolation across tasks.",
    "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
    "topics": [
@@ -534,7 +655,7 @@
    "domain": "ecommerce",
    "llm_score": 6.0,
    "source": "Modern Retail",
-   "status": "pending",
+   "status": "sent",
    "summary": "Analysis of holiday campaigns reveals shifting approaches to creator marketing heading into next year.",
    "title": "What 2026’s holiday campaigns reveal about the future of creator marketing",
    "topics": [
@@ -578,7 +699,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "Proposes Nomi-Mem, a sparse-dense memory self-organization method inspired by brain architecture to improve long-term associative access for LLM agents.",
    "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
    "topics": [
@@ -588,6 +709,21 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06375",
    "why": "Improves long-term memory management for production agents."
+  },
+  "8e3170efe6": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "AraCuisine introduces a specialized instruction-tuning corpus and benchmark for evaluating Arabic culinary and cultural reasoning in models.",
+   "title": "AraCuisine: Culturally Grounded Instruction-Tuning and Benchmarking for Arabic Culinary Reasoning",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.07244",
+   "why": "Niche regional dataset for culinary reasoning with limited direct retail or tech application."
   },
   "8f1c82b2bf": {
    "domain": "ai",
@@ -678,6 +814,22 @@
    "url": "https://arxiv.org/abs/2612.06546",
    "why": "Aims to fix reasoning reliability issues in reinforcement learning with verifiable rewards."
   },
+  "b0518dd938": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Presents UrbanAgentBench, a benchmark for evaluating multimodal AI agents performing active information-seeking and tool use in fragmented urban environments.",
+   "title": "UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments",
+   "topics": [
+    "agents",
+    "multimodal",
+    "research"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.07105",
+   "why": "Useful evaluation framework for multimodal agents operating in complex real-world environments."
+  },
   "b0d6f245ce": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -738,11 +890,27 @@
    "url": "https://huggingface.co/papers/2612.04464",
    "why": "Crucial benchmark for testing complex, multi-step agentic workflows in real organizational environments."
   },
+  "badd932a3b": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "AgentMixerBench analyzes the privacy-utility tradeoffs when open-ended multi-agent ecosystems exchange private data.",
+   "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.06945",
+   "why": "Explores security and data disclosure risks essential for multi-agent commercial ecosystems."
+  },
   "bb7c53c0d7": {
    "domain": "ai",
    "llm_score": 8.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "sent",
    "summary": "MobileWorld-Safety benchmarks mobile UI agents to evaluate compliance and safety across personal data, payments, and settings.",
    "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
    "topics": [
@@ -753,6 +921,22 @@
    "ts": 1796669684.2523828,
    "url": "https://huggingface.co/papers/2612.07271",
    "why": "Provides crucial evaluation frameworks for agents handling sensitive device operations and payments."
+  },
+  "bd4d97a731": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "CompactSkills compresses textual procedural skills into latent steering representations to cut down high context processing costs in LLM agents.",
+   "title": "CompactSkills: From Textual Skills to Latent Steering for LLM Agents",
+   "topics": [
+    "agents",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.07134",
+   "why": "Directly addresses context overhead and efficiency challenges for deploying advanced LLM agents."
   },
   "c0a2f834c4": {
    "domain": "ai",
@@ -870,6 +1054,21 @@
    "url": "https://arxiv.org/abs/2612.06351",
    "why": "Advances evaluation standards for causal reasoning in text-based agent tasks."
   },
+  "cfb557a855": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "FrontierDrugBench benchmarks intrinsic general-purpose LLM capabilities across end-to-end drug discovery and clinical research.",
+   "title": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.06918",
+   "why": "Domain-specific vertical benchmark testing frontier model capabilities in life sciences."
+  },
   "d081aecc0d": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -930,6 +1129,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
    "why": "Major platform move for consumer AI agent distribution and developer ecosystems."
   },
+  "dfa74f8d55": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "The Personalized Turing Test (PTT) is a human-centered evaluation framework for assessing how faithfully LLMs simulate specific individuals.",
+   "title": "PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.06886",
+   "why": "Provides evaluation insights for personalized agent personas and conversational AI user simulation."
+  },
   "e370963c9c": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -944,6 +1158,21 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06892",
    "why": "Directly improves multi-hop RAG retrieval performance for complex applications."
+  },
+  "e39f00e52e": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces step-level risk-aware collaboration between large and small language models to balance reasoning quality and computational efficiency.",
+   "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.07094",
+   "why": "Addresses cost-performance optimization by dynamically routing reasoning tasks between SLMs and LLMs."
   },
   "e6a78c58a5": {
    "domain": "ai",
@@ -960,11 +1189,26 @@
    "url": "https://arxiv.org/abs/2612.06556",
    "why": "Provides insights into model distillation and training dynamics."
   },
+  "e838880d7f": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "This paper investigates whether consumer-size local LLMs can substitute for human input in automated scientific peer review.",
+   "title": "Capable but Unreliable: Automated Scientific Peer Review with Consumer-Size LLMs",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.07120",
+   "why": "Relevant to evaluating smaller open-source models for complex text evaluation tasks."
+  },
   "ebacc5aff5": {
    "domain": "ai",
    "llm_score": 8.5,
    "source": "Simon Willison",
-   "status": "pending",
+   "status": "sent",
    "summary": "Cohere released the Apache 2.0-licensed Transcribe 2 speech-to-text models in full and nano sizes.",
    "title": "A web app for running live transcription through Cohere Transcribe 2",
    "topics": [
@@ -1010,7 +1254,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "sent",
    "summary": "AWS details how to enforce content safety at the Amazon Bedrock AgentCore Gateway using native guardrails.",
    "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
    "topics": [
@@ -1036,6 +1280,21 @@
    "ts": 1796690961.1897337,
    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
    "why": "Highlights geopolitical and regulatory complexities in frontier AI hardware access."
+  },
+  "f529306ff7": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "The Harness Sensitivity Audit (HSA) systematically tests how different agent harness configurations affect task success rates.",
+   "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796704435.7626834,
+   "url": "https://arxiv.org/abs/2612.06911",
+   "why": "Highlights critical evaluation variances when building and benchmarking reliable AI agents."
   },
   "f53fbe3f03": {
    "domain": "ai",
