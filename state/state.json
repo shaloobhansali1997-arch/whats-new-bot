@@ -184,7 +184,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "sent",
    "summary": "Carbon Arc used Amazon Bedrock AgentCore to automate data pipeline onboarding from months down to hours.",
    "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
    "topics": [
@@ -309,6 +309,21 @@
    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
    "why": "Retrospective year-in-review content lacks actionable technical or market insights."
   },
+  "1d71903495": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "GUI-Geass reduces the inference cost of GUI agents by utilizing region-of-interest observation to prune unnecessary visual tokens.",
+   "title": "GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796792356.072431,
+   "url": "https://arxiv.org/abs/2612.08556",
+   "why": "Directly addresses high operational costs for visual web and desktop UI agents."
+  },
   "1df6603832": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -338,6 +353,22 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06667",
    "why": "Helps developers verify API authenticity and prevent silent model substitution by resellers."
+  },
+  "1e906f3696": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "An empirical study of AI personal agents buying insurance highlights severe authorization risks and material answer hallucinations.",
+   "title": "Who Is Responsible When Personal Agents Buy Insurance? The Case for the Personal-Agent Broker",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "payments-logistics"
+   ],
+   "ts": 1796792356.072431,
+   "url": "https://arxiv.org/abs/2612.08470",
+   "why": "Highlights crucial liability and authorization challenges for autonomous agentic commerce."
   },
   "1ef36927e5": {
    "domain": "ai",
@@ -413,6 +444,22 @@
    "ts": 1796669684.2523828,
    "url": "https://huggingface.co/papers/2612.07628",
    "why": "Tests long-horizon memory and state consistency in complex interactive environments."
+  },
+  "262a6bec5e": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "MiniMax-M4 is a 2.74T parameter open-weight MoE model featuring a 1M-token context window and optimized hardware-power-wall efficiency.",
+   "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+   "topics": [
+    "llm-models",
+    "infra-cost",
+    "multimodal"
+   ],
+   "ts": 1796792356.072431,
+   "url": "https://huggingface.co/papers/2612.11484",
+   "why": "Major open-weight frontier model release with massive context and MoE scaling."
   },
   "275ba46d5c": {
    "domain": "ecommerce",
@@ -583,7 +630,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "sent",
    "summary": "A study evaluating coding agent optimizers finds that simple prompt rewriting often beats complex agentic search over skill edits.",
    "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
    "topics": [
@@ -746,7 +793,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "EffiMem presents a multimodal agent memory framework combining visual adaptation and cache optimization to lower long-horizon context and KV-cache costs.",
    "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
    "topics": [
@@ -1047,6 +1094,22 @@
    "ts": 1796755575.17012,
    "url": "https://arxiv.org/abs/2612.08376",
    "why": "Advances evaluation metrics for multi-agent collaboration and deliberation processes."
+  },
+  "5d1c21f2d8": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "sent",
+   "summary": "A systematic study evaluates eight models across three production coding harnesses to measure how harness components affect cost and success rates.",
+   "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1796792356.072431,
+   "url": "https://huggingface.co/papers/2612.05657",
+   "why": "Provides critical practical insights for building and optimizing coding agent infrastructure."
   },
   "5d94d1309a": {
    "domain": "ai",
@@ -1433,6 +1496,21 @@
    "url": "https://arxiv.org/abs/2612.08550",
    "why": "Notable agentic auditing framework with practical financial workflow implications."
   },
+  "81e62a3cee": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "LiveWorldBench tests frontier agents in live, non-frozen environments where time and state continue progressing during execution.",
+   "title": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796792356.072431,
+   "url": "https://arxiv.org/abs/2612.08593",
+   "why": "Improves real-world evaluation benchmarks for agents operating in dynamic, time-sensitive applications."
+  },
   "82311ed005": {
    "domain": "ecommerce",
    "llm_score": 5.0,
@@ -1536,6 +1614,22 @@
    "url": "https://huggingface.co/papers/2612.07395",
    "why": "Improves long-context inference speed and efficiency on modern hardware."
   },
+  "866537f717": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "sent",
+   "summary": "Sophon-Realtime v2 introduces an anchor-producer architecture in a 27B model, decoupling rapid speech generation from deep background reasoning.",
+   "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+   "topics": [
+    "multimodal",
+    "llm-models",
+    "agents"
+   ],
+   "ts": 1796792356.072431,
+   "url": "https://huggingface.co/papers/2612.12517",
+   "why": "Advances real-time multimodal voice assistant capabilities and low-latency agent design."
+  },
   "870de71c4a": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1612,7 +1706,7 @@
    "domain": "ai",
    "llm_score": 8.5,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "sent",
    "summary": "AWS details the architecture of an agentic OS using a deterministic coordinator, isolated workers, and durable event-log sessions, while open-sourcing related code.",
    "title": "Agentic OS: How AWS Quick runs and coordinates agents",
    "topics": [
@@ -1910,7 +2004,7 @@
    "domain": "ecommerce",
    "llm_score": 7.0,
    "source": "Modern Retail",
-   "status": "pending",
+   "status": "sent",
    "summary": "Direct-to-consumer brands highlight limited editions, exclusive products, and personalization as key drivers for successful Black Friday and Cyber Monday sales.",
    "title": "Brands Briefing: The biggest BFCM takeaways from Away, Brunt, Thirdlove and more",
    "topics": [
@@ -1984,7 +2078,7 @@
    "domain": "ecommerce",
    "llm_score": 8.0,
    "source": "Retail Dive",
-   "status": "pending",
+   "status": "sent",
    "summary": "The IAB reports that AI shopping agents are obscuring traditional advertiser visibility into the customer journey. While final conversions remain visible, intermediary interaction data is growing murkier.",
    "title": "AI agents obscure advertisers’ view into customer journey data",
    "topics": [
@@ -2255,7 +2349,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "Researchers analyze the trade-offs between continuous runtime reasoning (ReAct) and upfront planning for a deployed multi-agent assistant in programmatic advertising.",
    "title": "Reasoning on Demand for Production Multi-Agent Assistants",
    "topics": [
@@ -2726,7 +2820,7 @@
    "domain": "ecommerce",
    "llm_score": 8.0,
    "source": "The Verge AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "Canva introduces Cora, an AI agent capable of designing and creating across its entire multi-format platform.",
    "title": "Canva’s new AI agent can design across its entire platform",
    "topics": [
@@ -2796,6 +2890,22 @@
    "ts": 1796777741.9137828,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
    "why": "Major safety policy change from a frontier lab regarding cyber vulnerabilities."
+  },
+  "ea0bf51b90": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "sent",
+   "summary": "Researchers distilled a 3.35B model into a multilingual banking support agent using code-labelled distillation, outperforming its 14B teacher.",
+   "title": "Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher",
+   "topics": [
+    "agents",
+    "llm-models",
+    "retail-ai"
+   ],
+   "ts": 1796792356.072431,
+   "url": "https://arxiv.org/abs/2612.09011",
+   "why": "Demonstrates highly effective, cost-efficient agent distillation for localized customer support use cases."
   },
   "ea42761fd1": {
    "domain": "ai",
