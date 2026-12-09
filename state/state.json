@@ -15,6 +15,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
    "why": "Community event recap lacking novel architectural insights or practical breakthroughs."
   },
+  "0357812ed7": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A comparative study explores a constrained risk-sensitive offline actor-critic architecture to manage when supervisors release, revise, or escalate LLM decisions.",
+   "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://arxiv.org/abs/2612.11820",
+   "why": "Useful architectural approach for risk management and error mitigation in automated agent systems."
+  },
   "04cd69e363": {
    "domain": "ecommerce",
    "llm_score": 6.5,
@@ -29,6 +44,21 @@
    "ts": 1796755575.17012,
    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
    "why": "Brings conversational analytics and AI-driven reporting directly into standard retail analytics platforms."
+  },
+  "051a088134": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Reflex-Guard introduces a compact sentence-embedding classifier for low-latency prompt safety guardrails to avoid third-party API costs.",
+   "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+   "topics": [
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://arxiv.org/abs/2612.11742",
+   "why": "Practical, low-latency guardrail implementation for production LLM deployments."
   },
   "051c6c6863": {
    "domain": "ai",
@@ -88,6 +118,36 @@
    "ts": 1796734714.903192,
    "url": "https://arxiv.org/abs/2612.08291",
    "why": "Addresses agent memory and skill asset lifecycle management for production systems."
+  },
+  "0a5038fa93": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Rotated Fourier Surrogate (RFS) addresses the mismatch of the Straight-Through Estimator in neural network quantization.",
+   "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+   "topics": [
+    "infra-cost",
+    "research"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://huggingface.co/papers/2612.00568",
+   "why": "Novel quantization optimization technique that helps reduce inference costs for deployment."
+  },
+  "0a9233d939": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "RSI-Exam 1.0 evaluates whether LLM agents can perform recursive self-improvement and actually improve working methods without failing on unseen inputs.",
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://huggingface.co/papers/2612.12838",
+   "why": "Important benchmark for measuring true agentic self-improvement capabilities rather than surface-level metrics."
   },
   "0af43157eb": {
    "domain": "ai",
@@ -268,6 +328,20 @@
    "ts": 1796777741.9137828,
    "url": "https://www.digitalcommerce360.com/2026/12/08/small-u-s-sellers-hire-as-holiday-orders-grow-on-temu/",
    "why": "Marketplace growth trends impacting small merchant fulfillment."
+  },
+  "1a7155e628": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Datasette 1.0a48 brings a new table filter form with autocomplete search, improved token UI, and trusted stored queries.",
+   "title": "datasette 1.0a48",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+   "why": "Great developer tool update for managing data and inspecting databases locally."
   },
   "1a90e3270a": {
    "domain": "ai",
@@ -1702,6 +1776,21 @@
    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
    "why": "Unrelated to AI, LLMs, or ecommerce."
   },
+  "89bc062bd5": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "IMPACT measures how substituting individual LLM calls with smaller models affects downstream state transitions and workflow success in stateful agents.",
+   "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+   "topics": [
+    "agents",
+    "infra-cost"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://arxiv.org/abs/2612.11747",
+   "why": "Critical evaluation framework for optimizing cost without breaking stateful agent reliability."
+  },
   "89e57fcc67": {
    "domain": "ai",
    "llm_score": 8.5,
@@ -2105,6 +2194,21 @@
    "url": "https://arxiv.org/abs/2612.06546",
    "why": "Aims to fix reasoning reliability issues in reinforcement learning with verifiable rewards."
   },
+  "ad7dea88ed": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers propose discriminative decision primitives to replace high-cost text generation steps in LLM agents with lower-entropy probability scoring.",
+   "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+   "topics": [
+    "agents",
+    "infra-cost"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://arxiv.org/abs/2612.11744",
+   "why": "Reduces inference overhead in multi-step agent workflows by optimizing low-level decisions."
+  },
   "ae00497054": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -2164,6 +2268,36 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06712",
    "why": "Advances long-term memory management for autonomous agents operating in dynamic environments."
+  },
+  "b6c117968a": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers introduced ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B using recursive self-improvement on executable tasks.",
+   "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+   "topics": [
+    "open-source",
+    "llm-models",
+    "agents"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://huggingface.co/papers/2612.09708",
+   "why": "Valuable open-weight model release with practical post-training methodology for agentic workflows."
+  },
+  "b862136f4f": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Datasette version 0.65.7 has been released, fixing an exception related to POST requests on canned queries.",
+   "title": "datasette 0.65.7",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+   "why": "Minor bug fix release for a developer data tool."
   },
   "b865889974": {
    "domain": "ai",
@@ -2360,6 +2494,21 @@
    "url": "https://arxiv.org/abs/2612.06883",
    "why": "Addresses real-world architectural challenges of balancing cost and flexibility in production multi-agent systems."
   },
+  "c315317a87": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Roblox is rolling out its AI-powered game-creation tool, Build, to users in the United States.",
+   "title": "Roblox brings its AI game-creation tool Build to the US",
+   "topics": [
+    "dev-tools",
+    "multimodal"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "why": "Shows broader consumer-facing deployment of generative AI creation tools."
+  },
   "c3304a5156": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -2474,6 +2623,20 @@
    "ts": 1796734714.903192,
    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
    "why": "Useful pattern for platform and IT teams governing multi-model enterprise LLM deployments."
+  },
+  "cb81840d3a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Mabillon is an open-source agent that uses an agentic loop to zoom in and verify OCR and transcription extractions against historical print sources.",
+   "title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://arxiv.org/abs/2612.11774",
+   "why": "Demonstrates a robust self-verification loop pattern for document processing tasks."
   },
   "cc87b25e86": {
    "domain": "ai",
@@ -3146,6 +3309,21 @@
    "ts": 1796669684.2523828,
    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
    "why": "General commentary on AI detection limitations with little technical substance."
+  },
+  "febb52e1a4": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "PESCO-RSI introduces a constitutional multi-order recursive self-improvement framework with statistical gating to prevent proxy reward hacking.",
+   "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796801323.7856557,
+   "url": "https://arxiv.org/abs/2612.11856",
+   "why": "Addresses critical degradation issues in self-modifying agent architectures."
   },
   "ffeb3bcfc1": {
    "domain": "ai",
