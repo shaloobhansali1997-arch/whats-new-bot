@@ -255,6 +255,21 @@
    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
    "why": "Addresses high inference infrastructure costs using agentic acceleration."
   },
+  "0e3a8d3484": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study on chain-of-thought reasoning shows that step-level errors are self-exciting, where an error at step t significantly increases the probability of subsequent errors.",
+   "title": "Errors Cascade but Answers Survive: Self-Exciting Error Dynamics in Mathematical Chain-of-Thought Reasoning",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.11852",
+   "why": "Provides practical insights into reasoning reliability and chain-of-thought failure modes."
+  },
   "0e506c819b": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -284,6 +299,21 @@
    "ts": 1796755575.17012,
    "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
    "why": "Clear enterprise productivity gains using managed agent infrastructure."
+  },
+  "104d90dd83": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "An evaluation of decision models on Bengali tasks finds that hosted model Jev scores highest, while rule-based romanization hurts accuracy.",
+   "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.11745",
+   "why": "Relevant benchmark data for multilingual model evaluation."
   },
   "1087f03a13": {
    "domain": "ai",
@@ -563,6 +593,22 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06745",
    "why": "Relevant for developing agents with consistent, character-driven long-term memory."
+  },
+  "20fced6a7b": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers demonstrate a write-path reconciliation leak in shared agent memory frameworks like Mem0, bypassing read-side isolation.",
+   "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.12108",
+   "why": "Crucial multi-tenant security vulnerability for production AI agent deployments."
   },
   "232351092e": {
    "domain": "ai",
@@ -850,6 +896,21 @@
    "url": "https://arxiv.org/abs/2612.11743",
    "why": "Academic study on agent inner workings and cognitive architecture."
   },
+  "397b938822": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "An exploratory study tests a locally hosted LLM agent for RTL optimization under constrained interaction protocols.",
+   "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.11765",
+   "why": "Early research on specialized engineering use cases for local LLM agents."
+  },
   "399dec7e48": {
    "domain": "ai",
    "llm_score": 9.0,
@@ -864,6 +925,22 @@
    "ts": 1796755575.17012,
    "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
    "why": "Essential architectural blueprint for multi-agent memory sharing and namespace design."
+  },
+  "3bf4813b79": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "FlashMEM proposes bridging agent memory and efficient LLM inference by optimizing what agents remember for diverse future queries.",
+   "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+   "topics": [
+    "agents",
+    "llm-models",
+    "research"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.11982",
+   "why": "Solves long-horizon agent memory and inference cost bottlenecks for builders."
   },
   "3c635c6b1a": {
    "domain": "ai",
@@ -995,6 +1072,20 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06341",
    "why": "Demonstrates advanced autonomous agent coordination for complex multi-step tasks."
+  },
+  "427c5cab29": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "A practical guide for advertisers on how to partner with YouTube creators for brand and product feature placement.",
+   "title": "How to Partner with YouTube Creators",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://www.practicalecommerce.com/how-to-partner-with-youtube-creators",
+   "why": "Standard marketing advice lacking technical AI or ecommerce infrastructure depth."
   },
   "443182d92e": {
    "domain": "ai",
@@ -1589,6 +1680,36 @@
    "url": "https://arxiv.org/abs/2612.06874",
    "why": "Specialized approach to maintaining cultural tone in social media translation tasks."
   },
+  "6de4709edc": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "New York Governor Kathy Hochul announced over 500 regulatory reforms executed with the help of artificial intelligence.",
+   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+   "topics": [
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+   "why": "Government administrative use-case for AI tool deployment."
+  },
+  "6f92e125de": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A narrative review examines the evolution of LLMs in transportation systems management from chatbots to operational decision support.",
+   "title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.12036",
+   "why": "High-level overview of operational LLM deployment in public infrastructure."
+  },
   "7069f19c37": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -1854,6 +1975,20 @@
    "url": "https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206/",
    "why": "Provides macro context on consumer spending and retail health."
   },
+  "82d28469e9": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "Petco is leaning heavily into ecommerce growth after scaling back unprofitable online sales in 2025.",
+   "title": "Petco turns to ecommerce for growth as Q3 sales slow",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://www.digitalcommerce360.com/2026/12/09/petco-turns-to-ecommerce-for-growth-as-q3-sales-slow/",
+   "why": "Retailer digital strategy shift amidst a slight sales dip."
+  },
   "835a7ff7c8": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2004,6 +2139,21 @@
    "url": "https://arxiv.org/abs/2612.06375",
    "why": "Improves long-term memory management for production agents."
   },
+  "88bb3f2e19": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "A new Datasette plugin uses llama-server to run local models like Qwen for data analysis and app building.",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "topics": [
+    "dev-tools",
+    "llm-models"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "why": "Useful local developer tooling for running and probing open models."
+  },
   "88d5387b91": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -2116,6 +2266,21 @@
    "ts": 1796665757.7199414,
    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
    "why": "Useful developer tooling update for local data exploration apps."
+  },
+  "9119b2bd2c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "fihrIA-ASR introduces state-of-the-art speech recognition and semantic evaluation for Moroccan Darija.",
+   "title": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.11785",
+   "why": "Advances speech-language model performance on unstandardized, code-switched vernaculars."
   },
   "92ab4a2432": {
    "domain": "ecommerce",
@@ -2599,6 +2764,21 @@
    "url": "https://huggingface.co/papers/2612.09708",
    "why": "Valuable open-weight model release with practical post-training methodology for agentic workflows."
   },
+  "b82c40f626": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes a graph-grounded, physics-aware multimodal agentic framework for trustworthy power-line operations and maintenance.",
+   "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.11766",
+   "why": "Niche vertical application of multimodal agents for infrastructure maintenance."
+  },
   "b862136f4f": {
    "domain": "ai",
    "llm_score": 3.0,
@@ -2938,6 +3118,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
    "why": "Useful pattern for platform and IT teams governing multi-model enterprise LLM deployments."
   },
+  "ca703b2957": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Theta is a foundation model trained directly on neural network weights.",
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://weightspacelabs.ai/theta/",
+   "why": "Novel foundational model architecture approach training on weights."
+  },
   "cb81840d3a": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2966,6 +3161,21 @@
    "ts": 1796842180.2313273,
    "url": "https://arxiv.org/abs/2612.11870",
    "why": "New benchmark evaluating embodied LLM agents in complex physical environments."
+  },
+  "cbbf4da31c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Armil is a system for verifiable recursive self-improvement that allows language models to optimize their execution runtimes.",
+   "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+   "topics": [
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://huggingface.co/papers/2612.11567",
+   "why": "Interesting self-optimizing infrastructure research for LLM execution."
   },
   "cc87b25e86": {
    "domain": "ai",
@@ -2997,6 +3207,21 @@
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "why": "Regulatory and security policy development affecting AI builders."
   },
+  "cd5fd4db20": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Research investigates extracting coreference signals from pretrained language model attention and combining them with span representations.",
+   "title": "Coreference Signals in Pretrained Language Model Attention",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.11810",
+   "why": "Offers technical depth on how frozen language models handle coreference."
+  },
   "cd7295f4a8": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -3026,6 +3251,21 @@
    "ts": 1796755575.17012,
    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
    "why": "An early example of consumer-facing utility agents handling everyday household transactions."
+  },
+  "ce6623aceb": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "A former X product chief launched Foil, a trust infrastructure startup to differentiate good bots from bad bots as agents proliferate.",
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "why": "Directly addresses agent authentication and bot traffic infrastructure."
   },
   "ce96d387f3": {
    "domain": "ai",
@@ -3087,6 +3327,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
    "why": "Streamlines infrastructure management for machine learning builders."
   },
+  "d234442a84": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A study argues that offline reinforcement learning agents cannot identify what their actions cause from observational logs alone without intervention.",
+   "title": "Acting on an Observational Log: Offline Reinforcement Learning Agents Cannot Identify What Their Actions Cause from the Log Alone",
+   "topics": [
+    "research"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.12016",
+   "why": "Theoretical paper on the limitations of offline reinforcement learning from logs."
+  },
   "d4327896f5": {
    "domain": "other",
    "llm_score": 2.0,
@@ -3114,6 +3368,18 @@
    "ts": 1796842180.2313273,
    "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
    "why": "Directly tackles agentic checkout authorization, a critical infrastructure piece for shopping agents."
+  },
+  "d724972858": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News discussion thread questioning why people take AI executives seriously.",
+   "title": "Why are we taking AI executives seriously?",
+   "topics": [],
+   "ts": 1796864999.4761295,
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "why": "Community discussion without primary technical or market insights."
   },
   "d803ffdc74": {
    "domain": "ai",
@@ -3249,6 +3515,20 @@
    "url": "https://arxiv.org/abs/2612.06886",
    "why": "Provides evaluation insights for personalized agent personas and conversational AI user simulation."
   },
+  "e027dfec12": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "Financing platform Fundwell utilized fraud prevention tools to scale its digital financial services for businesses.",
+   "title": "Fraud prevention as a catalyst for growth",
+   "topics": [
+    "payments-logistics"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "why": "Generic case study on digital financing and scaling without significant AI novelty."
+  },
   "e370963c9c": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -3294,6 +3574,21 @@
    "url": "https://huggingface.co/papers/2612.09775",
    "why": "Addresses limitations in LLM knowledge editing and downstream multi-hop reasoning."
   },
+  "e3c333c55a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "The Coding2Anything paradigm explores how coding agents extend code generation into media production, interactive worlds, and physical control.",
+   "title": "Coding2Anything",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.11844",
+   "why": "Highlights expanding agent capabilities beyond standard software development."
+  },
   "e4507a5db6": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -3323,6 +3618,21 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06556",
    "why": "Provides insights into model distillation and training dynamics."
+  },
+  "e76431827b": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "OpenAI published research estimating the energy, water, and emissions used to answer ChatGPT and Codex queries.",
+   "title": "How much water and electricity does AI use?",
+   "topics": [
+    "infra-cost",
+    "policy-safety"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "why": "General infrastructure footprint disclosure rather than direct builder tooling."
   },
   "e76e2cccc9": {
    "domain": "ecommerce",
@@ -3492,6 +3802,20 @@
    "url": "https://arxiv.org/abs/2612.06691",
    "why": "Niche insight into open-weight model safety un-alignment evaluation methods."
   },
+  "ec8b3cc9d9": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "OpenAI detailed new ChatGPT safeguards to detect and intervene in conversations involving potential risks of violence.",
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "why": "Minor safety policy update for consumer LLM chats."
+  },
   "edd33ae5f1": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -3552,6 +3876,35 @@
    "ts": 1796690961.1897337,
    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
    "why": "Highlights geopolitical and regulatory complexities in frontier AI hardware access."
+  },
+  "f176fe470c": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "MIT Tech Review checks the tracking progress of a 2025 forecast report predicting AI milestones by 2030.",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "why": "Retrospective look at long-term predictive reports on AI development timelines."
+  },
+  "f39a993dee": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "HybridSR introduces a framework combining search-based strategies and LLMs to guide symbolic regression efficiently.",
+   "title": "HybridSR: Efficiently Guiding Search-based Symbolic Regression",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1796864999.4761295,
+   "url": "https://arxiv.org/abs/2612.12051",
+   "why": "Combines search and LLMs to improve mathematical equation discovery from data."
   },
   "f5057674b7": {
    "domain": "ai",
