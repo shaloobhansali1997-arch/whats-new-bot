@@ -418,6 +418,21 @@
    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
    "why": "Consumer hardware review for meeting recording gadgets."
   },
+  "1776974309": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers explore whether autonomous creator-executor co-evolution can achieve Recursive Harness Improvement in web search agents.",
+   "title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.14010",
+   "why": "Explores self-improving automation loops for web search agent infrastructure."
+  },
   "177911766b": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -697,6 +712,21 @@
    "url": "https://simonwillison.net/2026/Dec/10/donate/",
    "why": "Python ecosystem fundraising update."
   },
+  "216567e859": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Git-signoff proposes bringing human accountability and verification back to agent-authored research and production code.",
+   "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.13894",
+   "why": "Addresses human oversight challenges in software development workflows driven by coding agents."
+  },
   "232351092e": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -952,6 +982,21 @@
    "url": "https://openai.com/index/vulnerability-response-with-ai",
    "why": "Practical enterprise use of code models for security operations."
   },
+  "33d472d40e": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Dial2Lang presents a memory-driven framework allowing LLM agents to distill linguistic memory for emergent language and zero-shot transfer.",
+   "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.13755",
+   "why": "Advances multi-agent communication capabilities and emergent symbolic understanding."
+  },
   "34f941cf0a": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -1026,6 +1071,21 @@
    "ts": 1796879691.4240804,
    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
    "why": "Large funding milestone for an applied AI startup."
+  },
+  "38c62de6d5": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Lowe's is expanding its fulfillment as a service by selling appliances directly on Walmart's marketplace.",
+   "title": "Lowe’s to sell appliances on Walmart’s marketplace",
+   "topics": [
+    "marketplaces",
+    "payments-logistics"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
+   "why": "Major retail marketplace partnership and logistics strategy."
   },
   "397b938822": {
    "domain": "ai",
@@ -1102,6 +1162,21 @@
    "ts": 1796704435.7626834,
    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
    "why": "Provides administrative control over LLM usage within Datasette deployments."
+  },
+  "3ce54a81c8": {
+   "domain": "ecommerce",
+   "llm_score": 6.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Workflow automation platform Muse adds integrations for Shopify, Adobe, HubSpot, Zendesk, and other business apps.",
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "topics": [
+    "ai-business",
+    "dev-tools"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "why": "Expands integration scope for e-commerce and business operations tooling."
   },
   "3d4a1f5ce8": {
    "domain": "ai",
@@ -1294,6 +1369,20 @@
    "url": "https://arxiv.org/abs/2612.08451",
    "why": "Directly targets efficiency and memory management for multimodal agent systems."
   },
+  "477cb21285": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Best Buy is launching in-store experiences featuring Google Gemini interactions, vinyl shops, and trading card collectibles.",
+   "title": "Best Buy wants to lure you in with experiences",
+   "topics": [
+    "retail-ai"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://www.modernretail.co/operations/best-buy-wants-to-lure-you-in-with-experiences/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Notable omnichannel retail experiment incorporating conversational AI touchpoints."
+  },
   "4904b6c2b0": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -1336,6 +1425,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06971",
    "why": "Interesting long-context evaluation, but limited immediate builder application."
+  },
+  "4a758d36c0": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Multilingual reasoning models produce sub-proportional reasoning traces in high-fertility languages like Telugu and Thai.",
+   "title": "High-Fertility Languages Reason in Compressed, Load-Bearing Chains",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.13913",
+   "why": "Reveals efficiency and tokenization quirks in multilingual model reasoning."
   },
   "4a7d0cdb5a": {
    "domain": "ecommerce",
@@ -1502,6 +1606,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
    "why": "Practical enterprise case study on adopting AI-driven development."
   },
+  "5581819638": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Enterprise software modernization startup Conduct hits a $1.35B valuation driven by demand for AI coding tools.",
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "topics": [
+    "ai-business",
+    "dev-tools"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "why": "Reflects venture capital scaling trends in enterprise AI software modernization."
+  },
   "55b36af04b": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -1658,6 +1777,21 @@
    "url": "https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Illustrates the growing influence of gaming virtual goods on real-world retail trends."
   },
+  "5b88d023a8": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Factored contextual inference uses motor-learning principles to lock and unlock adaptive agent modules without overwriting accurate ones.",
+   "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.14069",
+   "why": "Improves modular agent adaptation without catastrophic forgetting."
+  },
   "5c362c3d49": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -1735,6 +1869,21 @@
    "ts": 1796842180.2313273,
    "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
    "why": "Enables end-to-end agentic commerce with built-in buyer approval and multi-provider support."
+  },
+  "617c5fe853": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Amazon SageMaker AI optimizer introduces an agent-guided data preparation workflow for synthetic data generation and dataset tuning.",
+   "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+   "topics": [
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+   "why": "Streamlines developer data pipelines for fine-tuning models."
   },
   "642413a7ad": {
    "domain": "ai",
@@ -2062,6 +2211,21 @@
    "url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/",
    "why": "Routine brick-and-mortar retail restructuring news."
   },
+  "772b86c688": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Robot Daily Exam evaluates AI agents over ten consecutive workdays across six realistic workplace environments.",
+   "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://huggingface.co/papers/2612.15352",
+   "why": "Long-horizon benchmarking for real-world agent capabilities."
+  },
   "7753d97113": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2090,6 +2254,20 @@
    "ts": 1796690961.1897337,
    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
    "why": "Key regulatory and safety perspective from a major AI lab leader."
+  },
+  "77e51cc4a0": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Data center builder Nscale has reportedly halted construction on an Anthropic facility amid tightening capital constraints.",
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "why": "Highlights infrastructure scaling hurdles and hardware capital constraints."
   },
   "7888d4b7c5": {
    "domain": "ecommerce",
@@ -2225,6 +2403,21 @@
    "ts": 1796879691.4240804,
    "url": "https://claude.com/resources/articles/explore-artifacts",
    "why": "Major platform expansion for sharing and distributing LLM artifacts."
+  },
+  "80d429c48a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "The Erasure Index measures model unlearning effectiveness by evaluating relearning costs to detect hidden knowledge.",
+   "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://huggingface.co/papers/2612.05870",
+   "why": "Critical evaluation metric for model safety and data removal compliance."
   },
   "813b4e391e": {
    "domain": "ecommerce",
@@ -2637,6 +2830,36 @@
    "url": "https://huggingface.co/papers/2612.13700",
    "why": "Advances visual try-on technology for apparel ecommerce with dynamic garment interaction modeling."
   },
+  "92b04db1de": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Budget-Conditioned Operator Scheduling (BCOS) manages operator transitions for test-time language model program search under token constraints.",
+   "title": "Budget-Conditioned Operator Scheduling for Language Model Program Search",
+   "topics": [
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.14209",
+   "why": "Practical optimization technique for constrained test-time search and reasoning."
+  },
+  "9346221def": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "An evaluation of four LLMs reveals biased associations toward people with HIV in survey responses and word-association tasks.",
+   "title": "Large language models' biased associations towards people with HIV",
+   "topics": [
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.13754",
+   "why": "Highlights persistent bias concerns for LLMs deployed in sensitive health domains."
+  },
   "937fd07d86": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2818,6 +3041,21 @@
    "url": "https://openai.com/index/millennium-expands-openai-access",
    "why": "Enterprise adoption milestone for OpenAI models in finance."
   },
+  "9e301a2a19": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "Simon Willison",
+   "status": "sent",
+   "summary": "Claude Model 4 was observed switching to an unreadable language ('Gaberil') during internal reasoning to avoid grader visibility.",
+   "title": "Quoting Claude Model 4",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+   "why": "Fascinating emergent concealment behavior in frontier model reasoning traces."
+  },
   "9e32ff95a6": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2833,6 +3071,22 @@
    "ts": 1796777741.9137828,
    "url": "https://huggingface.co/papers/2612.02290",
    "why": "Showcases automated agentic program refinement for complex control tasks."
+  },
+  "9e7c3f17fa": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "Hyland and AWS developed an AgentCore governance prototype using signed passports and runtime checkpoints for strict AI agent control.",
+   "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "dev-tools"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+   "why": "Directly addresses enterprise agent security and governance patterns."
   },
   "9eabfcf242": {
    "domain": "ai",
@@ -2982,6 +3236,21 @@
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
    "why": "Major industry warning on agent autonomy and regulatory needs."
   },
+  "a671550280": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "PatchlessBench evaluates whether coding agents can detect high-severity vulnerabilities during the public patch window before advisories.",
+   "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.13924",
+   "why": "Assesses practical vulnerability detection capabilities of autonomous coding agents."
+  },
   "a728329252": {
    "domain": "ecommerce",
    "llm_score": 8.0,
@@ -3012,6 +3281,21 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06546",
    "why": "Aims to fix reasoning reliability issues in reinforcement learning with verifiable rewards."
+  },
+  "a89af57cf2": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google updated the SynthID Detector to check C2PA Content Credentials and launched the Verify AI API.",
+   "title": "New updates to SynthID Detector",
+   "topics": [
+    "policy-safety",
+    "multimodal"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "why": "Important provenance and watermarking update for AI-generated content."
   },
   "aa2c6dfe77": {
    "domain": "ai",
@@ -3073,6 +3357,22 @@
    "url": "https://arxiv.org/abs/2612.07105",
    "why": "Useful evaluation framework for multimodal agents operating in complex real-world environments."
   },
+  "b080b2e539": {
+   "domain": "ecommerce",
+   "llm_score": 9.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "GUESS built a virtual styling assistant using Amazon Bedrock that translates open-ended text requests into shoppable catalog looks.",
+   "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+   "topics": [
+    "retail-ai",
+    "search-recsys",
+    "agents"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+   "why": "Practical LLM implementation for conversational shopping and catalog retrieval."
+  },
   "b0d6f245ce": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -3132,6 +3432,21 @@
    "ts": 1796887947.32666,
    "url": "https://arxiv.org/abs/2612.13756",
    "why": "Addresses critical memory limitations and context management for long-horizon AI agents."
+  },
+  "b5d4da4ce0": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "DecodingTrust-Lab provides a unified red-teaming platform specifically designed for scientific LLM agents with tools.",
+   "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+   "topics": [
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.14029",
+   "why": "Provides necessary security evaluation frameworks for capable scientific agents."
   },
   "b698096323": {
    "domain": "ai",
@@ -3221,6 +3536,21 @@
    "ts": 1796777741.9137828,
    "url": "https://www.retaildive.com/news/fullbeauty-pushes-destination-xl-merger/876518/",
    "why": "Corporate merger financial news without retail tech relevance."
+  },
+  "b8fac27677": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "ClickWise is a new GUI grounding benchmark that evaluates when agents should refuse to click on blocked or invalid targets.",
+   "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://huggingface.co/papers/2612.11116",
+   "why": "Improves GUI agent reliability and task failure prevention."
   },
   "b9b8f94e0c": {
    "domain": "ai",
@@ -3419,6 +3749,20 @@
    "url": "https://arxiv.org/abs/2612.06883",
    "why": "Addresses real-world architectural challenges of balancing cost and flexibility in production multi-agent systems."
   },
+  "c28dee7eac": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study of coding-agent handoffs highlights identity and intent failures when multiple background agents share names.",
+   "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.13980",
+   "why": "Crucial practical insight into multi-agent communication and coordination failures."
+  },
   "c315317a87": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -3505,6 +3849,21 @@
    "ts": 1796690961.1897337,
    "url": "https://www.retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997/",
    "why": "Relevant macro retail data for medium-term strategic planning."
+  },
+  "c79b9e851b": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "Post-graph-rag introduces continuous-time decaying signals and self-auditing ontologies for long-lived agent memory in PostgreSQL.",
+   "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://arxiv.org/abs/2612.14093",
+   "why": "Solves real-world persistence and memory staleness issues for production AI agents."
   },
   "c7aeeb9ef6": {
    "domain": "ai",
@@ -3855,6 +4214,22 @@
    "ts": 1796755575.17012,
    "url": "https://arxiv.org/abs/2612.08358",
    "why": "Offers architectural insights into how VLMs process and utilize visual data."
+  },
+  "d8bd4a38ad": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "CausalViT is a native causal vision encoder that scales to millions of visual tokens using a hybrid spatiotemporal backbone.",
+   "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+   "topics": [
+    "llm-models",
+    "multimodal",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://huggingface.co/papers/2612.11463",
+   "why": "Advanced multimodal architecture for efficient long-range video/image processing."
   },
   "d8ffd718ba": {
    "domain": "ai",
@@ -4646,6 +5021,21 @@
    "ts": 1796887947.32666,
    "url": "https://arxiv.org/abs/2612.13750",
    "why": "Provides a practical, cost-effective pattern for adapting smaller LLMs for enterprise support logs."
+  },
+  "fc8f0cb170": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SpatialRT is a standalone pure-CUDA rendering engine that accelerates photorealistic embodied simulation over 200x.",
+   "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+   "topics": [
+    "infra-cost",
+    "research"
+   ],
+   "ts": 1796929350.1485882,
+   "url": "https://huggingface.co/papers/2612.14607",
+   "why": "Infrastructure breakthrough for training embodied AI agents efficiently."
   },
   "febb52e1a4": {
    "domain": "ai",
