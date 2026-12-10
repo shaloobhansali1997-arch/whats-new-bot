@@ -608,6 +608,22 @@
    "url": "https://huggingface.co/papers/2612.12225",
    "why": "Important edge model release balancing mobile efficiency with multi-task generation capability."
   },
+  "1eeca6e062": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "Hacker News",
+   "status": "sent",
+   "summary": "A US draft law has been introduced that could potentially restrict the publication of open-weights AI models.",
+   "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+   "topics": [
+    "policy-safety",
+    "open-source",
+    "llm-models"
+   ],
+   "ts": 1796887947.32666,
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "why": "Major regulatory threat to open-weights AI development and builder ecosystem."
+  },
   "1ef36927e5": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -1642,6 +1658,21 @@
    "url": "https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Illustrates the growing influence of gaming virtual goods on real-world retail trends."
   },
+  "5c362c3d49": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Google is launching AI agent 'minis' while Meta expands its Muse AI helper into messaging applications.",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "topics": [
+    "agents",
+    "retail-ai"
+   ],
+   "ts": 1796887947.32666,
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "why": "Highlights consumer-facing expansion of agentic assistants into familiar chat surfaces."
+  },
   "5d1c21f2d8": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -1673,6 +1704,21 @@
    "ts": 1796704435.7626834,
    "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
    "why": "Practical guide on optimizing inference costs and throughput for open-weight models."
+  },
+  "5eea0b7192": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "WeMM-Embedding-Omni introduces a family of universal omnimodal embedding models spanning 0.9B to 35B parameters.",
+   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1796887947.32666,
+   "url": "https://huggingface.co/papers/2612.15097",
+   "why": "Advances multi-modal and cross-task embedding architectures for advanced retrieval and perception."
   },
   "5f4904d937": {
    "domain": "ecommerce",
@@ -1853,6 +1899,21 @@
    "ts": 1796777741.9137828,
    "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
    "why": "Direct primary source on lab safety policy changes."
+  },
+  "6c99b196ea": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A proposed provenance-guided verification method helps AI agents choose secondary checks to avoid shared blind spots.",
+   "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796887947.32666,
+   "url": "https://arxiv.org/abs/2612.13974",
+   "why": "Enhances multi-agent verification reliability by overcoming homogeneous failure modes."
   },
   "6c9de9b35b": {
    "domain": "ai",
@@ -2403,6 +2464,21 @@
    "url": "https://arxiv.org/abs/2612.06375",
    "why": "Improves long-term memory management for production agents."
   },
+  "883758f93f": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "ParetoPush tracks reliability changes as tool calls accumulate to expand the accuracy-efficiency frontier of search agents.",
+   "title": "ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796887947.32666,
+   "url": "https://arxiv.org/abs/2612.14034",
+   "why": "Optimizes the trade-off between search agent accuracy and expensive tool-call overhead."
+  },
   "88bb3f2e19": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -2937,6 +3013,21 @@
    "url": "https://arxiv.org/abs/2612.06546",
    "why": "Aims to fix reasoning reliability issues in reinforcement learning with verifiable rewards."
   },
+  "aa2c6dfe77": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "ELIAS introduces adaptive speculative decoding within the edge-cloud continuum to improve efficient LLM inference.",
+   "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+   "topics": [
+    "infra-cost",
+    "llm-models"
+   ],
+   "ts": 1796887947.32666,
+   "url": "https://arxiv.org/abs/2612.13901",
+   "why": "Improves LLM inference efficiency and cost reduction across edge-cloud setups."
+  },
   "ad7dea88ed": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -3026,6 +3117,21 @@
    "ts": 1796879691.4240804,
    "url": "https://huggingface.co/papers/2612.11322",
    "why": "Theoretical insights into model distillation and architecture limits."
+  },
+  "b424e056b5": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers explore SeaMem, comparing structured evidence access for long-term agent memory against raw long-context reading.",
+   "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796887947.32666,
+   "url": "https://arxiv.org/abs/2612.13756",
+   "why": "Addresses critical memory limitations and context management for long-horizon AI agents."
   },
   "b698096323": {
    "domain": "ai",
@@ -3191,6 +3297,21 @@
    "ts": 1796669684.2523828,
    "url": "https://huggingface.co/papers/2612.07271",
    "why": "Provides crucial evaluation frameworks for agents handling sensitive device operations and payments."
+  },
+  "bbd0e49b6e": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Data from Citadel Securities and Ramp suggests AI's Jevons paradox driving infrastructure spending is showing cracks.",
+   "title": "AI’s Jevons paradox may be losing steam",
+   "topics": [
+    "ai-business",
+    "infra-cost"
+   ],
+   "ts": 1796887947.32666,
+   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "why": "Signals potential shifts in corporate AI infrastructure spending and economic sustainability."
   },
   "bd4d97a731": {
    "domain": "ai",
@@ -3793,6 +3914,22 @@
    "ts": 1796755575.17012,
    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "why": "Too thin on technical details to be useful for builders."
+  },
+  "db37a8d91c": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Spec2Repo is a new benchmark designed to test coding agents on software generation from behavioral specifications.",
+   "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1796887947.32666,
+   "url": "https://huggingface.co/papers/2612.13254",
+   "why": "Crucial evaluation framework for assessing autonomous coding agents' capability from scratch."
   },
   "dcd5cf6e40": {
    "domain": "ai",
@@ -4494,6 +4631,21 @@
    "ts": 1796669684.2523828,
    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
    "why": "General commentary on AI detection limitations with little technical substance."
+  },
+  "fc55a24f9a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "FineSum proposes a compact 8B parameter LLM for enterprise issue summarization and KB retrieval via teacher distillation.",
+   "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+   "topics": [
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1796887947.32666,
+   "url": "https://arxiv.org/abs/2612.13750",
+   "why": "Provides a practical, cost-effective pattern for adapting smaller LLMs for enterprise support logs."
   },
   "febb52e1a4": {
    "domain": "ai",
