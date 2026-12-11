@@ -30,6 +30,22 @@
    "url": "https://arxiv.org/abs/2612.11786",
    "why": "Useful analysis of prompt optimization techniques for developers."
   },
+  "0231bba7f3": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "SwiftMem introduces a lightweight, token-efficient memory system for LLM agents using plain files and simple tools.",
+   "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "llm-models"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://arxiv.org/abs/2612.15525",
+   "why": "Addresses token overhead and memory bottlenecks in practical agent architectures."
+  },
   "0357812ed7": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -450,6 +466,21 @@
    "ts": 1796974036.524619,
    "url": "https://arxiv.org/abs/2612.15908",
    "why": "Raises critical security implications regarding weight-space access and model integrity."
+  },
+  "136c2debc7": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A hierarchical semantic residual learning framework addresses scalability challenges in industrial-scale recommendation systems.",
+   "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+   "topics": [
+    "search-recsys",
+    "ai-business"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://arxiv.org/abs/2612.15929",
+   "why": "Directly impacts recommendation and retrieval performance for large ecommerce catalogs."
   },
   "14fd495f21": {
    "domain": "ai",
@@ -1232,6 +1263,20 @@
    "url": "https://arxiv.org/abs/2612.13755",
    "why": "Advances multi-agent communication capabilities and emergent symbolic understanding."
   },
+  "347d71f1c4": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Hugging Face blog post discusses petabyte-scale streaming copies from Amazon S3 to Hugging Face Buckets, but contains no actual text content.",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "why": "Too thin to provide actionable information."
+  },
   "349bca1a08": {
    "domain": "ai",
    "llm_score": 2.0,
@@ -1851,6 +1896,20 @@
    "url": "https://arxiv.org/abs/2612.08011",
    "why": "Crucial infrastructure for debugging and evaluating local agent execution paths."
   },
+  "4ca305deaf": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Critical unpatched vulnerabilities were discovered in the widely used orjson Python JSON parsing library.",
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "why": "Operational security risk for backend applications handling untrusted JSON payloads."
+  },
   "4cce778329": {
    "domain": "ecommerce",
    "llm_score": 7.5,
@@ -1956,6 +2015,20 @@
    "ts": 1796777741.9137828,
    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
    "why": "New model capability integrated directly into major consumer search infrastructure."
+  },
+  "5420415420": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Senator Elizabeth Warren signaled intent to target AI executives with accountability measures and potential criminal penalties.",
+   "title": "Elizabeth Warren is sharpening her knives for AI industry",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+   "why": "Regulatory oversight trends affecting corporate AI deployment and executive liability."
   },
   "550e879ddd": {
    "domain": "ai",
@@ -2320,6 +2393,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
    "why": "Streamlines developer data pipelines for fine-tuning models."
   },
+  "63ac3dcd48": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "A long-time Google engineer has publicly resigned citing concerns over AI weapons development and the reckless pace of AI deployment.",
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "why": "Notable industry governance and safety news regarding major lab shifts."
+  },
   "642413a7ad": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2603,6 +2690,21 @@
    "ts": 1796713052.9609683,
    "url": "https://huggingface.co/papers/2612.04855",
    "why": "Streamlines 3D asset creation workflows which are increasingly relevant for ecommerce visualization."
+  },
+  "715e70014b": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "CUPA uses LLM counterfactual profiles for direct uplift learning in advertiser rebate allocation on online platforms.",
+   "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+   "topics": [
+    "ai-business",
+    "ecommerce-trends"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://arxiv.org/abs/2612.16098",
+   "why": "Applies LLMs to advertiser-side incentives and platform budget optimization."
   },
   "7176bbe472": {
    "domain": "ai",
@@ -2942,6 +3044,20 @@
    "ts": 1796777741.9137828,
    "url": "https://arxiv.org/abs/2612.08550",
    "why": "Notable agentic auditing framework with practical financial workflow implications."
+  },
+  "81558f0d65": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "TechCrunch reports on Nvidia CEO Jensen Huang testifying in Congress regarding chip diversion.",
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "why": "Mostly political and regulatory news rather than core AI capabilities or ecommerce tech."
   },
   "81e62a3cee": {
    "domain": "ai",
@@ -3334,6 +3450,20 @@
    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
    "why": "Pure trivia without practical value."
   },
+  "8cfcb627df": {
+   "domain": "other",
+   "llm_score": 5.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "sqlite-utils version 4.3 adds new CLI features for creating and updating migration files.",
+   "title": "sqlite-utils 4.3",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+   "why": "Minor developer tooling update, peripheral to the reader's core focus."
+  },
   "8d1d48ee03": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -3348,6 +3478,20 @@
    "ts": 1796950906.8774402,
    "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
    "why": "Practical architectural guide for low-latency voice agent implementations."
+  },
+  "8d7e6c0158": {
+   "domain": "other",
+   "llm_score": 5.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Simon Willison covers sqlite-utils migrations for repeatably applying schema changes to a SQLite database.",
+   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+   "why": "Developer utility post, but minor relevance to AI/LLMs or ecommerce."
   },
   "8e3170efe6": {
    "domain": "ai",
@@ -4442,6 +4586,21 @@
    "ts": 1796777741.9137828,
    "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
    "why": "Retail brand performance update."
+  },
+  "c1f0658109": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Anthropic CEO Dario Amodei advocates for the TRACE Act, raising concerns from open-source LLM advocates.",
+   "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+   "topics": [
+    "policy-safety",
+    "open-source"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "why": "Major lab policy push that could significantly impact the future of open-weight models."
   },
   "c20824d686": {
    "domain": "ai",
@@ -5614,6 +5773,22 @@
    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "why": "Important regulatory and policy sentiment shift impacting open-source AI developers."
   },
+  "ed8630632a": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Search-Engine Bench evaluates coding agents on building and optimizing full-stack search engines.",
+   "title": "Can Coding Agents Build Search Engines?",
+   "topics": [
+    "agents",
+    "search-recsys",
+    "dev-tools"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://huggingface.co/papers/2612.16984",
+   "why": "Crucial benchmark for assessing advanced agentic capabilities in building core retrieval infrastructure."
+  },
   "edd33ae5f1": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -5821,6 +5996,21 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06385",
    "why": "Crucial for building robust, self-improving agents that handle production environment shifts."
+  },
+  "f5ce7f711b": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "AI agent Instinct launches its own app as platforms like WhatsApp restrict automated assistant bots.",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796994681.6584733,
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "why": "Highlights distribution challenges and platform policy shifts for consumer-facing AI agents."
   },
   "f5e8afd938": {
    "domain": "ai",
