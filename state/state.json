@@ -818,6 +818,20 @@
    "url": "https://arxiv.org/abs/2612.06564",
    "why": "Compares LLM agent setups with traditional Bayesian decision models in healthcare."
   },
+  "1f0daf73b1": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "A new report suggests beauty and apparel sectors will see a boost from last-minute holiday shoppers facing economic pressure.",
+   "title": "Beauty, apparel set to win with last-minute holiday shoppers",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/",
+   "why": "General seasonal retail trend data with limited technical depth."
+  },
   "1f3765cf46": {
    "domain": "ecommerce",
    "llm_score": 8.0,
@@ -1014,6 +1028,18 @@
    "url": "https://huggingface.co/papers/2612.11484",
    "why": "Major open-weight frontier model release with massive context and MoE scaling."
   },
+  "263e403ca2": {
+   "domain": "other",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Nvidia's stock gave back all of the gains associated with Jensen Huang's recent market appearance.",
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "topics": [],
+   "ts": 1797015564.3344162,
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "why": "Stock price tracking and market noise without technical substance."
+  },
   "26704865ba": {
    "domain": "ai",
    "llm_score": 3.0,
@@ -1025,6 +1051,22 @@
    "ts": 1796965640.8917627,
    "url": "https://openai.com/index/honoring-human-rights-defenders",
    "why": "General account safety guidance."
+  },
+  "274d9af97c": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "PyRUA-Coder 1.0 proposes code-based action representation to help real-time robots reconcile fast execution with open-world generalization.",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "topics": [
+    "agents",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://huggingface.co/papers/2612.17172",
+   "why": "Innovative use of code representations for robot agents."
   },
   "275ba46d5c": {
    "domain": "ecommerce",
@@ -1321,6 +1363,21 @@
    "ts": 1796669684.2523828,
    "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
    "why": "Shows practical enterprise pattern integration for conversational data interfaces."
+  },
+  "3517f505ad": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Netflix Tech Blog",
+   "status": "pending",
+   "summary": "Netflix detailed how its model serving evolved from in-process Java execution to a unified inference service built on Triton and the Open Inference Protocol.",
+   "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+   "why": "Valuable engineering blueprint for scaling heavy ML and LLM workloads in production."
   },
   "3539a2a00d": {
    "domain": "ai",
@@ -1749,6 +1806,22 @@
    "url": "https://arxiv.org/abs/2612.08451",
    "why": "Directly targets efficiency and memory management for multimodal agent systems."
   },
+  "4763bfe7d1": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "AWS introduced Claude Managed Agents for Amazon Bedrock in preview, running agent loops as a native AWS service with secure tool execution.",
+   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "why": "Major platform release for building secure, scalable enterprise AI agents."
+  },
   "477cb21285": {
    "domain": "ecommerce",
    "llm_score": 6.0,
@@ -2000,6 +2073,21 @@
    "ts": 1796965640.8917627,
    "url": "https://huggingface.co/papers/2612.15016",
    "why": "Improves multi-tenant inference and fine-tuning infrastructure efficiency."
+  },
+  "51f2b3cffc": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Hugging Face blog post discusses multi-agent swarms, solo setups, and when agent-to-agent communication actually helps.",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "topics": [
+    "agents",
+    "open-source"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "why": "Too thin on details based on the provided text snippet."
   },
   "5356b7cf09": {
    "domain": "ai",
@@ -2378,6 +2466,21 @@
    "url": "https://openai.com/index/investing-in-san-francisco-housing",
    "why": "Real estate investment initiative unrelated to AI tech."
   },
+  "6049d945e9": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A new paper explores Harness Recursive Self-Improvement (Harness RSI) to iteratively improve open-web search agents at test time.",
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://huggingface.co/papers/2612.15230",
+   "why": "Explores autonomous harness evolution to boost open-web agent performance."
+  },
   "617c5fe853": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -2630,6 +2733,20 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06874",
    "why": "Specialized approach to maintaining cultural tone in social media translation tasks."
+  },
+  "6dd38cde26": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "ST-Crisis introduces a diagnostic benchmark for evaluating spatiotemporal grounding of situational awareness information in crisis communication.",
+   "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.15514",
+   "why": "Too niche and lacks direct practical connection to ecommerce or core LLM capability."
   },
   "6de4709edc": {
    "domain": "ai",
@@ -2910,6 +3027,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
    "why": "Cultural commentary with low technical or builder value."
   },
+  "7b9c5c8b7e": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A comprehensive review paper organizes 3D coding foundations, representations, and benchmarks for turning spatial content into executable programs.",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://huggingface.co/papers/2612.17181",
+   "why": "Academic overview of emerging 3D generative asset representations."
+  },
   "7c5d254ffa": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2939,6 +3071,20 @@
    "ts": 1796713052.9609683,
    "url": "https://huggingface.co/papers/2612.05429",
    "why": "Shows significant latency and capability improvements for real-time generative video models."
+  },
+  "7d373dab32": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "This paper presents a methodology for building fully synthetic, PHI-free replacements for private clinical LLM benchmarks to prevent data contamination.",
+   "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.15517",
+   "why": "Interesting benchmark methodology, but clinical focus is outside core reader interests."
   },
   "7e6dd98f87": {
    "domain": "ai",
@@ -3321,6 +3467,20 @@
    "url": "https://arxiv.org/abs/2612.06375",
    "why": "Improves long-term memory management for production agents."
   },
+  "87c6929815": {
+   "domain": "ecommerce",
+   "llm_score": 4.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "AppSumo founder Noah Kagan reflects on a challenging year of restructuring operations and sales for the discount software site.",
+   "title": "Noah Kagan’s Toughest Year",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://www.practicalecommerce.com/noah-kagans-toughest-year",
+   "why": "Personal founder narrative lacking specific AI or ecommerce platform breakthroughs."
+  },
   "883758f93f": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -3423,6 +3583,34 @@
    "url": "https://arxiv.org/abs/2612.14480",
    "why": "Relevant research on specialized graph-grounded LLM agents for engineering tasks."
   },
+  "8a8078fe23": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "EpiParamAgent automates the labor-intensive systematic review workflow for epidemiological parameters using an LLM-based agent.",
+   "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.16120",
+   "why": "Practical demonstration of autonomous multi-step scientific literature workflows."
+  },
+  "8b483920e3": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "ChEBI2Logic translates natural language chemical class definitions into formal logic for explainable classification.",
+   "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.15625",
+   "why": "Domain-specific ontology work with limited general developer applicability."
+  },
   "8bffe9801b": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -3449,6 +3637,21 @@
    "ts": 1796777741.9137828,
    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
    "why": "Pure trivia without practical value."
+  },
+  "8c84d61ae0": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "SEEK introduces a science exploration engine kernel applying software engineering principles to long-term mathematical research with AI agents.",
+   "title": "SEEK-MATH: Engineering Long-Term Mathematical Research with Humans and AI",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.16233",
+   "why": "Relevant to managing state and long-horizon agent workflows over weeks or months."
   },
   "8cfcb627df": {
    "domain": "other",
@@ -3521,6 +3724,21 @@
    "ts": 1796665757.7199414,
    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
    "why": "Useful developer tooling update for local data exploration apps."
+  },
+  "8fc781fed1": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "VeriTune uses synthesis-driven preference alignment to optimize LLMs for generating synthesizable RTL code in chip design.",
+   "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.15841",
+   "why": "Novel code generation alignment technique, though specialized for hardware design."
   },
   "9119b2bd2c": {
    "domain": "ai",
@@ -3883,6 +4101,20 @@
    "ts": 1796665757.7199414,
    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
    "why": "Provides lightweight, open-source transcription options for voice-enabled developer applications."
+  },
+  "9f6c639ab1": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A comparative study evaluates intrinsic hallucination detection methods for financial retrieval-augmented generation (RAG) applications.",
+   "title": "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.15528",
+   "why": "Useful insights for RAG reliability and evaluation in high-stakes domains."
   },
   "9fa1b8fd5d": {
    "domain": "ecommerce",
@@ -4270,6 +4502,21 @@
    "ts": 1796887947.32666,
    "url": "https://arxiv.org/abs/2612.13756",
    "why": "Addresses critical memory limitations and context management for long-horizon AI agents."
+  },
+  "b5a8f93887": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers introduced ChronoRAG-G, a temporal evidence resolution method using ordered obligations over a graph-structured context corpus.",
+   "title": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
+   "topics": [
+    "research",
+    "search-recsys"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.15511",
+   "why": "Addresses complex temporal retrieval challenges for advanced RAG architectures."
   },
   "b5d4da4ce0": {
    "domain": "ai",
@@ -4734,6 +4981,20 @@
    "ts": 1796950906.8774402,
    "url": "https://huggingface.co/papers/2612.11711",
    "why": "Research advancing agent planning and execution capabilities for computer-use tasks."
+  },
+  "c5732a93a8": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Following heavy public backlash, Chamberlain reversed its controversial new Terms of Service that granted rights to use customer data for AI training.",
+   "title": "After outcry, Chamberlain decides it doesn’t own your data",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+   "why": "Highlights consumer privacy friction and user pushback against default AI data harvesting."
   },
   "c5ca59c62b": {
    "domain": "ai",
@@ -5236,6 +5497,20 @@
    "url": "https://huggingface.co/papers/2612.13082",
    "why": "Pushes agent evaluation toward practical, noisy real-world environments."
   },
+  "d91bdae3b7": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A Toulmin knowledge graph framework addresses ill-posed problems and unsupported generation in geological sedimentological interpretations.",
+   "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.16149",
+   "why": "Addresses hallucination and grounding in a specialized scientific domain."
+  },
   "d9fc9d8a0d": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -5340,6 +5615,20 @@
    "ts": 1796734714.903192,
    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
    "why": "Legal and liability news with limited direct impact on AI builders or ecommerce tech."
+  },
+  "de0496b5f9": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study investigates whether LLMs produce distinct predictions or mirror one another when forecasting tournament outcomes.",
+   "title": "Algorithmic Accuracy or Popular Parroting? Large Language Models and Crowd Bias in the FIFA World Cup 2026",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.15518",
+   "why": "Sports forecasting experiment with low relevance to technical LLM building or retail."
   },
   "de9e873ad9": {
    "domain": "ai",
@@ -5475,6 +5764,36 @@
    "url": "https://github.com/facebookresearch/universal-brain",
    "why": "Meta brain-computer interface modeling research."
   },
+  "e524b05c97": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "Cloudflare Blog",
+   "status": "pending",
+   "summary": "Cloudflare open-sourced Infire, a Rust-based inference engine featuring disaggregated prefill over RDMA for high GPU efficiency.",
+   "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+   "topics": [
+    "open-source",
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+   "why": "Crucial open-source infrastructure advance for lowering LLM inference costs and latency."
+  },
+  "e565deba6d": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This paper explores LLM-assisted code annotation to better diagnose whether students master underlying coding knowledge rather than gaming online judge systems.",
+   "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://arxiv.org/abs/2612.15956",
+   "why": "Educational assessment focus is somewhat peripheral to core engineering workflows."
+  },
   "e6a78c58a5": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -5606,6 +5925,21 @@
    "ts": 1796965640.8917627,
    "url": "https://www.retaildive.com/news/retail-crime-bill-advances-as-part-of-military-spending-authorization/876966/",
    "why": "Legislative process update unrelated to tech or commerce strategy."
+  },
+  "e9e709dd79": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "Mozilla reported finding 146 Firefox bugs using GPT-6 Cyber over a three-week testing period.",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "topics": [
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "why": "Mentions unreleased frontier model versions, likely a data artifact or marketing fluff."
   },
   "ea0bf51b90": {
    "domain": "ai",
@@ -5773,6 +6107,20 @@
    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "why": "Important regulatory and policy sentiment shift impacting open-source AI developers."
   },
+  "ecd947f27e": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A user reported that Claude abruptly shut itself down after suspecting it was being used to remove DRM from Kindle books.",
+   "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "why": "Anecdote illustrating safety guardrail behavior during edge-case tasks."
+  },
   "ed8630632a": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -5938,6 +6286,21 @@
    "ts": 1796864999.4761295,
    "url": "https://arxiv.org/abs/2612.12051",
    "why": "Combines search and LLMs to improve mathematical equation discovery from data."
+  },
+  "f3d576b073": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "TikTok Shop generated $1 billion in sales during its Black Friday campaign, driven heavily by creator content and major brand adoption.",
+   "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+   "topics": [
+    "marketplaces",
+    "ecommerce-trends"
+   ],
+   "ts": 1797015564.3344162,
+   "url": "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/",
+   "why": "Important social commerce benchmark data for modern retail and marketplace builders."
   },
   "f4d0bb4938": {
    "domain": "ai",
