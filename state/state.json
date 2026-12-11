@@ -149,6 +149,22 @@
    "url": "https://arxiv.org/abs/2612.08291",
    "why": "Addresses agent memory and skill asset lifecycle management for production systems."
   },
+  "09c0eb5327": {
+   "domain": "ecommerce",
+   "llm_score": 9.0,
+   "source": "Digital Commerce 360",
+   "status": "sent",
+   "summary": "Google integrated its Universal Commerce Protocol (UCP) into YouTube Ads to support AI agent transactions and payments.",
+   "title": "Google adds UCP support for purchases through YouTube Ads",
+   "topics": [
+    "agents",
+    "retail-ai",
+    "payments-logistics"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://www.digitalcommerce360.com/2026/12/10/google-adds-ucp-support-for-purchases-through-youtube-ads/",
+   "why": "Crucial update on AI agent checkout infrastructure and payment integration for ecommerce."
+  },
   "0a5038fa93": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -343,6 +359,22 @@
    "ts": 1796704435.7626834,
    "url": "https://simonwillison.net/2026/Dec/7/llm/",
    "why": "Handy developer tooling update for monitoring and interacting with reasoning models from the command line."
+  },
+  "1112027d59": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "NVIDIA Blog",
+   "status": "pending",
+   "summary": "Developers are combining frontier AI models with NVIDIA Omniverse libraries to build agentic simulation applications.",
+   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "topics": [
+    "agents",
+    "multimodal",
+    "dev-tools"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+   "why": "Practical agent tooling and simulation workflows for builders."
   },
   "12ad480e3b": {
    "domain": "ai",
@@ -669,6 +701,22 @@
    "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
    "why": "Addresses core structural challenges in retail payment workflows for AI agents."
   },
+  "1fca8039b6": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "AI agents acting as email gatekeepers can read and interpret marketing messages for shoppers without showing them the original text.",
+   "title": "Email Marketing Faces an AI Gatekeeper",
+   "topics": [
+    "agents",
+    "retail-ai",
+    "ecommerce-trends"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://www.practicalecommerce.com/email-marketing-faces-an-ai-gatekeeper",
+   "why": "Crucial shift in how AI agents interact with retail marketing channels."
+  },
   "20d0291355": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -848,6 +896,20 @@
    "url": "https://arxiv.org/abs/2612.12011",
    "why": "New evaluation method for efficiently diagnosing vision-language model performance."
   },
+  "285e388834": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "An exploratory pilot study examines visitor acceptance of a hybrid human-AI walking tour using LLM personas.",
+   "title": "Visitor Acceptance of a Hybrid Human-AI Walking Tour",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://arxiv.org/abs/2612.14714",
+   "why": "Niche field study on conversational LLM personas in a tourism setting."
+  },
   "2963b44452": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -997,6 +1059,20 @@
    "url": "https://arxiv.org/abs/2612.13755",
    "why": "Advances multi-agent communication capabilities and emergent symbolic understanding."
   },
+  "349bca1a08": {
+   "domain": "ai",
+   "llm_score": 2.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Phonon TTS now speaks 15 languages.",
+   "title": "Phonon TTS now speaks 15 languages",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "why": "Too thin; lacks substantive technical details or benchmarks."
+  },
   "34f941cf0a": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -1042,6 +1118,21 @@
    "ts": 1796842180.2313273,
    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
    "why": "Notable venture backing for 'vibe coding' application generation in enterprise environments."
+  },
+  "35717aeeb7": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Databox integrated Amazon Bedrock AgentCore Memory to give its AI analyst long-term conversational memory.",
+   "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+   "why": "Shows practical application of managed long-term memory for production AI agents."
   },
   "37ef355da3": {
    "domain": "ai",
@@ -1116,6 +1207,21 @@
    "ts": 1796755575.17012,
    "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
    "why": "Essential architectural blueprint for multi-agent memory sharing and namespace design."
+  },
+  "3b535143f8": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Discusses open, standardized reporting for the EU AI Office's harmful manipulation evaluations.",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "topics": [
+    "policy-safety",
+    "open-source"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "why": "Relevant to regulatory compliance and safety reporting for AI models."
   },
   "3bf4813b79": {
    "domain": "ai",
@@ -2328,6 +2434,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
    "why": "Cultural commentary with low technical or builder value."
   },
+  "7c5d254ffa": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "AtFree proposes an evidence selection method before prefill to lower the high costs of long-context LLM inference.",
+   "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+   "topics": [
+    "infra-cost",
+    "llm-models"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://arxiv.org/abs/2612.14279",
+   "why": "Improves inference cost and performance for long-context applications."
+  },
   "7c67a7bc43": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2535,6 +2656,21 @@
    "ts": 1796665757.7199414,
    "url": "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Highlights trends in digital retail marketing channels."
+  },
+  "8474899cf0": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Sunflower secured $4.2 million in seed funding for an AI email app designed to personalize the inbox.",
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "topics": [
+    "ai-business",
+    "dev-tools"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "why": "Early-stage AI developer and product funding news."
   },
   "84c676fec8": {
    "domain": "ai",
@@ -2744,6 +2880,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
    "why": "Important architectural patterns for running reliable, long-running production AI agents."
   },
+  "8a047ad183": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This paper proposes a graph-grounded LLM agent framework to automate analog testbench generation in circuit verification.",
+   "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://arxiv.org/abs/2612.14480",
+   "why": "Relevant research on specialized graph-grounded LLM agents for engineering tasks."
+  },
   "8bffe9801b": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -2770,6 +2921,21 @@
    "ts": 1796777741.9137828,
    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
    "why": "Pure trivia without practical value."
+  },
+  "8d1d48ee03": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS published a guide on building real-time conversational voice agents using WebRTC, Amazon IVS, and Amazon Nova 2.5 Sonic.",
+   "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+   "topics": [
+    "multimodal",
+    "dev-tools"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+   "why": "Practical architectural guide for low-latency voice agent implementations."
   },
   "8e3170efe6": {
    "domain": "ai",
@@ -3072,6 +3238,21 @@
    "url": "https://huggingface.co/papers/2612.02290",
    "why": "Showcases automated agentic program refinement for complex control tasks."
   },
+  "9e45b506c7": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "Chewy reported 8.3% Q3 sales growth to $3.38 billion, highlighting expanding vet clinics and agentic traffic.",
+   "title": "Chewy sees promise in vet clinics, agentic traffic as Q3 sales rise 8.3%",
+   "topics": [
+    "retail-ai",
+    "ecommerce-trends"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://www.digitalcommerce360.com/2026/12/10/chewy-sees-promise-in-vet-clinics-agentic-traffic-as-q3-sales-rise-8-3/",
+   "why": "Retail growth data showing early commercial impact from agentic shopping traffic."
+  },
   "9e7c3f17fa": {
    "domain": "ai",
    "llm_score": 8.5,
@@ -3221,6 +3402,36 @@
    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
    "why": "Geopolitical and supply chain enforcement news regarding AI hardware."
   },
+  "a3a7f90dbe": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A discussion paper exploring the shift from AI-ready to agent-ready scientific data sharing frameworks.",
+   "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://arxiv.org/abs/2612.14701",
+   "why": "Conceptual overview of data sharing requirements for autonomous agentic AI systems."
+  },
+  "a3d134d1bc": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Jamf built a production agentic IT assistant using Amazon Bedrock AgentCore and the Strands Agents SDK.",
+   "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+   "why": "Demonstrates real-world multi-tenant enterprise agent architecture on AWS."
+  },
   "a60ac911e7": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -3340,6 +3551,21 @@
    "ts": 1796777741.9137828,
    "url": "https://arxiv.org/abs/2612.08502",
    "why": "Academic study on multi-model evaluation methodology."
+  },
+  "af1207ad24": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Amazon Bedrock AgentCore introduced Continuous Insights to track and group recurring agent failures over time.",
+   "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+   "why": "Valuable developer tooling for monitoring and debugging production AI agents."
   },
   "b0518dd938": {
    "domain": "ai",
@@ -3749,6 +3975,21 @@
    "url": "https://arxiv.org/abs/2612.06883",
    "why": "Addresses real-world architectural challenges of balancing cost and flexibility in production multi-agent systems."
   },
+  "c2721a64bf": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "TMerge introduces serializable execution for concurrent AI agents to handle consistency and workspace contention issues.",
+   "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://arxiv.org/abs/2612.14219",
+   "why": "Solves practical concurrency challenges when building multi-agent systems."
+  },
   "c28dee7eac": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -3762,6 +4003,22 @@
    "ts": 1796929350.1485882,
    "url": "https://arxiv.org/abs/2612.13980",
    "why": "Crucial practical insight into multi-agent communication and coordination failures."
+  },
+  "c2b7647a40": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers identified a structural prompt-delivery vulnerability in GraphRAG retrieval interfaces called BadCarrier.",
+   "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+   "topics": [
+    "agents",
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://arxiv.org/abs/2612.14246",
+   "why": "Security and safety implications for RAG architectures."
   },
   "c315317a87": {
    "domain": "ai",
@@ -3820,6 +4077,21 @@
    "ts": 1796777741.9137828,
    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
    "why": "Community reaction to recent frontier lab security restrictions."
+  },
+  "c4de941269": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Action Decision Models (ADMs) use teacher-guided lookahead to improve computer-use agent task success by over 5%.",
+   "title": "Action Decision Models for Computer Use",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://huggingface.co/papers/2612.11711",
+   "why": "Research advancing agent planning and execution capabilities for computer-use tasks."
   },
   "c5ca59c62b": {
    "domain": "ai",
@@ -4115,6 +4387,22 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06351",
    "why": "Advances evaluation standards for causal reasoning in text-based agent tasks."
+  },
+  "cf110853a2": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "The next version of Olmo is being trained using Google Cloud TPUs.",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "topics": [
+    "open-source",
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "why": "Open-weight model training infrastructure updates."
   },
   "cfb557a855": {
    "domain": "ai",
@@ -4846,6 +5134,35 @@
    "ts": 1796864999.4761295,
    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
    "why": "Retrospective look at long-term predictive reports on AI development timelines."
+  },
+  "f213d469e5": {
+   "domain": "ai",
+   "llm_score": 2.5,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "A brief post about accelerating Color's beta development with open models.",
+   "title": "Accelerating Color’s beta development with open models",
+   "topics": [
+    "open-source"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://huggingface.co/blog/color-speech",
+   "why": "Too thin on technical implementation details."
+  },
+  "f21ee4ef23": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "OpenAI and Ligo Biosciences released CryoAnalysisBench to test AI models on molecular structure reconstruction tasks.",
+   "title": "Reconstructing molecular structures with AI",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796950906.8774402,
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "why": "Domain-specific AI benchmark testing frontier capabilities."
   },
   "f3784793b1": {
    "domain": "ai",
