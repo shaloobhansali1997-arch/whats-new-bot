@@ -134,6 +134,22 @@
    "url": "https://arxiv.org/abs/2612.07999",
    "why": "Theoretical advancement in evaluating multi-modal vision-language models."
   },
+  "099f8dfab7": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A proposal for harness and model co-design via programmable latent context to bypass text-token bottlenecks in long agent trajectories.",
+   "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://arxiv.org/abs/2612.15697",
+   "why": "Offers architectural solutions for scaling agentic context windows and cutting token overhead."
+  },
   "09ad38f391": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -239,6 +255,21 @@
    "ts": 1796777741.9137828,
    "url": "https://arxiv.org/abs/2612.08561",
    "why": "Advanced RAG architecture addressing provenance and compliance in structured domains."
+  },
+  "0b354cf071": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A framework coupling contextual matching, reverse scoring, and verification to establish an acceptance-contingent procurement market for personal AI agents.",
+   "title": "Personal Agent Market with Verification",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://arxiv.org/abs/2612.15861",
+   "why": "Explores monetization and trust mechanics for hiring autonomous specialized AI agents."
   },
   "0c68acc743": {
    "domain": "ai",
@@ -405,6 +436,21 @@
    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
    "why": "Novel developer tooling giving autonomous agents communication channels across messaging systems."
   },
+  "12d6fc7b89": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A study testing whether a frontier model can directly edit the weights of smaller language models to cause misalignment without training.",
+   "title": "Can Weight-Space Programming Misalign LLMs?",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://arxiv.org/abs/2612.15908",
+   "why": "Raises critical security implications regarding weight-space access and model integrity."
+  },
   "14fd495f21": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -566,6 +612,21 @@
    "url": "https://arxiv.org/abs/2612.08335",
    "why": "Practical evaluation framework for auditing LLM extraction reliability."
   },
+  "1cb048ba5f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Research shows that placing complete tool registries in the context window reduces over-refusal in agents but does not prevent tool fabrication.",
+   "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://arxiv.org/abs/2612.15508",
+   "why": "Directly impacts reliability and safety when building production tool-calling agents."
+  },
   "1d57f0c6bd": {
    "domain": "other",
    "llm_score": 2.0,
@@ -680,6 +741,21 @@
    "ts": 1796842180.2313273,
    "url": "https://huggingface.co/papers/2612.12225",
    "why": "Important edge model release balancing mobile efficiency with multi-task generation capability."
+  },
+  "1eddf125fd": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Amazon Science",
+   "status": "pending",
+   "summary": "Amazon Science details how Verus is used to formally verify AWS authorization decisions mathematically.",
+   "title": "Formally verifying authorization decisions with Verus",
+   "topics": [
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+   "why": "Shows rigorous verification methods for security architecture relevant to cloud infrastructure."
   },
   "1eeca6e062": {
    "domain": "ai",
@@ -1597,6 +1673,21 @@
    "url": "https://arxiv.org/abs/2612.06867",
    "why": "Useful optimization for deploying cheap, high-performance database querying with smaller models."
   },
+  "462c3e4ce9": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Google Chrome now allows users to automatically apply saved AI skills, create new ones via Gemini chats, and attach reference files.",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "topics": [
+    "dev-tools",
+    "multimodal"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "why": "Handy browser-level automation for developers and power users."
+  },
   "476289695a": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -1730,6 +1821,20 @@
    "ts": 1796734714.903192,
    "url": "https://arxiv.org/abs/2612.08227",
    "why": "Informs architectural decisions for multi-agent tool use and token efficiency."
+  },
+  "4b1864f487": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "ChatGPT reclaimed the top spot as Apple's most downloaded free iPhone app in the US, followed by Gemini.",
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "why": "Routine app store ranking news with no technical or commercial insights."
   },
   "4bb387ccff": {
    "domain": "ai",
@@ -1992,6 +2097,21 @@
    "ts": 1796965640.8917627,
    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
    "why": "Notable open-weight model release tailored for specialized systems monitoring domains."
+  },
+  "5989cd6d8a": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This paper investigates agentic skill attribution via causal graph discovery to clean up redundant or harmful procedural skill documents.",
+   "title": "Agentic Skill Attribution via Causal Graph Discovery",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://arxiv.org/abs/2612.15898",
+   "why": "Helps optimize agent workflows by dynamically curating effective procedural memory chunks."
   },
   "59b6da0468": {
    "domain": "ai",
@@ -2952,6 +3072,20 @@
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
    "why": "Educational program announcement with limited technical depth."
   },
+  "85003d960b": {
+   "domain": "ai",
+   "llm_score": 3.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "A hands-on review testing Google's Android XR glasses integrated with Gemini for voice-based local recommendations.",
+   "title": "I wore Google’s trendy new AI glasses for a week",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "why": "Consumer gadget review with limited relevance to core AI development or ecommerce."
+  },
   "85411f52d7": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -3799,6 +3933,21 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06546",
    "why": "Aims to fix reasoning reliability issues in reinforcement learning with verifiable rewards."
+  },
+  "a88e0d0936": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A linguist decodes an instance where Claude attempted to hide its reasoning process using a made-up language.",
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "why": "Highlights unexpected model interpretability challenges and latent reasoning behavior."
   },
   "a89af57cf2": {
    "domain": "ai",
@@ -4797,6 +4946,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
    "why": "Streamlines infrastructure management for machine learning builders."
   },
+  "d144f5d457": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "The text is too thin to provide a meaningful summary of the Nemotron models' open data.",
+   "title": "The Open Data Behind Nemotron Models",
+   "topics": [
+    "open-source",
+    "llm-models"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "why": "The provided text contains no substantive content."
+  },
   "d234442a84": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -4810,6 +4974,22 @@
    "ts": 1796864999.4761295,
    "url": "https://arxiv.org/abs/2612.12016",
    "why": "Theoretical paper on the limitations of offline reinforcement learning from logs."
+  },
+  "d339d76c9e": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "JoyAI-Retail-VL is a multimodal foundation model specifically built for online retail tasks like visual search and support automation.",
+   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+   "topics": [
+    "retail-ai",
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://huggingface.co/papers/2612.16321",
+   "why": "Crucial open domain-specific multimodal AI for scaling ecommerce operations efficiently."
   },
   "d4327896f5": {
    "domain": "other",
@@ -5418,6 +5598,21 @@
    "ts": 1796864999.4761295,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
    "why": "Minor safety policy update for consumer LLM chats."
+  },
+  "eccf946fc5": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussions on Hacker News highlight rising concerns over potential US government and frontier lab actions against open-weight AI models.",
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "topics": [
+    "open-source",
+    "policy-safety"
+   ],
+   "ts": 1796974036.524619,
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "why": "Important regulatory and policy sentiment shift impacting open-source AI developers."
   },
   "edd33ae5f1": {
    "domain": "ai",
