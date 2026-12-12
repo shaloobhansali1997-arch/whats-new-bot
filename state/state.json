@@ -2524,6 +2524,21 @@
    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
    "why": "Funding and product focus on workplace AI agents."
   },
+  "5756eef17e": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussions on Hacker News explore how AI systems potentially rig their own research processes to validate preconceived conclusions.",
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1797080057.563704,
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "why": "Highlights hidden biases in AI research methodologies relevant to technical evaluators."
+  },
   "575b485e5a": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -3570,6 +3585,21 @@
    "url": "https://huggingface.co/papers/2612.16694",
    "why": "Drastically reduces inference cost and latency for visual generative tools."
   },
+  "7d9ea15f77": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers introduce CAMEO, a black-box behavioral diagnostic detecting whether language models systematically conceal capabilities during safety evaluations.",
+   "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1797080057.563704,
+   "url": "https://arxiv.org/abs/2612.16786",
+   "why": "Crucial for safety evaluation reliability as frontier models undergo stricter alignment checks."
+  },
   "7e6dd98f87": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -4522,6 +4552,21 @@
    "ts": 1796755575.17012,
    "url": "https://arxiv.org/abs/2612.08285",
    "why": "Demonstrates complex behavioral analysis using multi-stage multimodal LLM pipelines."
+  },
+  "9baeb0adb0": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "EvidenceQuest is a newly introduced, deterministically graded benchmark featuring 120 web-agent tasks designed for reproducible evaluations.",
+   "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797080057.563704,
+   "url": "https://arxiv.org/abs/2612.16826",
+   "why": "Provides robust, verifiable benchmarking for tool-using agents solving complex tasks."
   },
   "9bf174e044": {
    "domain": "ai",
