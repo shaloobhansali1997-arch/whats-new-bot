@@ -483,6 +483,20 @@
    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
    "why": "Practical agent tooling and simulation workflows for builders."
   },
+  "11a9b39d0e": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This research explores causal self-forcing and compares causal vs. bidirectional teachers in interactive video model distillation.",
+   "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://huggingface.co/papers/2611.38678",
+   "why": "Niche academic research on video model distillation with limited immediate builder utility."
+  },
   "12ad480e3b": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -1386,6 +1400,20 @@
    "ts": 1796713052.9609683,
    "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
    "why": "Demonstrates major efficiency and accuracy gains for multi-agent architectures using reinforcement learning."
+  },
+  "2e75e39e5d": {
+   "domain": "other",
+   "llm_score": 3.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "A review of Meta's Muse Charm hardware device questions its target market viability.",
+   "title": "Meta’s Muse Charm is a little too cute",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+   "why": "Consumer gadget review with minor relevance to core AI developer or ecommerce trends."
   },
   "2ec9060bd9": {
    "domain": "ai",
@@ -2393,6 +2421,20 @@
    "url": "https://huggingface.co/papers/2612.15016",
    "why": "Improves multi-tenant inference and fine-tuning infrastructure efficiency."
   },
+  "51dbd305d9": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Casual Exo2Ego translates casual third-person videos into first-person egocentric recordings using scene geometry and camera cues.",
+   "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://huggingface.co/papers/2612.16424",
+   "why": "Specific video generation technique without broader builder applications."
+  },
   "51f2b3cffc": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -3025,6 +3067,20 @@
    "url": "https://openface.co/",
    "why": "Notable repository initiative for preserving open-source AI assets."
   },
+  "672f85fba0": {
+   "domain": "other",
+   "llm_score": 3.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News discussion points to a paper or preprint regarding OpenAI and the abc conjecture.",
+   "title": "OpenAI proves the abc conjecture [pdf]",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "why": "Rumour or abstract mathematical discussion lacking official product validation."
+  },
   "696c49d846": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -3421,6 +3477,35 @@
    "ts": 1796929350.1485882,
    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
    "why": "Highlights infrastructure scaling hurdles and hardware capital constraints."
+  },
+  "77f59c33b2": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This study uses VAE-LLM counterfactuals to audit how emergency department triage systems condition patient acuity evaluations on age.",
+   "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://arxiv.org/abs/2612.16769",
+   "why": "Domain-specific medical AI auditing with limited ecommerce relevance."
+  },
+  "77fc56c4ac": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Former safety employees from OpenAI and Anthropic are lobbying lawmakers to introduce regulation slowing down frontier AI development.",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "topics": [
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "why": "Relevant policy and industry governance news affecting major lab dynamics."
   },
   "7888d4b7c5": {
    "domain": "ecommerce",
@@ -3979,6 +4064,20 @@
    "url": "https://openai.com/policies/au-privacy-information",
    "why": "Regional compliance policy update."
   },
+  "86b57d0cbd": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "H2-DETR introduces a hierarchical hybrid vision transformer designed for real-time object detection and small-object performance.",
+   "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://huggingface.co/papers/2612.14489",
+   "why": "Pure computer vision research with little direct impact on LLM or ecommerce workflows."
+  },
   "870de71c4a": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -4184,6 +4283,20 @@
    "url": "https://arxiv.org/abs/2612.15625",
    "why": "Domain-specific ontology work with limited general developer applicability."
   },
+  "8bb0ed783e": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "FORM-HOI offers a large-scale 4D dataset and markerless pipeline capturing human-object interactions over thousands of hours.",
+   "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://huggingface.co/papers/2612.15683",
+   "why": "Data resource release for human-object interaction research with niche direct impact."
+  },
   "8bffe9801b": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -4297,6 +4410,35 @@
    "ts": 1796704435.7626834,
    "url": "https://arxiv.org/abs/2612.07244",
    "why": "Niche regional dataset for culinary reasoning with limited direct retail or tech application."
+  },
+  "8e9429aaad": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "EditAnimate introduces an instruction-guided character animation method for modifying specific motion attributes in real-world videos via text instructions.",
+   "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://huggingface.co/papers/2612.15464",
+   "why": "Provides incremental video generation capabilities rather than major architectural breakthroughs."
+  },
+  "8ee46a5b12": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers propose a reflective LLM framework for adaptive digital twins to model the long-horizon evolution of social media user behavior.",
+   "title": "Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling",
+   "topics": [
+    "llm-models",
+    "agents"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://arxiv.org/abs/2612.16747",
+   "why": "Explores dynamic user preference updating, echoing previous reader interests in agent personalization."
   },
   "8f1c82b2bf": {
    "domain": "ai",
@@ -4460,6 +4602,21 @@
    "ts": 1796690961.1897337,
    "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
    "why": "Practical cost-reduction techniques for production vision-language pipelines."
+  },
+  "969027e340": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers use mechanistic interpretability to read and edit LLM activations while generating optimization heuristics.",
+   "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://arxiv.org/abs/2612.16837",
+   "why": "A practical step toward opening the black box of LLM-driven algorithm design."
   },
   "969a13041e": {
    "domain": "ai",
@@ -5168,6 +5325,20 @@
    "url": "https://www.retaildive.com/news/petco-q3-earnings-sales-decline-cat-growth/876938/",
    "why": "Pet retail strategy adjustment with no tech impact."
   },
+  "b36979a639": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "FragMCTS combines fragment constraints and Monte Carlo Tree Search with LLMs for multi-objective molecule generation.",
+   "title": "FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://arxiv.org/abs/2612.16789",
+   "why": "Biochemical generation paper outside general tech and commerce domains."
+  },
   "b3c029f3b9": {
    "domain": "ecommerce",
    "llm_score": 7.5,
@@ -5501,6 +5672,21 @@
    "url": "https://arxiv.org/abs/2612.07134",
    "why": "Directly addresses context overhead and efficiency challenges for deploying advanced LLM agents."
   },
+  "be3cd8a122": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "OpenAI's technical report reveals that a single ChatGPT query consumes a median 0.33 watt-hours of energy, prompting debate over community impacts.",
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "topics": [
+    "infra-cost",
+    "policy-safety"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "why": "Provides concrete operational metrics on inference energy usage."
+  },
   "bea75742a3": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -5575,6 +5761,21 @@
    "ts": 1796777741.9137828,
    "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
    "why": "Retail brand performance update."
+  },
+  "c15b09212f": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A multi-agent video world model with 3D Anchor Attention maintains scene consistency across agents navigating shared environments.",
+   "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://huggingface.co/papers/2612.09618",
+   "why": "Interesting multi-agent spatial simulation, though currently distant from practical ecommerce use."
   },
   "c1f0658109": {
    "domain": "ai",
@@ -5723,6 +5924,20 @@
    "ts": 1796777741.9137828,
    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
    "why": "Community reaction to recent frontier lab security restrictions."
+  },
+  "c4d283eb67": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "An opinion piece critiques recent AI-generated fan films for lacking human charm and merely imitating studio blockbusters.",
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "why": "Subjective commentary and creative critique rather than technical or business news."
   },
   "c4de941269": {
    "domain": "ai",
@@ -6299,6 +6514,20 @@
    "url": "https://arxiv.org/abs/2612.08358",
    "why": "Offers architectural insights into how VLMs process and utilize visual data."
   },
+  "d82503c0f8": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "VITRO uses Gaussian ray tracing to extract and render objects sealed inside refractive containers like jars or resin.",
+   "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://huggingface.co/papers/2612.17345",
+   "why": "Highly specialized computer vision paper outside core LLM/ecommerce interests."
+  },
   "d8bd4a38ad": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -6520,6 +6749,36 @@
    "ts": 1796864999.4761295,
    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
    "why": "Generic case study on digital financing and scaling without significant AI novelty."
+  },
+  "e0da6b24cb": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This paper formalizes benchmarking learning capabilities for enterprise data agents handling sustained query workloads over evolving data spaces.",
+   "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://arxiv.org/abs/2612.16865",
+   "why": "Directly relevant to enterprise agent architectures and persistent context handling."
+  },
+  "e217317d53": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "TGSA applies LLMs for zero-shot node classification on text-attributed graphs by combining structural and semantic adaptation.",
+   "title": "TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs",
+   "topics": [
+    "llm-models",
+    "search-recsys"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://arxiv.org/abs/2612.16821",
+   "why": "Graph neural network and LLM fusion research with niche retrieval applications."
   },
   "e370963c9c": {
    "domain": "ai",
@@ -7029,6 +7288,20 @@
    "url": "https://arxiv.org/abs/2612.08325",
    "why": "Provides a developer tool to optimize model serving performance for specific tasks."
   },
+  "ee664cb865": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Reports indicate OpenAI missed most of its revenue targets for November, suggesting a potential growth slowdown.",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "why": "Market intelligence regarding major lab financial performance."
+  },
   "ee91a0572e": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -7074,6 +7347,20 @@
    "ts": 1796879691.4240804,
    "url": "https://huggingface.co/papers/2612.00978",
    "why": "Advances physical task execution for embodied AI agents."
+  },
+  "f057d4f17b": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A streaming feed-forward 3D Gaussian Splatting method uses token memory retrieval to process long sequences and scene updates.",
+   "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797101555.6399472,
+   "url": "https://huggingface.co/papers/2612.17335",
+   "why": "Too narrow or incremental for readers tracking core LLMs and retail systems."
   },
   "f176fe470c": {
    "domain": "ai",
