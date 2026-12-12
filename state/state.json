@@ -121,6 +121,20 @@
    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
    "why": "Major enterprise agent rollout from a frontier lab impacting builder workflows."
   },
+  "06709e64f5": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Nvidia CEO Jensen Huang faced sharp questioning from US lawmakers during a Congressional hearing.",
+   "title": "Jensen Huang had another bad day in Congress",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "why": "Political scrutiny of chipmakers with limited technical or builder relevance."
+  },
   "085e8ace2e": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -541,6 +555,21 @@
    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
    "why": "Consumer hardware review for meeting recording gadgets."
   },
+  "1715c39d24": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "MiDiVLA uses multi-scale decoupled dynamics modeling to pretrain vision-language-action models from unlabeled internet videos.",
+   "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://huggingface.co/papers/2612.16918",
+   "why": "Improves robotic manipulation training using scalable internet video datasets."
+  },
   "1776974309": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -642,6 +671,51 @@
    "ts": 1796755575.17012,
    "url": "https://arxiv.org/abs/2612.08335",
    "why": "Practical evaluation framework for auditing LLM extraction reliability."
+  },
+  "1bc77b047c": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "Presents B-MEM, a framework that grounds procedural skill retrieval for LLM agents to prevent following unnecessary or infeasible steps.",
+   "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.16400",
+   "why": "Improves reliability and procedural knowledge reuse in LLM agent workflows."
+  },
+  "1c41b25bed": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "StruC introduces a spatially structured contour representation for image-conditioned editable SVG generation.",
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://huggingface.co/papers/2612.15910",
+   "why": "Advances raster-to-vector graphics translation using structured contour representations."
+  },
+  "1c8aad50ff": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Google's SynthID Detector now supports C2PA content credentials to flag AI-generated and edited media.",
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "topics": [
+    "policy-safety",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "why": "Enhances AI media attribution and watermarking detection capabilities."
   },
   "1cb048ba5f": {
    "domain": "ai",
@@ -952,6 +1026,21 @@
    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
    "why": "Brings agentic commerce closer to consumer food delivery automation."
   },
+  "23d9176a6c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This research analyzes latent knowledge in foundation models that is underutilized or unexpressed during standard tasks.",
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://huggingface.co/papers/2612.17246",
+   "why": "Explores gaps in factual recall and latent information use in large foundation models."
+  },
   "2428f01339": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -966,6 +1055,22 @@
    "ts": 1796965640.8917627,
    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
    "why": "Major compliance policy shift affecting global AI infrastructure deployment and cloud procurement."
+  },
+  "246982eb15": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces a diagnostic benchmark evaluating LLMs on code-switched Moroccan Darija, which mixes French and Arabic scripts.",
+   "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+   "topics": [
+    "research",
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.15506",
+   "why": "Highlights real-world linguistic complexity for LLMs in specific regional markets."
   },
   "24dfa296ca": {
    "domain": "ai",
@@ -1128,6 +1233,22 @@
    "url": "https://huggingface.co/papers/2612.08340",
    "why": "Vital safety evaluation for understanding unintended autonomous agent behaviors in enterprise deployments."
   },
+  "2a377cd05f": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Builds a light-tier deterministic governance model on a tax-regulation knowledge graph to overcome LLM non-determinism.",
+   "title": "From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG",
+   "topics": [
+    "agents",
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.16401",
+   "why": "Essential for deploying auditable and accountable AI agents in high-precision domains."
+  },
   "2a38e38936": {
    "domain": "other",
    "llm_score": 2.0,
@@ -1217,6 +1338,21 @@
    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
    "why": "New audio transcription capability from a major lab."
   },
+  "2f727dd0be": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Qwen-SVG proposes using executable code as a shared representation to unify vision, language, and audio generation.",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://huggingface.co/papers/2612.15631",
+   "why": "Bridges multimodal semantic gaps using executable code as a shared representation."
+  },
   "3092ef5257": {
    "domain": "ecommerce",
    "llm_score": 8.0,
@@ -1290,6 +1426,21 @@
    "url": "https://openai.com/index/vulnerability-response-with-ai",
    "why": "Practical enterprise use of code models for security operations."
   },
+  "33cb3a08de": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Hacker News discussions highlight evolution strategies at scale for fine-tuning LLMs beyond reinforcement learning.",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2509.24372",
+   "why": "Explores alternative scaling and fine-tuning techniques for large language models."
+  },
   "33d472d40e": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -1332,6 +1483,20 @@
    "ts": 1796950906.8774402,
    "url": "https://huggingface.co/blog/phonon-15-languages",
    "why": "Too thin; lacks substantive technical details or benchmarks."
+  },
+  "34b91454b0": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "An update on minimalist phones discussing how devices like the Light Phone slowly incorporate user-requested features.",
+   "title": "The minimalist phones are starting to figure it out",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+   "why": "Hardware design review for niche consumer electronics."
   },
   "34f941cf0a": {
    "domain": "ecommerce",
@@ -1423,6 +1588,21 @@
    "ts": 1796842180.2313273,
    "url": "https://arxiv.org/abs/2612.11743",
    "why": "Academic study on agent inner workings and cognitive architecture."
+  },
+  "383bb201b2": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Examines how an agent's note-placement accuracy depends on folder occupancy levels rather than a single average score.",
+   "title": "The Occupancy Curve: Why Note-Placement Accuracy Depends on How Full the Folder Already Is",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.15573",
+   "why": "Provides practical insights into agent memory and organization failure modes."
   },
   "386249681c": {
    "domain": "ai",
@@ -1602,6 +1782,35 @@
    "ts": 1796879691.4240804,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
    "why": "Security regulation and foundational cryptography warning for builders."
+  },
+  "3e6302f57c": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "SpaceX is building a wall around its Colossus data centers to address noise complaints from local residents.",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "why": "Facility infrastructure news with minimal direct AI or ecommerce impact."
+  },
+  "3ec54e8b72": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "MobileRUA is a robot-use agent framework combining spatial prompts and two-tier primitives for household mobile manipulation.",
+   "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://huggingface.co/papers/2612.14377",
+   "why": "Solves household mobile manipulation challenges via specialized agent architecture."
   },
   "3f1b15fb07": {
    "domain": "ai",
@@ -1998,6 +2207,21 @@
    "url": "https://www.digitalcommerce360.com/2026/12/07/ikea-expands-stores-roles-in-fulfillment-with-made4net-software-rollout/",
    "why": "Major supply chain and logistics tech upgrades optimize store-based retail fulfillment."
   },
+  "4dfa9feace": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces TrainAVUE and InferAVUE to measure whether LLM improvements in authorship verification justify training and inference costs.",
+   "title": "The Quality-Efficiency Frontier in Authorship Verification: When Are LLMs Worth the Cost?",
+   "topics": [
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.15575",
+   "why": "Addresses the economic trade-offs of deploying LLMs for high-stakes trust and safety."
+  },
   "4e05c7e476": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -2088,6 +2312,20 @@
    "ts": 1797015564.3344162,
    "url": "https://huggingface.co/blog/training-swarms-part-2",
    "why": "Too thin on details based on the provided text snippet."
+  },
+  "5263ad0c38": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Karman raised $320M to develop a high-performance heat pump startup designed to cool power-dense data centers.",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "why": "Infrastructure cooling innovation addressing high-density AI data center constraints."
   },
   "5356b7cf09": {
    "domain": "ai",
@@ -2259,6 +2497,21 @@
    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
    "why": "Notable open-weight model release tailored for specialized systems monitoring domains."
   },
+  "5972ad294a": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper explores using language model programs to guide image diffusion models for better layout and spatial precision.",
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://huggingface.co/papers/2612.17346",
+   "why": "Improves control over text-to-image diffusion layout via language model programming."
+  },
   "5989cd6d8a": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -2375,6 +2628,22 @@
    "ts": 1796929350.1485882,
    "url": "https://arxiv.org/abs/2612.14069",
    "why": "Improves modular agent adaptation without catastrophic forgetting."
+  },
+  "5c00d91c32": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Presents CoRefact for compute-efficient claim extraction across complex enterprise documents containing prose, tables, and lists.",
+   "title": "CoRefact: Compute-Efficient Claim Extraction from Prose, Tables, and Everything in Between",
+   "topics": [
+    "agents",
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.15725",
+   "why": "Directly impacts auditability and RAG accuracy for regulated enterprise applications."
   },
   "5c362c3d49": {
    "domain": "ai",
@@ -2569,6 +2838,36 @@
    "ts": 1796777741.9137828,
    "url": "https://huggingface.co/papers/2612.11007",
    "why": "Addresses robotics data scarcity through zero-shot transfer techniques."
+  },
+  "65d9fa7370": {
+   "domain": "ai",
+   "llm_score": 9.5,
+   "source": "Simon Willison",
+   "status": "sent",
+   "summary": "OpenAI introduced GPT-6.3 Astra, featuring top benchmark scores, native audio and video perception, and lower operational costs.",
+   "title": "GPT-6.3 Astra",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "why": "A major frontier model release with native multimodal perception and high cost efficiency."
+  },
+  "660f154e1b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes Context-aware Intrinsic Reward (CaIR) to combat premature convergence and improve exploration during LLM reinforcement learning.",
+   "title": "Context-Aware Intrinsic Reward for LLM Exploration",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.16560",
+   "why": "Offers technical improvements for RL training efficiency and model capability expansion."
   },
   "664c1a72d8": {
    "domain": "ai",
@@ -2910,6 +3209,20 @@
    "url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/",
    "why": "Routine brick-and-mortar retail restructuring news."
   },
+  "76cf2a922e": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News thread collects community recommendations for technical books to learn AI.",
+   "title": "Ask HN: Technical books for learning AI?",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://news.ycombinator.com/item?id=50854831",
+   "why": "Community reading list thread with no primary technical announcements."
+  },
   "772b86c688": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2998,6 +3311,20 @@
    "url": "https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673/",
    "why": "Standard retail quarterly performance update lacking AI or tech relevance."
   },
+  "78ce3a005e": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Rent the Runway has appointed Chris Teufel as its new technology chief.",
+   "title": "Rent the Runway adds another Nordstrom alum to its C-suite",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://www.retaildive.com/news/rent-the-runway-adds-another-nordstrom-alum-c-suite-chief-technology-officer/877060/",
+   "why": "Executive leadership change in an online apparel rental platform."
+  },
   "7918dc0a6e": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -3012,6 +3339,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06827",
    "why": "Directly relevant to building reliable, stateful agentic systems."
+  },
+  "791be3e0a3": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Object Anchor introduces a persistent spatial anchor to improve object consistency in generative video rendering.",
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://huggingface.co/papers/2612.14777",
+   "why": "Helps maintain object consistency in generative video rendering under motion."
   },
   "7afd873653": {
    "domain": "ai",
@@ -3205,6 +3547,20 @@
    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
    "why": "Mostly political and regulatory news rather than core AI capabilities or ecommerce tech."
   },
+  "8176e92ea4": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussions on Hacker News note that GPT-6.3 Astra trails Claude Fable 5.2 by just one point at a significantly lower cost.",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "why": "Important developer benchmark and cost-performance comparison for frontier models."
+  },
   "81e62a3cee": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -3378,6 +3734,21 @@
    "url": "https://arxiv.org/abs/2612.06387",
    "why": "Addresses prompt optimization and alignment for autonomous agent workflows."
   },
+  "8582da8610": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "The datasette-graphql plugin integrates with Datasette Agent to assist users in building GraphQL queries.",
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "topics": [
+    "dev-tools",
+    "agents"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "why": "Provides practical developer tooling for querying data with AI assistance."
+  },
   "8627cf47ea": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -3408,6 +3779,21 @@
    "ts": 1796792356.072431,
    "url": "https://huggingface.co/papers/2612.12517",
    "why": "Advances real-time multimodal voice assistant capabilities and low-latency agent design."
+  },
+  "869d51eb5e": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "Lowe's plans to sell its appliances on Walmart Marketplace starting in 2027 to expand its customer reach.",
+   "title": "Lowe’s outlines plans to sell some products on Walmart Marketplace",
+   "topics": [
+    "marketplaces",
+    "ecommerce-trends"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://www.digitalcommerce360.com/2026/12/11/lowes-selling-on-walmart-marketplace/",
+   "why": "Major retail marketplace expansion strategy involving top home improvement brands."
   },
   "869e6acd58": {
    "domain": "ai",
@@ -3696,6 +4082,20 @@
    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
    "why": "Developer utility post, but minor relevance to AI/LLMs or ecommerce."
   },
+  "8ddd44f310": {
+   "domain": "ecommerce",
+   "llm_score": 4.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Luxury home furnishings company RH reported a Q3 earnings miss, attributing it to housing market pressures.",
+   "title": "RH blames low demand on housing market. Analysts are skeptical.",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://www.retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091/",
+   "why": "Retail financial earnings report with no specific AI or platform angle."
+  },
   "8e3170efe6": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -3905,6 +4305,22 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
    "why": "Actionable infrastructure blueprint for scaling agent workflows efficiently."
   },
+  "97633a4b8a": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "Introduces HarnessWeaver, a framework for continual self-improvement using task-conditioned model routing and harness composition without parameter training.",
+   "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+   "topics": [
+    "agents",
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.16328",
+   "why": "Advances agent architecture and efficient execution control without retraining."
+  },
   "9a54030e7c": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -3965,6 +4381,22 @@
    "ts": 1796777741.9137828,
    "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
    "why": "New developer tooling for secure, sandboxed AI agent execution."
+  },
+  "9cc70f26a0": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Presents ALSet to evaluate safety behavior in large audio-language models under varying linguistic framing and acoustic perturbations.",
+   "title": "Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
+   "topics": [
+    "research",
+    "multimodal",
+    "policy-safety"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.15578",
+   "why": "Relevant for audio-modal AI safety and intent assessment in voice assistants."
   },
   "9ccc705138": {
    "domain": "ai",
@@ -4145,6 +4577,21 @@
    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
    "why": "Important safety guardrail implementation for frontier models."
   },
+  "a0beaac744": {
+   "domain": "ai",
+   "llm_score": 9.5,
+   "source": "OpenAI News",
+   "status": "sent",
+   "summary": "OpenAI officially announced GPT-6.3 Astra as its new flagship model for complex enterprise workloads.",
+   "title": "Introducing GPT‑6.3 Astra",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "why": "Primary source release announcement for OpenAI's latest flagship frontier model."
+  },
   "a0ef2fd6b7": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -4188,6 +4635,21 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06444",
    "why": "Relevant to inference efficiency and architectural changes for LLM reasoning."
+  },
+  "a23d0fd29f": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Datasette-graphql 3.2a0 adds optional integration with Datasette Agent for composing and testing queries.",
+   "title": "datasette-graphql 3.2a0",
+   "topics": [
+    "dev-tools",
+    "agents"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+   "why": "New developer tool release integrating LLM agents for database querying."
   },
   "a2b4c1d7b0": {
    "domain": "ecommerce",
@@ -4340,6 +4802,21 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
    "why": "Important provenance and watermarking update for AI-generated content."
   },
+  "a93b852336": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "Edible Brands details strategies to scale its last-mile fulfillment operations for last-minute orders.",
+   "title": "Edible Brands’ plan to scale last-mile fulfillment",
+   "topics": [
+    "payments-logistics",
+    "ecommerce-trends"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://www.digitalcommerce360.com/2026/12/11/edible-brands-plan-to-scale-last-mile-fulfillment/",
+   "why": "Outlines last-mile delivery scaling tactics for time-sensitive retail orders."
+  },
   "aa2c6dfe77": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -4472,6 +4949,22 @@
    "ts": 1796965640.8917627,
    "url": "https://www.retaildive.com/news/petco-q3-earnings-sales-decline-cat-growth/876938/",
    "why": "Pet retail strategy adjustment with no tech impact."
+  },
+  "b3c029f3b9": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Presents RECTHRY, an autonomous agent system for open-ended model development and hypothesis-driven research in recommender systems.",
+   "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+   "topics": [
+    "retail-ai",
+    "search-recsys",
+    "research"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.16576",
+   "why": "Explores autonomous optimization for recommendation systems and e-commerce discovery."
   },
   "b41cca569a": {
    "domain": "ai",
@@ -4636,6 +5129,21 @@
    "ts": 1796929350.1485882,
    "url": "https://huggingface.co/papers/2612.11116",
    "why": "Improves GUI agent reliability and task failure prevention."
+  },
+  "b981da76d3": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "The Verge AI",
+   "status": "sent",
+   "summary": "GPT-6.3 Astra natively processes raw audio and video without intermediate text transcription or frame extraction.",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "why": "Significant architectural milestone for native multimodal reasoning and perception."
   },
   "b9b8f94e0c": {
    "domain": "ai",
@@ -5411,6 +5919,20 @@
    "url": "https://huggingface.co/papers/2612.16321",
    "why": "Crucial open domain-specific multimodal AI for scaling ecommerce operations efficiently."
   },
+  "d3b3949e6f": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "An essay discusses the evolution of manufacturing efficiency and 'dim software factories' inspired by automotive history.",
+   "title": "Why dim software factories are the way forward",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "why": "Broad commentary on automation paradigms rather than concrete LLM/ecommerce tooling."
+  },
   "d4327896f5": {
    "domain": "other",
    "llm_score": 2.0,
@@ -5438,6 +5960,21 @@
    "ts": 1796842180.2313273,
    "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
    "why": "Directly tackles agentic checkout authorization, a critical infrastructure piece for shopping agents."
+  },
+  "d672259a1c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Planopolis generates detailed 3D semantic urban meshes directly from semantic and height maps.",
+   "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://huggingface.co/papers/2612.16851",
+   "why": "Enables 3D urban world generation from single layouts using pretrained models."
   },
   "d724972858": {
    "domain": "other",
@@ -5601,6 +6138,20 @@
    "ts": 1796777741.9137828,
    "url": "https://huggingface.co/papers/2612.11533",
    "why": "Relevant to builders optimizing LLM inference latency and performance."
+  },
+  "dd771960aa": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Google DeepMind",
+   "status": "pending",
+   "summary": "Google DeepMind introduces CANOS-PST and CANOS-Switch to help grid operators relieve power grid congestion quickly.",
+   "title": "Easing power grid congestion",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "why": "Grid management tools relevant to power infrastructure scaling for AI compute."
   },
   "dde32f4c69": {
    "domain": "ai",
@@ -5793,6 +6344,20 @@
    "ts": 1797015564.3344162,
    "url": "https://arxiv.org/abs/2612.15956",
    "why": "Educational assessment focus is somewhat peripheral to core engineering workflows."
+  },
+  "e62df85e78": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "L.L. Bean is exiting the Japanese market by early next year while Vera Bradley raises its outlook.",
+   "title": "L.L. Bean exits Japan and Vera Bradley raises outlook",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://www.retaildive.com/news/ll-bean-exits-japan-and-vera-bradley-raises-outlook/877020/",
+   "why": "Retail market exit and performance updates for legacy apparel brands."
   },
   "e6a78c58a5": {
    "domain": "ai",
@@ -6447,6 +7012,36 @@
    "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
    "why": "Governance overview for a major AI lab."
   },
+  "f94172acd1": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Hyprlabs is developing a shape-shifting delivery robot aimed at eliminating delivery fees for customers.",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "topics": [
+    "payments-logistics"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "why": "Introduces a novel delivery hardware concept designed to remove customer delivery fees."
+  },
+  "fa988c3ffb": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Models production AI agent pre-tool gates as a three-valued map to account for software failures, timeouts, and schema errors.",
+   "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://arxiv.org/abs/2612.16477",
+   "why": "Provides critical security and reliability insights for production AI agent harnesses."
+  },
   "fb3623615b": {
    "domain": "ai",
    "llm_score": 3.0,
@@ -6490,6 +7085,20 @@
    "ts": 1796929350.1485882,
    "url": "https://huggingface.co/papers/2612.14607",
    "why": "Infrastructure breakthrough for training embodied AI agents efficiently."
+  },
+  "fd1350157a": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "U.S. officials exploring AI nationalization face hurdles regarding security clearances for prominent AI researchers.",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797037435.156578,
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "why": "Policy and regulatory challenges affecting top talent in national AI labs."
   },
   "fdcb2aed70": {
    "domain": "ai",
