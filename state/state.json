@@ -405,6 +405,22 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
    "why": "Clear enterprise productivity gains using managed agent infrastructure."
   },
+  "0ff39bbb1b": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "KTransformers-FineTune introduces a heterogeneous fine-tuning system that utilizes CPU co-compute to bypass PCIe bandwidth bottlenecks for trillion-parameter MoE models.",
+   "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+   "topics": [
+    "infra-cost",
+    "llm-models",
+    "open-source"
+   ],
+   "ts": 1797059329.8956573,
+   "url": "https://huggingface.co/papers/2612.13730",
+   "why": "Crucial infrastructure advancement for running and fine-tuning massive open-source models locally."
+  },
   "104d90dd83": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -496,6 +512,22 @@
    "ts": 1796974036.524619,
    "url": "https://arxiv.org/abs/2612.15908",
    "why": "Raises critical security implications regarding weight-space access and model integrity."
+  },
+  "13059ad958": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Presents an agentic framework for text-driven video motion editing that combines coding agents and point tracks to modify specific actions.",
+   "title": "Agentic Video Motion Editing with Point Tracks",
+   "topics": [
+    "agents",
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797059329.8956573,
+   "url": "https://huggingface.co/papers/2612.17336",
+   "why": "Demonstrates advanced agentic tool use and multimodal reasoning capabilities."
   },
   "136c2debc7": {
    "domain": "ecommerce",
@@ -1605,6 +1637,22 @@
    "ts": 1796950906.8774402,
    "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
    "why": "Shows practical application of managed long-term memory for production AI agents."
+  },
+  "36e8e74ad6": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Foundational decision models are shown to become confidently wrong under insufficient evidence, though a decision sink fixes the issue.",
+   "title": "Under Insufficient Evidence, Decision Models Become Confidently Wrong, and a Decision Sink Fixes It",
+   "topics": [
+    "research",
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1797059329.8956573,
+   "url": "https://arxiv.org/abs/2612.16699",
+   "why": "Important reliability and evaluation insight for builders deploying structured output models."
   },
   "37ef355da3": {
    "domain": "ai",
@@ -4926,6 +4974,22 @@
    "url": "https://www.digitalcommerce360.com/2026/12/11/edible-brands-plan-to-scale-last-mile-fulfillment/",
    "why": "Outlines last-mile delivery scaling tactics for time-sensitive retail orders."
   },
+  "aa0486dffd": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "ExperienceReaderBench diagnoses whether language agents can effectively apply supplied experience rather than failing due to a lack of data.",
+   "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+   "topics": [
+    "agents",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797059329.8956573,
+   "url": "https://arxiv.org/abs/2612.16090",
+   "why": "Provides practical evaluation methods for improving LLM agent adaptation and memory utilization."
+  },
   "aa2c6dfe77": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -5731,6 +5795,22 @@
    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
    "why": "Useful awareness for developers building clean, non-generic LLM user interfaces."
   },
+  "c95a6c8e48": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Research into multi-agent debate addresses debate collapse and highlights how evidential aggregation improves reasoning beyond simple majority agreement.",
+   "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+   "topics": [
+    "agents",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797059329.8956573,
+   "url": "https://arxiv.org/abs/2612.15896",
+   "why": "Relevant to improving multi-agent reasoning and reliability in complex workflows."
+  },
   "c98b6d0aad": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -6115,6 +6195,22 @@
    "ts": 1796842180.2313273,
    "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
    "why": "Directly tackles agentic checkout authorization, a critical infrastructure piece for shopping agents."
+  },
+  "d64a7cec6e": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A study on state-grouped task memory shows that grouping data under state headings reduces redundant rereading in LLM agents during batch verification tasks.",
+   "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1797059329.8956573,
+   "url": "https://arxiv.org/abs/2612.16239",
+   "why": "Practical optimization for memory management and tool use efficiency in LLM agents."
   },
   "d672259a1c": {
    "domain": "ai",
