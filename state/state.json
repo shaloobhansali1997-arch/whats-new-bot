@@ -722,6 +722,20 @@
    "url": "https://www.digitalcommerce360.com/2026/12/08/small-u-s-sellers-hire-as-holiday-orders-grow-on-temu/",
    "why": "Marketplace growth trends impacting small merchant fulfillment."
   },
+  "19c6a327d7": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Researchers find that playing games like Tetris can somehow hinder AI-powered cyberattacks.",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797188100.2836475,
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "why": "Too thin and tangential to core AI development."
+  },
   "1a7155e628": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1045,6 +1059,20 @@
    "url": "https://arxiv.org/abs/2612.06745",
    "why": "Relevant for developing agents with consistent, character-driven long-term memory."
   },
+  "20e7485230": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "An article discusses Viking-inspired AI-generated video content and its ties to political movements.",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797188100.2836475,
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "why": "Off-topic cultural and political commentary."
+  },
   "20fced6a7b": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -1324,6 +1352,22 @@
    "ts": 1796950906.8774402,
    "url": "https://arxiv.org/abs/2612.14714",
    "why": "Niche field study on conversational LLM personas in a tourism setting."
+  },
+  "29306c557e": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "Merchants face the challenge of distinguishing helpful consumer AI agent bots from malicious ones as shopping automation grows.",
+   "title": "Ecommerce’s Bot Traffic Dilemma",
+   "topics": [
+    "retail-ai",
+    "agents",
+    "ecommerce-trends"
+   ],
+   "ts": 1797188100.2836475,
+   "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
+   "why": "Directly impacts future retail architecture and agentic commerce."
   },
   "2963b44452": {
    "domain": "ai",
@@ -4947,6 +4991,21 @@
    "ts": 1796755575.17012,
    "url": "https://arxiv.org/abs/2612.08285",
    "why": "Demonstrates complex behavioral analysis using multi-stage multimodal LLM pipelines."
+  },
+  "9b5140f983": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on using deterministic BitTorrent infohashes for open-weight models.",
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "topics": [
+    "open-source",
+    "llm-models"
+   ],
+   "ts": 1797188100.2836475,
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "why": "Interesting technical approach for distributing open-weight models."
   },
   "9baeb0adb0": {
    "domain": "ai",
