@@ -3244,6 +3244,22 @@
    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
    "why": "Novel spatial multimodal AI model with practical physical navigation implications."
   },
+  "69faaf25ab": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "OmniDiMM is an any-to-any foundation model capable of natively modeling 1D text, 2D images, and 3D modalities like meshes and Gaussian splats.",
+   "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+   "topics": [
+    "multimodal",
+    "llm-models",
+    "research"
+   ],
+   "ts": 1797166552.7054613,
+   "url": "https://huggingface.co/papers/2612.09231",
+   "why": "A notable multimodal foundation model release bridging 3D spatial data with text and images."
+  },
   "6a108e10fd": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -4011,6 +4027,21 @@
    "url": "https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206/",
    "why": "Provides macro context on consumer spending and retail health."
   },
+  "829797b782": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "TrustCC is a semantic-guided framework designed to suppress object hallucination in remote sensing image change captioning.",
+   "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797166552.7054613,
+   "url": "https://huggingface.co/papers/2612.16118",
+   "why": "Too domain-specific to remote sensing imagery to be relevant to general ecommerce or AI builders."
+  },
   "82d28469e9": {
    "domain": "ecommerce",
    "llm_score": 6.0,
@@ -4502,6 +4533,20 @@
    "ts": 1796777741.9137828,
    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
    "why": "Pure trivia without practical value."
+  },
+  "8c0bc2d1fd": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers released a machine-checked formalization of discrete algebra and permutation group algorithms in Lean 4.",
+   "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797166552.7054613,
+   "url": "https://huggingface.co/papers/2609.38492",
+   "why": "Too academic and narrow for an ecommerce and applied AI reader."
   },
   "8c84d61ae0": {
    "domain": "ai",
@@ -6843,6 +6888,21 @@
    "ts": 1797037435.156578,
    "url": "https://huggingface.co/papers/2612.16851",
    "why": "Enables 3D urban world generation from single layouts using pretrained models."
+  },
+  "d67889607c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "FlowRDM frames flow-model post-training as representation distribution matching to align models using non-differentiable rewards.",
+   "title": "Flow Model Post-Training as Representation Distribution Matching",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797166552.7054613,
+   "url": "https://huggingface.co/papers/2612.16508",
+   "why": "Interesting foundational model optimization research, but lacks immediate practical application to ecommerce or agents."
   },
   "d724972858": {
    "domain": "other",
