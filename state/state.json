@@ -2034,6 +2034,21 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
    "why": "Geographic expansion of a basic prototyping tool."
   },
+  "43e4713535": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Presents B-MEM, a framework that grounds procedural skill retrieval for LLM agents in an explicit belief state.",
+   "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797124493.9193912,
+   "url": "https://huggingface.co/papers/2612.16400",
+   "why": "Enhances agent reliability by preventing the execution of infeasible retrieved procedures."
+  },
   "443182d92e": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -4725,6 +4740,21 @@
    "url": "https://arxiv.org/abs/2612.16826",
    "why": "Provides robust, verifiable benchmarking for tool-using agents solving complex tasks."
   },
+  "9be40115ca": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Introduces a benchmark for personal intelligence agents tracking long-term user preferences across daily routines.",
+   "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797124493.9193912,
+   "url": "https://huggingface.co/papers/2611.40844",
+   "why": "Tests agent capability in personalization and implicit preference learning."
+  },
   "9bf174e044": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -5221,6 +5251,21 @@
    "ts": 1796801323.7856557,
    "url": "https://arxiv.org/abs/2612.11744",
    "why": "Reduces inference overhead in multi-step agent workflows by optimizing low-level decisions."
+  },
+  "adda1201fe": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Proposes a division of labor for LLM agents where the model decides actions while the task harness maintains state.",
+   "title": "Perdura: The Model Decides, the Runtime Keeps State",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797124493.9193912,
+   "url": "https://huggingface.co/papers/2612.05288",
+   "why": "Improves state tracking and architecture for building reliable LLM agents."
   },
   "ae00497054": {
    "domain": "ai",
@@ -6439,6 +6484,21 @@
    "ts": 1796734714.903192,
    "url": "https://news.ycombinator.com/item?id=50796504",
    "why": "Speculative forum discussion without primary research or technical substance."
+  },
+  "d4a931f13f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces StackEvolve, a verification-first framework using coding agents for autonomous optimization of live distributed AI systems.",
+   "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797124493.9193912,
+   "url": "https://arxiv.org/abs/2612.16914",
+   "why": "Advances developer tooling for self-optimizing AI infrastructure."
   },
   "d51a8aa4f9": {
    "domain": "ecommerce",
