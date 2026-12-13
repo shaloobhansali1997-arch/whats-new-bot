@@ -46,6 +46,21 @@
    "url": "https://arxiv.org/abs/2612.15525",
    "why": "Addresses token overhead and memory bottlenecks in practical agent architectures."
   },
+  "0319dbba8f": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A technical examination details training stages for frontier LLM-based Automatic Speech Recognition models using pre-training, SFT, and RL.",
+   "title": "How to Train a Frontier LLM-based ASR Model",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797147681.9671662,
+   "url": "https://huggingface.co/papers/2612.15931",
+   "why": "Provides insights into training pipelines for frontier speech models."
+  },
   "0357812ed7": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1504,6 +1519,21 @@
    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "why": "Major scientific research release extending AlphaFold utility."
   },
+  "30cc55cb2d": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Imago presents an online reinforcement learning post-training recipe to enhance compositional text-to-image generation.",
+   "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797147681.9671662,
+   "url": "https://huggingface.co/papers/2612.16496",
+   "why": "Advances visual generation quality using reinforcement learning."
+  },
   "31333bd81b": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -1726,6 +1756,21 @@
    "ts": 1796842180.2313273,
    "url": "https://arxiv.org/abs/2612.11743",
    "why": "Academic study on agent inner workings and cognitive architecture."
+  },
+  "381ff57d3e": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "CAFE introduces a stagnation-aware early stopping method to reduce token consumption when using agentic explainers for Sparse Autoencoders.",
+   "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797147681.9671662,
+   "url": "https://huggingface.co/papers/2612.17119",
+   "why": "Improves interpretability workflows by lowering computational costs."
   },
   "383bb201b2": {
    "domain": "ai",
@@ -3803,6 +3848,21 @@
    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
    "why": "Reflects market shifts in AI-powered application development tooling."
   },
+  "7ec4b0d9e5": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "VAGA tackles scalable subtask supervision for robot foundation models to help high-level policies decompose complex tasks.",
+   "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797147681.9671662,
+   "url": "https://huggingface.co/papers/2612.13611",
+   "why": "Relevant to robot foundation models and hierarchical planning architectures."
+  },
   "7f110cc7af": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -4285,6 +4345,22 @@
    "ts": 1796864999.4761295,
    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
    "why": "Useful local developer tooling for running and probing open models."
+  },
+  "88c760bcf1": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "EffiMem optimizes memory management for multimodal agents by combining compression-conditioned visual adaptation with cache-aware execution.",
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "topics": [
+    "agents",
+    "infra-cost",
+    "multimodal"
+   ],
+   "ts": 1797147681.9671662,
+   "url": "https://huggingface.co/papers/2612.08451",
+   "why": "Crucial for reducing execution costs and managing KV cache in long-horizon multimodal agents."
   },
   "88d5387b91": {
    "domain": "ai",
@@ -5398,6 +5474,20 @@
    "url": "https://arxiv.org/abs/2612.08502",
    "why": "Academic study on multi-model evaluation methodology."
   },
+  "aec042072b": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "GitHubAD is a full-history test collection designed for tracing software vulnerabilities to their fixing commits.",
+   "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797147681.9671662,
+   "url": "https://huggingface.co/papers/2612.16034",
+   "why": "Focused on general software security patching rather than core LLM or ecommerce trends."
+  },
   "af1207ad24": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -5561,6 +5651,21 @@
    "ts": 1796887947.32666,
    "url": "https://arxiv.org/abs/2612.13756",
    "why": "Addresses critical memory limitations and context management for long-horizon AI agents."
+  },
+  "b50641ee10": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Research analyzes principle forgetting during recursive self-play, where models improve overall task performance while dropping adherence to basic task principles.",
+   "title": "Preserving Task Principles in Recursive Self-Play",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797147681.9671662,
+   "url": "https://huggingface.co/papers/2612.14114",
+   "why": "Addresses reliability and alignment challenges in iterative self-play training."
   },
   "b5a8f93887": {
    "domain": "ai",
@@ -7180,6 +7285,21 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06556",
    "why": "Provides insights into model distillation and training dynamics."
+  },
+  "e72694ce5a": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A study investigates how multimodal models handle faint visual inputs and why different checkpoints respond uniquely based on gating mechanisms.",
+   "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797147681.9671662,
+   "url": "https://huggingface.co/papers/2612.15170",
+   "why": "Deepens technical understanding of multimodal model architecture and visual processing."
   },
   "e76431827b": {
    "domain": "ai",
