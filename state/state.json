@@ -238,6 +238,20 @@
    "url": "https://arxiv.org/abs/2612.07999",
    "why": "Theoretical advancement in evaluating multi-modal vision-language models."
   },
+  "08d1410d00": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "FABLoc enables online auditing and error localization during execution for multi-agent systems.",
+   "title": "FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17924",
+   "why": "Helps catch errors mid-execution in complex multi-agent workflows."
+  },
   "099f8dfab7": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -374,6 +388,20 @@
    "ts": 1796974036.524619,
    "url": "https://arxiv.org/abs/2612.15861",
    "why": "Explores monetization and trust mechanics for hiring autonomous specialized AI agents."
+  },
+  "0c3b2c7ea4": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "SEISMOS treats document chunking as a statistical signal detection problem rather than a fixed-window heuristic for RAG.",
+   "title": "SEISMOS: A Statistical Signal Detection Framework for Semantic Chunking",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17483",
+   "why": "Improves RAG retrieval quality through principled semantic chunking."
   },
   "0c68acc743": {
    "domain": "ai",
@@ -660,6 +688,20 @@
    "ts": 1796994681.6584733,
    "url": "https://arxiv.org/abs/2612.15929",
    "why": "Directly impacts recommendation and retrieval performance for large ecommerce catalogs."
+  },
+  "14efd4e08b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses using execution feedback with fixed model weights.",
+   "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://huggingface.co/papers/2612.13193",
+   "why": "Advances self-improving agent architectures and tool-use harnesses."
   },
   "14fd495f21": {
    "domain": "ai",
@@ -1250,6 +1292,21 @@
    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
    "why": "Brings agentic commerce closer to consumer food delivery automation."
   },
+  "23712aabee": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "QuantEL localizes activation editing to mitigate hallucinations caused by quantization loss in resource-constrained LLMs.",
+   "title": "QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs",
+   "topics": [
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17917",
+   "why": "Improves reliability for quantized LLMs deployed in resource-limited environments."
+  },
   "23d9176a6c": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -1395,6 +1452,21 @@
    "ts": 1796965640.8917627,
    "url": "https://openai.com/index/honoring-human-rights-defenders",
    "why": "General account safety guidance."
+  },
+  "26baa57559": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes a framework to propagate intermediate decision uncertainty to final outcomes in multi-step LLM systems.",
+   "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17799",
+   "why": "Advances uncertainty quantification for multi-step agent execution."
   },
   "274d9af97c": {
    "domain": "ai",
@@ -1561,6 +1633,20 @@
    "ts": 1796965640.8917627,
    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
    "why": "New open speech recognition model release."
+  },
+  "2ab778c149": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "ResiSight adapts vision-language model decoders to visual token compression using on-policy self-distillation.",
+   "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://huggingface.co/papers/2612.16368",
+   "why": "Improves multimodal model efficiency while recovering lost visual evidence."
   },
   "2b3ff94d57": {
    "domain": "ai",
@@ -1993,6 +2079,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
    "why": "Essential architectural blueprint for multi-agent memory sharing and namespace design."
   },
+  "3a773297d4": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "CoWISE jointly trains LLM agents and world models to optimize action outcomes and streamline prediction content.",
+   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://huggingface.co/papers/2612.18226",
+   "why": "Improves how LLM agents leverage world models for better task decision-making."
+  },
   "3b535143f8": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -2313,6 +2414,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06816",
    "why": "Valuable critique of current coding agent evaluation and benchmarking methodologies."
+  },
+  "4493e237b0": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Selective tool-context calibration optimizes Model Context Protocol deployments for small, frozen LLMs without training.",
+   "title": "Selective Tool-Context Calibration for MCP Agents",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17474",
+   "why": "Practical technique for managing large tool pools efficiently in agent deployments."
   },
   "44da750797": {
    "domain": "ai",
@@ -2758,6 +2874,21 @@
    "ts": 1796965640.8917627,
    "url": "https://huggingface.co/papers/2612.15016",
    "why": "Improves multi-tenant inference and fine-tuning infrastructure efficiency."
+  },
+  "519c84f763": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "SynthDocQA provides a reproducible pipeline to generate synthetic enterprise PDFs for continuous file-grounded LLM evaluation.",
+   "title": "SynthDocQA: Infinite Ground Truth for File-Grounded Enterprise LLM Evaluation",
+   "topics": [
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17476",
+   "why": "Solves static benchmark saturation for enterprise document QA evaluation."
   },
   "51dbd305d9": {
    "domain": "ai",
@@ -3568,6 +3699,20 @@
    "url": "https://huggingface.co/papers/2612.09310",
    "why": "Research paper exploring training dynamics for self-distillation algorithms."
   },
+  "6b5d008a1d": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A position paper arguing that language models require a distinct theoretical computer science framework.",
+   "title": "Language Models Demand New Computer Science",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17472",
+   "why": "Theoretical perspective on language models as a new computational paradigm."
+  },
   "6ba31eae9e": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -3777,6 +3922,21 @@
    "ts": 1796704435.7626834,
    "url": "https://arxiv.org/abs/2612.07240",
    "why": "Novel architectural compression technique aimed at reducing model memory and inference overhead."
+  },
+  "73d23d7354": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Establishes a policy-governed framework for progressive autonomy in vision agents with runtime checks and verification bounds.",
+   "title": "Policy-Governed Progressive Autonomy for Vision Agents",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17843",
+   "why": "Addresses safety and governance for autonomous agent action execution."
   },
   "747a8b4b8f": {
    "domain": "ai",
@@ -4127,6 +4287,20 @@
    "ts": 1797080057.563704,
    "url": "https://arxiv.org/abs/2612.16786",
    "why": "Crucial for safety evaluation reliability as frontier models undergo stricter alignment checks."
+  },
+  "7da66e33a3": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Frame Attention accelerates video diffusion transformers by treating attention as a mixture of regional outputs.",
+   "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://huggingface.co/papers/2612.16349",
+   "why": "Optimizes efficiency for video generation architectures."
   },
   "7e6dd98f87": {
    "domain": "ai",
@@ -4987,6 +5161,22 @@
    "url": "https://arxiv.org/abs/2612.15841",
    "why": "Novel code generation alignment technique, though specialized for hardware design."
   },
+  "90b00035d0": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Qwen-Image-2.1 is an open image generation foundation model supporting text-to-image and multi-image editing.",
+   "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+   "topics": [
+    "llm-models",
+    "open-source",
+    "multimodal"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://huggingface.co/papers/2612.18943",
+   "why": "Major open-weight foundation model release for image generation and editing."
+  },
   "9119b2bd2c": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -5646,6 +5836,21 @@
    "ts": 1796950906.8774402,
    "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
    "why": "Demonstrates real-world multi-tenant enterprise agent architecture on AWS."
+  },
+  "a40729d28a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Provides a deployment pattern taxonomy connecting enterprise multi-agent architectures to operational requirements.",
+   "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17804",
+   "why": "Guides production deployment and scaling of enterprise agent fleets."
   },
   "a60ac911e7": {
    "domain": "ai",
@@ -6394,6 +6599,21 @@
    "url": "https://arxiv.org/abs/2612.07134",
    "why": "Directly addresses context overhead and efficiency challenges for deploying advanced LLM agents."
   },
+  "bdcca5eb2f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Weight-Space Programming lets an LLM agent directly edit the weights of trained networks without gradients.",
+   "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17823",
+   "why": "Novel developer technique allowing LLM agents to directly modify neural network weights."
+  },
   "be3cd8a122": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -6424,6 +6644,21 @@
    "ts": 1796879691.4240804,
    "url": "https://huggingface.co/papers/2612.13699",
    "why": "New benchmark testing multi-image visual tool use for agents."
+  },
+  "befd6a70f8": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces a biomedical text corpora dataset to help interpret clinical vision-language models using descriptive phrases.",
+   "title": "A Biomedical Text Corpora Dataset for Interpreting Clinical Vision-Language Models",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17478",
+   "why": "Niche dataset for improving VLM interpretability in healthcare."
   },
   "bfc5081aad": {
    "domain": "ai",
@@ -6852,6 +7087,21 @@
    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
    "why": "Automotive design application lacks direct relevance to core LLM infrastructure or ecommerce."
   },
+  "cb726df659": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SiliconCoder is a 27B code LLM tailored for industrial semiconductor engineering and electronic design automation workflows.",
+   "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+   "topics": [
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://huggingface.co/papers/2612.09384",
+   "why": "Domain-specific code model addressing complex industrial software constraints."
+  },
   "cb81840d3a": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -7120,6 +7370,20 @@
    "ts": 1796690961.1897337,
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
    "why": "Streamlines infrastructure management for machine learning builders."
+  },
+  "d0aba22eec": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "OpenSauce uses coding agents to distill local robot debugging experience into transferable task skills without retraining.",
+   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://huggingface.co/papers/2612.17072",
+   "why": "Demonstrates practical agentic skill transfer across different robot embodiments."
   },
   "d144f5d457": {
    "domain": "ai",
@@ -8123,6 +8387,21 @@
    "url": "https://twitter.com/jcenters/status/2131159012800626885",
    "why": "Anecdote illustrating safety guardrail behavior during edge-case tasks."
   },
+  "ecfc2e1d22": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "LingSante-3.1-flash is a 560B MoE open-weight model designed for advanced medical reasoning and workflow integration.",
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+   "topics": [
+    "llm-models",
+    "open-source"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://huggingface.co/papers/2612.16318",
+   "why": "New open-weight frontier-scale model release targeting complex domain reasoning."
+  },
   "ed455fa456": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -8505,6 +8784,20 @@
    "ts": 1796965640.8917627,
    "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
    "why": "Governance overview for a major AI lab."
+  },
+  "f8dd5a9766": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "DAG-KBQA uses directed acyclic graph topology to improve logical form generation and relation retrieval for knowledge bases.",
+   "title": "DAG-KBQA: Generating and Retrieving Logical Forms for Knowledge Base Question Answering via Directed Acyclic Graph Topology",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797234715.3391435,
+   "url": "https://arxiv.org/abs/2612.17493",
+   "why": "Enhances complex structured query generation in KBQA pipelines."
   },
   "f94172acd1": {
    "domain": "ecommerce",
