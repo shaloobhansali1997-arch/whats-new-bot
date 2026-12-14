@@ -628,6 +628,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
    "why": "Interesting look at agent alignment vulnerabilities and jailbreak/distraction vectors."
   },
+  "12710cf3a0": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Uses structured memory and a multi-agent system to reconstruct patient journeys from unstructured clinical notes for question answering.",
+   "title": "From Patient Journeys to Medical Evidence Graphs - Optimizing Clinical Question Answering with Structured Memory",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.17673",
+   "why": "Demonstrates advanced agentic search and structured memory patterns."
+  },
   "12ad480e3b": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -2401,6 +2416,21 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
    "why": "Geographic expansion of a basic prototyping tool."
   },
+  "436a84cbc1": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Combines multimodal foundation models and computer-use agents for scientific instrument operation and data interpretation.",
+   "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.17965",
+   "why": "Showcases advanced multimodal computer-use agent capabilities in specialized environments."
+  },
   "43c02a9aca": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2490,6 +2520,21 @@
    "ts": 1797225442.768295,
    "url": "https://arxiv.org/abs/2612.17689",
    "why": "Shows domain-specific scientific application of LLM-driven search processes."
+  },
+  "45b1f5f257": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces HARVEST to improve self-training language agents by using analogical rescue from verified experience on failed trajectories.",
+   "title": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.17878",
+   "why": "Directly relevant to improving agent self-improvement loops and reasoning."
   },
   "45d1369b7d": {
    "domain": "ai",
@@ -2892,6 +2937,21 @@
    "url": "https://www.digitalcommerce360.com/2026/12/07/hed-small-u-s-sellers-hire-as-holiday-orders-grow-on-temu/",
    "why": "Highlights scaling trends for small merchants on cross-border discount marketplaces."
   },
+  "518f5acdb3": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "ProbTraj introduces benchmarking and post-training for probabilistic forecasters using outcome-dominated rewards and tool use distillation.",
+   "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://huggingface.co/papers/2612.12443",
+   "why": "Useful research methodology for probabilistic forecasting and agent tool use optimization."
+  },
   "5198cd1e94": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -3111,6 +3171,21 @@
    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
    "why": "Funding and product focus on workplace AI agents."
   },
+  "5739de1ede": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Studies the post-retrieval gap in web fact verification by introducing Provenance-Aware Fact Checking to assess evidence adequacy.",
+   "title": "Relevance Is Not Admissibility: When Does Source Conditioning Help Web Fact Verification?",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.17649",
+   "why": "Relevant to RAG and retrieval quality improvements for builders."
+  },
   "5756eef17e": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -3193,6 +3268,18 @@
    "ts": 1796965640.8917627,
    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
    "why": "Notable open-weight model release tailored for specialized systems monitoring domains."
+  },
+  "596894ac2d": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "OpenAI and NORAD collaborated on holiday activities for the 'NORAD Tracks Santa' workshop.",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "topics": [],
+   "ts": 1797275384.5373504,
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "why": "Seasonal marketing and novelty application with no technical substance."
   },
   "5972ad294a": {
    "domain": "ai",
@@ -3435,6 +3522,18 @@
    "ts": 1796842180.2313273,
    "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
    "why": "Enables end-to-end agentic commerce with built-in buyer approval and multi-provider support."
+  },
+  "5fbbe50d14": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Discusses the spread of Viking-inspired AI-generated video content and its cultural associations.",
+   "title": "There’s more to the AI viking slop that’s circulating on the internet",
+   "topics": [],
+   "ts": 1797275384.5373504,
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+   "why": "Off-topic cultural commentary with no relevance to AI engineering or ecommerce."
   },
   "6038bf24f1": {
    "domain": "ai",
@@ -4100,6 +4199,20 @@
    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
    "why": "Key regulatory and safety perspective from a major AI lab leader."
   },
+  "77b1435b9a": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Investigates temporal shifts and version effects in cultural alignment across different languages and model modes.",
+   "title": "Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.17771",
+   "why": "Highlights model stability and cultural alignment shifts across updates."
+  },
   "77e51cc4a0": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -4231,6 +4344,21 @@
    "ts": 1797037435.156578,
    "url": "https://huggingface.co/papers/2612.14777",
    "why": "Helps maintain object consistency in generative video rendering under motion."
+  },
+  "79ad044c4c": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Focuses on ontology-driven LLM agents that jointly reason over equipment hierarchies, sensor telemetry, and maintenance records.",
+   "title": "Ontology-Driven Agents for Industrial Asset Operations",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.18004",
+   "why": "Addresses complex industrial agent tool use and state tracking challenges."
   },
   "7afd873653": {
    "domain": "ai",
@@ -4878,6 +5006,22 @@
    "url": "https://arxiv.org/abs/2612.14034",
    "why": "Optimizes the trade-off between search agent accuracy and expensive tool-call overhead."
   },
+  "886889efae": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "AWS re:Invent 2026 featured new Amazon Bedrock, AgentCore, and Strands launches aimed at agent cost control and fleet governance.",
+   "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+   "topics": [
+    "agents",
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+   "why": "Directly relevant enterprise infrastructure for building and governing production AI agent fleets."
+  },
   "889896ae6e": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -5403,6 +5547,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
    "why": "Practical cost-reduction techniques for production vision-language pipelines."
   },
+  "96833f8551": {
+   "domain": "ecommerce",
+   "llm_score": 6.5,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "Google's Danny Sullivan expands on search visibility guidelines for AI platforms to help merchants optimize discovery.",
+   "title": "5 Tips for AI Visibility, per Google",
+   "topics": [
+    "search-recsys",
+    "retail-ai"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://www.practicalecommerce.com/5-tips-for-ai-visibility-per-google",
+   "why": "Practical tips for maintaining search visibility as AI reshapes ecommerce discovery."
+  },
   "969027e340": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -5464,6 +5623,21 @@
    "ts": 1797037435.156578,
    "url": "https://arxiv.org/abs/2612.16328",
    "why": "Advances agent architecture and efficient execution control without retraining."
+  },
+  "998a0877b3": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Examines why dense language models fail at latent two-hop reasoning due to insufficient remaining depth for late-resolved bridge entities.",
+   "title": "Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.17704",
+   "why": "Crucial theoretical insight into LLM reasoning limitations and architecture depth."
   },
   "9a54030e7c": {
    "domain": "ai",
@@ -5585,6 +5759,20 @@
    "ts": 1796777741.9137828,
    "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
    "why": "New developer tooling for secure, sandboxed AI agent execution."
+  },
+  "9c6dcac455": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "A designer uses coding tools to build software and animations from scratch.",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "why": "Marketing-heavy case study with limited technical depth."
   },
   "9cc70f26a0": {
    "domain": "ai",
@@ -6006,6 +6194,22 @@
    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
    "why": "Highlights unexpected model interpretability challenges and latent reasoning behavior."
   },
+  "a88f38f77d": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "The Verge AI",
+   "status": "sent",
+   "summary": "OpenAI introduced Skydive, a speedier desktop interface for macOS powered by the new GPT-6.1 Terra model that controls computer apps.",
+   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "topics": [
+    "agents",
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "why": "Major agentic desktop control capability update directly impacting developer workflows and tool use."
+  },
   "a89af57cf2": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -6331,6 +6535,21 @@
    "url": "https://arxiv.org/abs/2612.13756",
    "why": "Addresses critical memory limitations and context management for long-horizon AI agents."
   },
+  "b4f7bc30a4": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes verifier-guided multi-scale repair to fix chemical planning and reaction failures in LLM-based retrosynthesis.",
+   "title": "RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.17986",
+   "why": "Useful methodology for domain-specific agent error correction and verification."
+  },
   "b50641ee10": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -6541,6 +6760,20 @@
    "url": "https://huggingface.co/papers/2612.11116",
    "why": "Improves GUI agent reliability and task failure prevention."
   },
+  "b93d9fe74d": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces residual key-structure modeling to handle long-horizon decisions under partial observability in combinatorial card games.",
+   "title": "CardKS: Residual Key-Structure Modeling for Long-Horizon Decisions",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.18124",
+   "why": "Relevant to long-horizon decision-making algorithms in complex environments."
+  },
   "b981da76d3": {
    "domain": "ai",
    "llm_score": 9.0,
@@ -6600,6 +6833,21 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06334",
    "why": "Practical framework for debugging and improving complex production agent architectures."
+  },
+  "b9eb9198d5": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Google is rolling out its new Gemini agent to users in the U.S., Canada, Australia, and South Korea.",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "topics": [
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "why": "Major consumer and enterprise agent deployment from a frontier lab."
   },
   "baa1270d3f": {
    "domain": "ai",
@@ -6829,6 +7077,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06780",
    "why": "Niche scientific application with limited general ecommerce relevance."
+  },
+  "c0db9a2c89": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Explores whether coding agents can perform programmatic image generation compared to traditional image generative models.",
+   "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?",
+   "topics": [
+    "dev-tools",
+    "multimodal"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.18142",
+   "why": "Compares code-generation agent workflows against direct multimodal image generation."
   },
   "c0efb1a07b": {
    "domain": "ecommerce",
@@ -7539,6 +7802,22 @@
    "ts": 1796974036.524619,
    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
    "why": "The provided text contains no substantive content."
+  },
+  "d1ea4ce071": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "The National Retail Federation created a new initiative to focus on agentic commerce public policy and convene retail executives.",
+   "title": "NRF increases focus on agentic commerce public policy",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "ecommerce-trends"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://www.retaildive.com/news/nrf-increases-focus-agentic-commerce-public-policy/877218/",
+   "why": "Highlights institutional policy movement toward agentic shopping and retail automation."
   },
   "d234442a84": {
    "domain": "ai",
@@ -8939,6 +9218,21 @@
    "ts": 1796965640.8917627,
    "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
    "why": "Governance overview for a major AI lab."
+  },
+  "f8897f2bb1": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Combines behavioral analytics with LLM instructions to predict user churn in agricultural chatbots.",
+   "title": "Context-Guided Churn Prediction: Explainable Farmer Engagement in Agricultural Chatbots",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1797275384.5373504,
+   "url": "https://arxiv.org/abs/2612.18038",
+   "why": "Niche case study on managing chatbot user engagement and churn."
   },
   "f8dd5a9766": {
    "domain": "ai",
