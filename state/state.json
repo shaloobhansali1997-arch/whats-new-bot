@@ -807,6 +807,22 @@
    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
    "why": "Frontier model performance update on specialized capability benchmarks."
   },
+  "180239027b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Beyond Recall introduces a fine-grained multimodal benchmark for long-term agent memory across multi-session images, videos, and documents.",
+   "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+   "topics": [
+    "agents",
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797255260.718386,
+   "url": "https://arxiv.org/abs/2612.18117",
+   "why": "Provides necessary evaluation tools for advanced multimodal agent memory capabilities."
+  },
   "18b7243e18": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -2385,6 +2401,22 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
    "why": "Geographic expansion of a basic prototyping tool."
   },
+  "43c02a9aca": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "X-Live introduces a full-duplex voice agent architecture that separates real-time conversation generation from long-running task execution.",
+   "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+   "topics": [
+    "agents",
+    "multimodal",
+    "dev-tools"
+   ],
+   "ts": 1797255260.718386,
+   "url": "https://huggingface.co/papers/2612.14829",
+   "why": "Solves latency and interference issues in real-time conversational voice agents."
+  },
   "43e4713535": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -3699,6 +3731,22 @@
    "url": "https://huggingface.co/papers/2612.09310",
    "why": "Research paper exploring training dynamics for self-distillation algorithms."
   },
+  "6b1835b294": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "SplitFT proposes a heterogeneity-aware split federated fine-tuning framework to optimize device-server pipeline parallelism for LLMs.",
+   "title": "SplitFT: Device-Server Pipeline Parallelism for Heterogeneity-Aware Split Federated Fine-Tuning",
+   "topics": [
+    "infra-cost",
+    "open-source",
+    "research"
+   ],
+   "ts": 1797255260.718386,
+   "url": "https://arxiv.org/abs/2612.17989",
+   "why": "Improves privacy-preserving edge adaptation and resource efficiency for large language models."
+  },
   "6b5d008a1d": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -4257,6 +4305,22 @@
    "url": "https://arxiv.org/abs/2612.15517",
    "why": "Interesting benchmark methodology, but clinical focus is outside core reader interests."
   },
+  "7d61c5b34a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper analyzes random feature approximation for linearizing causal softmax attention to reduce sequence length costs without training.",
+   "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+   "topics": [
+    "llm-models",
+    "infra-cost",
+    "research"
+   ],
+   "ts": 1797255260.718386,
+   "url": "https://huggingface.co/papers/2612.18631",
+   "why": "Offers potential training-free inference cost reductions for long-context autoregressive models."
+  },
   "7d8aa1efed": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -4392,6 +4456,20 @@
    "ts": 1796929350.1485882,
    "url": "https://huggingface.co/papers/2612.05870",
    "why": "Critical evaluation metric for model safety and data removal compliance."
+  },
+  "80eb9607f7": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "Startups are paying doctors to create AI clones for pharmaceutical market research instead of interviewing real physicians.",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797255260.718386,
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "why": "An interesting commercial application of conversational digital twins in specialized market research."
   },
   "813b4e391e": {
    "domain": "ecommerce",
@@ -6001,6 +6079,21 @@
    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
    "why": "General social sentiment discussion without actionable ecommerce or LLM builder insights."
   },
+  "aa2648f46a": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "RSI-Compass provides an extensible framework for evaluating autonomous research and recursive self-improvement in AI systems.",
+   "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797255260.718386,
+   "url": "https://huggingface.co/papers/2612.18769",
+   "why": "Advances the empirical study of self-improving AI agent workflows."
+  },
   "aa2c6dfe77": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -6313,6 +6406,22 @@
    "ts": 1796801323.7856557,
    "url": "https://huggingface.co/papers/2612.09708",
    "why": "Valuable open-weight model release with practical post-training methodology for agentic workflows."
+  },
+  "b79ee67df3": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "LatentCommBench evaluates latent communication in multi-agent LLM systems, assessing the hidden state and KV cache exchanges.",
+   "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+   "topics": [
+    "agents",
+    "llm-models",
+    "research"
+   ],
+   "ts": 1797255260.718386,
+   "url": "https://huggingface.co/papers/2612.03355",
+   "why": "Crucial research on optimizing multi-agent coordination and communication overhead for developers."
   },
   "b7a1a4f3c3": {
    "domain": "ai",
@@ -6675,6 +6784,22 @@
    "url": "https://arxiv.org/abs/2612.08622",
    "why": "Practical optimization technique for reducing long-context LLM inference overhead."
   },
+  "c03ac78212": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Retail Dive discusses how storefronts must adapt for AI shoppers, covering everything from automated recommendations to checkout.",
+   "title": "The holiday shopper who never visits your website",
+   "topics": [
+    "retail-ai",
+    "agents",
+    "ecommerce-trends"
+   ],
+   "ts": 1797255260.718386,
+   "url": "https://www.retaildive.com/spons/the-holiday-shopper-who-never-visits-your-website/877099/",
+   "why": "Directly impacts how ecommerce architecture must evolve for autonomous shopping agents."
+  },
   "c04126a697": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -6748,6 +6873,21 @@
    "ts": 1796994681.6584733,
    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
    "why": "Major lab policy push that could significantly impact the future of open-weight models."
+  },
+  "c20500de61": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "EfficientJev introduces data-free typed decision acceleration using binary balanced permutations to mitigate option-order bias in agents.",
+   "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+   "topics": [
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1797255260.718386,
+   "url": "https://arxiv.org/abs/2612.17597",
+   "why": "Improves decision-making efficiency and accuracy for LLM agents."
   },
   "c20824d686": {
    "domain": "ai",
@@ -7677,6 +7817,21 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06456",
    "why": "Addresses RAG reliability and evidence evaluation for agentic workflows."
+  },
+  "da516c7c6a": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Retail Dive explores why retail is positioned to win the flexible credential opportunity across debit, credit, and BNPL.",
+   "title": "Why retail is positioned to win the flexible credential opportunity",
+   "topics": [
+    "payments-logistics",
+    "ecommerce-trends"
+   ],
+   "ts": 1797255260.718386,
+   "url": "https://www.retaildive.com/spons/why-retail-is-positioned-to-win-the-flexible-credential-opportunity-3/876466/",
+   "why": "Highlights checkout trends and payment flexibility in modern retail."
   },
   "da9f703521": {
    "domain": "ai",
