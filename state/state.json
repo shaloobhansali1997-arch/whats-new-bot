@@ -15,6 +15,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
    "why": "Community event recap lacking novel architectural insights or practical breakthroughs."
   },
+  "009ee34a54": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Anthropic surveyed hundreds of thousands of Claude and Claude Code users regarding AI safety preferences.",
+   "title": "Claude users’ biggest request is AI safety",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797210295.964436,
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "why": "Interesting user feedback trend on safety, though light on technical or product updates."
+  },
   "01f9511a12": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -6990,6 +7004,20 @@
    "url": "https://arxiv.org/abs/2612.08358",
    "why": "Offers architectural insights into how VLMs process and utilize visual data."
   },
+  "d80592ee5e": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussion on Hacker News highlighting the massive scale of AI-generated text output relative to the public internet.",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1797210295.964436,
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "why": "Macro observation on data volumes but lacks specific tooling or practical engineering impact."
+  },
   "d82503c0f8": {
    "domain": "ai",
    "llm_score": 4.5,
@@ -7108,6 +7136,21 @@
    "ts": 1796887947.32666,
    "url": "https://huggingface.co/papers/2612.13254",
    "why": "Crucial evaluation framework for assessing autonomous coding agents' capability from scratch."
+  },
+  "dcc27e5ec7": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Simon Willison updated the shot-scraper CLI tool with a video command designed for agents to record web interaction sequences.",
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797210295.964436,
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "why": "Useful dev tool helping agents interact with websites and record visual work sequences."
   },
   "dcd5cf6e40": {
    "domain": "ai",
@@ -7510,6 +7553,18 @@
    "url": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
    "why": "Retail marketplace sales performance metrics."
   },
+  "e92df6d024": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Speculative product timeline suggesting Apple might launch smart glasses and new iPhones in 2027.",
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "topics": [],
+   "ts": 1797210295.964436,
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "why": "Pure speculation and rumors without immediate relevance to AI or ecommerce builders."
+  },
   "e94cbfe696": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -7732,6 +7787,20 @@
    "url": "https://twitter.com/jcenters/status/2131159012800626885",
    "why": "Anecdote illustrating safety guardrail behavior during edge-case tasks."
   },
+  "ed455fa456": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussion post on Hacker News about an AI agent cracking HDCP encryption keys from multiple monitors.",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797210295.964436,
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "why": "Interesting agent capability case study, but lacks primary engineering documentation or benchmarks."
+  },
   "ed8630632a": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -7807,6 +7876,21 @@
    "ts": 1796777741.9137828,
    "url": "https://arxiv.org/abs/2612.08544",
    "why": "Open-source verification framework for low-resource LLM application reliability."
+  },
+  "ee9a46c1cd": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Reports on initial user experiments and video/3D modeling capabilities with a new OpenAI model version.",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1797210295.964436,
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "why": "Anecdotal social media experiments on video generation lack deep technical substance."
   },
   "efa09eb4f9": {
    "domain": "ai",
