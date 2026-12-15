@@ -2686,6 +2686,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
    "why": "Useful developer tooling for migrating agent architectures across enterprise cloud platforms."
   },
+  "44db7314df": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Introduces SENS (Self-Evolution via Needs-Driven Synthesis), using token-level KL divergence to expose capability gaps and drive sustained LLM self-evolution.",
+   "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1797319933.1950092,
+   "url": "https://huggingface.co/papers/2612.20551",
+   "why": "Advances automated LLM training data generation and self-improvement techniques."
+  },
   "45312a5ca0": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -4436,6 +4451,21 @@
    "ts": 1796777741.9137828,
    "url": "https://arxiv.org/abs/2612.08419",
    "why": "Explores agentic autoformalization for structured knowledge representation."
+  },
+  "779764944d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "PhysHow grounds written procedural guides into simulation environments to help robots learn physical constraints through trial.",
+   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797319933.1950092,
+   "url": "https://huggingface.co/papers/2612.17324",
+   "why": "Bridges the gap between textual instruction and physical environment grounding for embodied agents."
   },
   "779e4d3c7e": {
    "domain": "ai",
@@ -6191,6 +6221,21 @@
    "url": "https://huggingface.co/papers/2612.02290",
    "why": "Showcases automated agentic program refinement for complex control tasks."
   },
+  "9e45772016": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Demonstrates sibling attacks where adversarial perturbations crafted on public backbones flip decisions on private typed decision models.",
+   "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+   "topics": [
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1797319933.1950092,
+   "url": "https://huggingface.co/papers/2612.16507",
+   "why": "Highlights shared supply-chain vulnerabilities in deployed decision models."
+  },
   "9e45b506c7": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -6368,6 +6413,21 @@
    "ts": 1797037435.156578,
    "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
    "why": "New developer tool release integrating LLM agents for database querying."
+  },
+  "a25978f2cd": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "LoopServe efficiently serves looped language models at loop-step granularity, addressing the 36-76% performance loss of naive step batching.",
+   "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1797319933.1950092,
+   "url": "https://huggingface.co/papers/2612.20507",
+   "why": "Improves serving efficiency and lowers inference costs for complex iterative LLM architectures."
   },
   "a2b4c1d7b0": {
    "domain": "ecommerce",
@@ -9447,6 +9507,21 @@
    "ts": 1796950906.8774402,
    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "why": "Domain-specific AI benchmark testing frontier capabilities."
+  },
+  "f33ffe9324": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Introduces OpenPhysics-Bench, a benchmark of 50 research tasks across physics to measure autonomous AI agent progress on open problems.",
+   "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797319933.1950092,
+   "url": "https://huggingface.co/papers/2612.18501",
+   "why": "Provides a robust evaluation framework for scientific reasoning in autonomous agents."
   },
   "f3784793b1": {
    "domain": "ai",
