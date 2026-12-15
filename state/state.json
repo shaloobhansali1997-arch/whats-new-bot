@@ -615,6 +615,20 @@
    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
    "why": "Practical agent tooling and simulation workflows for builders."
   },
+  "1135b00329": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussion on Hacker News regarding the verification of Lean proofs.",
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "why": "Niche formal verification discussion with low direct relevance to LLM ecommerce applications."
+  },
   "11a9b39d0e": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -792,6 +806,20 @@
    "ts": 1797296777.0330656,
    "url": "https://arxiv.org/abs/2612.18227",
    "why": "Optimizes long-context inference memory footprints and serving costs."
+  },
+  "159b9c9c72": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Startup Kara raised $8.2M to explore cooling AI hardware using lab-grown diamonds.",
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "why": "Hardware infrastructure innovation tackling thermal bottlenecks for AI chips."
   },
   "1606d3a94d": {
    "domain": "ai",
@@ -1667,6 +1695,21 @@
    "url": "https://huggingface.co/papers/2612.08340",
    "why": "Vital safety evaluation for understanding unintended autonomous agent behaviors in enterprise deployments."
   },
+  "299b6b98a1": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers explore targeted model repair for applying controlled offline updates to foundation model checkpoints to fix specific behavioral failures.",
+   "title": "The Last Mile of Model Safety: Targeted Model Repair",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://arxiv.org/abs/2612.19057",
+   "why": "Provides practical techniques for correcting model flaws without full retraining cycles."
+  },
   "2a1271dd5d": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -2140,6 +2183,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
    "why": "Shows practical application of managed long-term memory for production AI agents."
   },
+  "359b4009f9": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Apple is delaying certain audio intelligence and Siri features like Siri Recap and Live Rewind.",
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "why": "Minor consumer product delay with limited impact on AI developers or ecommerce."
+  },
   "36e8e74ad6": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2155,6 +2212,20 @@
    "ts": 1797059329.8956573,
    "url": "https://arxiv.org/abs/2612.16699",
    "why": "Important reliability and evaluation insight for builders deploying structured output models."
+  },
+  "375bba7ee0": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Oracle stated it is fully funded through 2030 for its AI infrastructure build-out.",
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "why": "High-level financial news on data center capex lacks actionable depth for builders."
   },
   "37937f29f5": {
    "domain": "ai",
@@ -2756,6 +2827,21 @@
    "ts": 1796965640.8917627,
    "url": "https://www.retaildive.com/news/birkenstock-boston-clog-monster-us-business-q4-earnings-sales-growth/876937/",
    "why": "Brand-specific inventory commentary with no AI or platform relevance."
+  },
+  "45f37cf92a": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "A tech holding company moved its product development to a multi-agent AI system with human reviews.",
+   "title": "A Limassol-based technology holding Marks Five Years by Moving Product Development to a Multi-Agent AI System",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://www.digitalcommerce360.com/2026/12/14/a-limassol-based-technology-holding-marks-five-years-by-moving-product-development-to-a-multi-agent-ai-system/",
+   "why": "Sponsored content lacking technical depth or practical architecture details."
   },
   "4610acea2a": {
    "domain": "ai",
@@ -3394,6 +3480,20 @@
    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
    "why": "Funding and product focus on workplace AI agents."
   },
+  "568ba423a4": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Apple is delaying the public release of Siri Recap and Live Rewind to refine them based on feedback.",
+   "title": "Apple is delaying Siri Recap and Live Rewind",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "why": "Consumer feature delay without significant technical takeaways for builders."
+  },
   "5739de1ede": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -3785,6 +3885,21 @@
    "url": "https://huggingface.co/papers/2612.15230",
    "why": "Explores autonomous harness evolution to boost open-web agent performance."
   },
+  "60d392c166": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Hojo-ASR introduces a family of multilingual speech recognition models supporting multiple foreign languages and Chinese dialects.",
+   "title": "HOJO-ASR Technical Report",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://arxiv.org/abs/2612.19049",
+   "why": "Expands open-weight audio processing capabilities for complex multilingual acoustic conditions."
+  },
   "617c5fe853": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -3829,6 +3944,22 @@
    "ts": 1796879691.4240804,
    "url": "https://huggingface.co/papers/2612.06285",
    "why": "Tackles resource efficiency for device-controlling autonomous agents."
+  },
+  "64509c1fae": {
+   "domain": "ecommerce",
+   "llm_score": 9.0,
+   "source": "Hacker News",
+   "status": "sent",
+   "summary": "Brazil's Nubank is releasing a Model Context Protocol (MCP) server designed to let AI agents interact with its banking services.",
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "topics": [
+    "agents",
+    "payments-logistics",
+    "ai-business"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "why": "Major fintech opening secure agentic infrastructure for commerce and financial automation."
   },
   "64add71e3a": {
    "domain": "ecommerce",
@@ -3993,6 +4124,20 @@
    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
    "why": "Novel spatial multimodal AI model with practical physical navigation implications."
   },
+  "69939fd402": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS outlines four dimensions to consider when moving enterprise AI pilots to production.",
+   "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+   "why": "Generic enterprise deployment advice without concrete architectural blueprints."
+  },
   "69faaf25ab": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -4084,6 +4229,21 @@
    "url": "https://arxiv.org/abs/2612.17989",
    "why": "Improves privacy-preserving edge adaptation and resource efficiency for large language models."
   },
+  "6b47347d51": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "An essay explores how independent insurance assessments could price the risk of losing control of frontier AI agents.",
+   "title": "Is insurance the answer?",
+   "topics": [
+    "policy-safety",
+    "agents"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "why": "Thought-provoking governance concept for frontier agent safety."
+  },
   "6b5d008a1d": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -4157,6 +4317,20 @@
    "ts": 1796879691.4240804,
    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
    "why": "New research venture probing physical world representations in AI."
+  },
+  "6d9e85c503": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Datasette is adding an 'extract columns' feature to help refactor denormalized tables.",
+   "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+   "why": "Useful utility for data cleanup, but tangential to core AI or ecommerce trends."
   },
   "6dc9b97b95": {
    "domain": "ai",
@@ -4686,6 +4860,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
    "why": "Cultural commentary with low technical or builder value."
   },
+  "7b716b1d14": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "NVIDIA Blog",
+   "status": "pending",
+   "summary": "NVIDIA discusses strategic investments for companies as open foundational models continue to improve.",
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "topics": [
+    "llm-models",
+    "ai-business"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "why": "Guidance on leveraging open-weight models for specialized enterprise applications."
+  },
   "7b9c5c8b7e": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -5056,6 +5245,20 @@
    "ts": 1796713052.9609683,
    "url": "https://arxiv.org/abs/2612.06759",
    "why": "Practical technique for improving inference-time LLM alignment without sacrificing model performance."
+  },
+  "8392378e24": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Cloudflare Blog",
+   "status": "pending",
+   "summary": "Cloudflare updated privacy policies and agreements to address automated AI-driven attacks.",
+   "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+   "why": "Legal updates on security and privacy terms rather than core AI capability news."
   },
   "83f1f1c85c": {
    "domain": "ecommerce",
@@ -5509,6 +5712,20 @@
    "url": "https://arxiv.org/abs/2612.15625",
    "why": "Domain-specific ontology work with limited general developer applicability."
   },
+  "8b5513b694": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Analysis of the Open LLM Leaderboard reveals that benchmark correlation collapses among top-performing models, invalidating standard redundancy checks.",
+   "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://arxiv.org/abs/2612.19047",
+   "why": "Critical methodological caution for evaluating frontier LLM capabilities accurately."
+  },
   "8bb0ed783e": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -5755,6 +5972,21 @@
    "url": "https://arxiv.org/abs/2612.17605",
    "why": "Important benchmark evaluation for physical-world agent capabilities."
   },
+  "91f25bb736": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Hugging Face discusses compiling inference requests into self-verifying programs.",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "topics": [
+    "dev-tools",
+    "llm-models"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "why": "Interesting programmatic approach to improving inference reliability and verification."
+  },
   "9225170b8e": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -5947,6 +6179,21 @@
    "ts": 1796777741.9137828,
    "url": "https://arxiv.org/abs/2612.08441",
    "why": "Innovative multi-agent swarm architecture for open-ended optimization and research automation."
+  },
+  "96b0f98fe4": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "CloudGym evaluates how AI agents coordinate and manage shared cloud infrastructure environments where concurrent actions can conflict.",
+   "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://arxiv.org/abs/2612.19067",
+   "why": "Important benchmark and framework for multi-agent coordination in operational environments."
   },
   "96d9bee915": {
    "domain": "ai",
@@ -6281,6 +6528,21 @@
    "ts": 1796777741.9137828,
    "url": "https://huggingface.co/papers/2612.07500",
    "why": "Practical insights for managing production LLM inference costs via dynamic routing."
+  },
+  "9eb48f9693": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Claude now allows users to build custom mini-app widgets directly on iOS and Android devices without using standard app stores.",
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "topics": [
+    "dev-tools",
+    "llm-models"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "why": "Innovative developer workflow enabling rapid deployment of LLM-powered mobile mini-apps."
   },
   "9f4d02c551": {
    "domain": "ai",
@@ -6758,6 +7020,20 @@
    "ts": 1796777741.9137828,
    "url": "https://arxiv.org/abs/2612.08502",
    "why": "Academic study on multi-model evaluation methodology."
+  },
+  "ae77276cff": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Apple executive discusses internal AI adoption and strategy.",
+   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "why": "Leadership PR interview offering little actionable technical substance."
   },
   "aec042072b": {
    "domain": "other",
@@ -7297,6 +7573,21 @@
    "url": "https://arxiv.org/abs/2612.06945",
    "why": "Explores security and data disclosure risks essential for multi-agent commercial ecosystems."
   },
+  "bb18d9852e": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A web calculator helps developers estimate memory requirements for running LLMs.",
+   "title": "LLM Memory Calculator",
+   "topics": [
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "why": "Handy utility for developers sizing infrastructure for open-weight models."
+  },
   "bb3d53942d": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -7719,6 +8010,21 @@
    "url": "https://arxiv.org/abs/2612.08248",
    "why": "Analyzes provenance and factual grounding risks in agentic data collection."
   },
+  "c3da5508b9": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Sphota-240M is a sub-billion parameter model designed to maintain meaning as an explicit internal computational state throughout its context window.",
+   "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://arxiv.org/abs/2612.19228",
+   "why": "Novel architectural exploration for sub-billion parameter language model reasoning."
+  },
   "c4d12c020c": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -7850,6 +8156,20 @@
    "url": "https://huggingface.co/papers/2612.11709",
    "why": "Improves spatial 3D grounding from complex, natural language descriptions."
   },
+  "c8211fa74e": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Neuralwatt claims its new software lets data centers double their AI inference capacity without requiring additional electrical power.",
+   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "why": "Addresses critical data center power bottlenecks constraining AI infrastructure scaling."
+  },
   "c8c75f0c29": {
    "domain": "ecommerce",
    "llm_score": 3.0,
@@ -7923,6 +8243,22 @@
    "ts": 1796864999.4761295,
    "url": "https://weightspacelabs.ai/theta/",
    "why": "Novel foundational model architecture approach training on weights."
+  },
+  "cb00936668": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "The UK's CMA has ordered Meta to allow third-party rival AI agents on WhatsApp while investigating anti-competitive practices.",
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "why": "Regulatory intervention opening major messaging platforms to external AI agents."
   },
   "cb517d005a": {
    "domain": "ai",
@@ -8369,6 +8705,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
    "why": "Directly tackles agentic checkout authorization, a critical infrastructure piece for shopping agents."
   },
+  "d56d88630d": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News thread speculates on AI's future impact on humanities and social science papers.",
+   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://twitter.com/paulg/status/2132515722815316160",
+   "why": "General speculation thread with no concrete research or technical insights."
+  },
   "d63d78ba22": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -8484,6 +8834,20 @@
    "ts": 1797101555.6399472,
    "url": "https://huggingface.co/papers/2612.17345",
    "why": "Highly specialized computer vision paper outside core LLM/ecommerce interests."
+  },
+  "d84290cc0b": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "An MIT Tech Review article discusses the ease of cloning individuals using modern tech.",
+   "title": "We might be easier to clone than we think",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "why": "General interest piece on voice or persona cloning rather than technical breakthrough."
   },
   "d85332f82c": {
    "domain": "ai",
@@ -8901,6 +9265,21 @@
    "ts": 1797015564.3344162,
    "url": "https://blog.cloudflare.com/open-sourcing-infire/",
    "why": "Crucial open-source infrastructure advance for lowering LLM inference costs and latency."
+  },
+  "e5525d798b": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers propose the Reflect-Abstract-Integrate (RAI) framework to enable production AI agents to autonomously self-evolve from execution failures.",
+   "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797340600.8850498,
+   "url": "https://arxiv.org/abs/2612.19200",
+   "why": "Directly tackles reliability and self-improvement for autonomous agents in production."
   },
   "e565deba6d": {
    "domain": "ai",
