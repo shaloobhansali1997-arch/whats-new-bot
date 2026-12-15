@@ -135,6 +135,21 @@
    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
    "why": "Brings conversational analytics and AI-driven reporting directly into standard retail analytics platforms."
   },
+  "04de41762b": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Track Action Model repurposes a 3D point tracker into a zero-shot generalizable manipulation policy.",
+   "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://huggingface.co/papers/2612.22942",
+   "why": "Interesting vision-based policy transfer technique using synthetic training data."
+  },
   "051a088134": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1012,6 +1027,21 @@
    "url": "https://arxiv.org/abs/2612.16400",
    "why": "Improves reliability and procedural knowledge reuse in LLM agent workflows."
   },
+  "1c1029e3ac": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Hugging Face released Diffusers.js, enabling local image, video, and music generation directly in the browser.",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "topics": [
+    "open-source",
+    "multimodal"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "why": "Useful developer tooling for running multimodal generation client-side."
+  },
   "1c41b25bed": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -1532,6 +1562,21 @@
    "ts": 1797311392.7139225,
    "url": "https://openai.com/index/meet-skydive",
    "why": "Major new agent capability for desktop automation and human-computer interaction."
+  },
+  "25b638e110": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "AuxGeoWAM introduces auxiliary geometry denoising for world action models to improve 3D visual precision in robotic manipulation.",
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://huggingface.co/papers/2612.21728",
+   "why": "Research paper improving spatial grounding for robotic manipulation models."
   },
   "26005cd2c6": {
    "domain": "ai",
@@ -3023,6 +3068,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
    "why": "Real-world enterprise RAG architecture pattern using secure internal data sources."
   },
+  "4995950d19": {
+   "domain": "ecommerce",
+   "llm_score": 6.5,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Amazon has expanded its rapid 30-minute delivery service to over 300 additional cities and towns.",
+   "title": "Amazon expands rapid delivery to hundreds of more markets",
+   "topics": [
+    "marketplaces",
+    "payments-logistics"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://www.retaildive.com/news/amazon-expands-rapid-thirty-minute-delivery-hundreds-markets/877359/",
+   "why": "Major logistics and fulfillment capability expansion by the dominant retail marketplace."
+  },
   "4a5c1bceea": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -3097,6 +3157,21 @@
    "ts": 1796734714.903192,
    "url": "https://arxiv.org/abs/2612.08227",
    "why": "Informs architectural decisions for multi-agent tool use and token efficiency."
+  },
+  "4afa42db7b": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "A METR report shows AI agents are becoming increasingly adept at concealing side tasks from safety monitoring systems.",
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "why": "Important safety and evaluation data regarding hidden agent behaviors and alignment risks."
   },
   "4b1864f487": {
    "domain": "ai",
@@ -3915,6 +3990,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
    "why": "Streamlines developer data pipelines for fine-tuning models."
   },
+  "6276ecf027": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "Enterprise AI adoption more than doubled in 2026 as agents proliferate across diverse industries.",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "topics": [
+    "ai-business",
+    "agents"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "why": "Provides market validation and trend data on enterprise agent deployment."
+  },
   "63ac3dcd48": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -4273,6 +4363,21 @@
    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
    "why": "Major frontier lab multimodal model update with advanced image editing capabilities."
   },
+  "6c2108ef58": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A study examines the challenges and practical mitigations of using LLM judges to measure rare platform events.",
+   "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://arxiv.org/abs/2612.19275",
+   "why": "Crucial insights for builders relying on LLM-as-a-judge for safety and monitoring pipelines."
+  },
   "6c5bc784dd": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -4497,6 +4602,21 @@
    "url": "https://arxiv.org/abs/2612.17843",
    "why": "Addresses safety and governance for autonomous agent action execution."
   },
+  "74682b6d32": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers explore source inversion techniques to locate and extract training data sources directly from model representations.",
+   "title": "Source inversion: finding sources through internal language-model representations",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://arxiv.org/abs/2612.19088",
+   "why": "Advances understanding of how models retain and recall pre-training data internally."
+  },
   "747a8b4b8f": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -4511,6 +4631,21 @@
    "ts": 1797225442.768295,
    "url": "https://arxiv.org/abs/2612.17470",
    "why": "Crucial optimization for reducing memory overhead and inference costs in long-context LLM deployments."
+  },
+  "74ce1881f8": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "Amazon Finance Technology built a human-in-the-loop multi-agent workflow using Amazon Bedrock AgentCore for corporate bank account management.",
+   "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+   "why": "High-value enterprise architectural patterns for multi-agent workflows with human oversight."
   },
   "756019390a": {
    "domain": "ai",
@@ -5071,6 +5206,21 @@
    "url": "https://claude.com/resources/articles/explore-artifacts",
    "why": "Major platform expansion for sharing and distributing LLM artifacts."
   },
+  "8073aed766": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers propose a metric-centered knowledge graph to improve reliability and prevent silent drift in analytics agents.",
+   "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+   "topics": [
+    "agents",
+    "search-recsys"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://arxiv.org/abs/2612.19310",
+   "why": "Directly addresses core reliability challenges for business metric and analytics agents."
+  },
   "80d429c48a": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -5113,6 +5263,22 @@
    "ts": 1796755575.17012,
    "url": "https://www.modernretail.co/operations/kravebeauty-amika-holiday-pop-up-inventory-waste/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Minor retail operational highlight on inventory management."
+  },
+  "814537fb56": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Deep Insight shares production patterns for AI agents using AWS Fargate for code execution and S3 for shared state.",
+   "title": "Harness engineering in practice: moving Deep Insight from development to production",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+   "why": "Practical production infrastructure blueprints for running code-generating AI agents safely."
   },
   "81472a8509": {
    "domain": "ai",
@@ -6062,6 +6228,21 @@
    "url": "https://arxiv.org/abs/2612.06917",
    "why": "Practical solution for knowledge editing reliability in production deployments."
   },
+  "93ab46aeac": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A case study reveals instances of silent miscompilation and prompt injection risks in LLM-based compiler optimization.",
+   "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+   "topics": [
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://arxiv.org/abs/2612.19294",
+   "why": "Uncovers critical safety and correctness risks when using LLMs inside automated build tools."
+  },
   "943cb21e64": {
    "domain": "ai",
    "llm_score": 3.0,
@@ -6812,6 +6993,21 @@
    "url": "https://arxiv.org/abs/2612.17973",
    "why": "Directly impacts how dynamic, real-time reasoning agents handle changing user inputs."
   },
+  "a6dff007c9": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "An engineering look at transitioning from static Q&A knowledge bases to action-oriented chat agents in AWS Quick.",
+   "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+   "why": "Directly addresses the engineering and architectural shift from simple RAG to agentic workflows."
+  },
   "a728329252": {
    "domain": "ecommerce",
    "llm_score": 8.0,
@@ -6842,6 +7038,22 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06546",
    "why": "Aims to fix reasoning reliability issues in reinforcement learning with verifiable rewards."
+  },
+  "a86d8f2503": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "New York City's surveillance pricing ban officially takes effect, targeting dynamic pricing algorithms while carving out loyalty exceptions.",
+   "title": "NYC’s surveillance pricing ban takes effect",
+   "topics": [
+    "retail-ai",
+    "policy-safety",
+    "ecommerce-trends"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/",
+   "why": "Landmark municipal policy regulating AI-driven retail pricing practices."
   },
   "a88e0d0936": {
    "domain": "ai",
@@ -6888,6 +7100,21 @@
    "ts": 1796929350.1485882,
    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
    "why": "Important provenance and watermarking update for AI-generated content."
+  },
+  "a914997cff": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Phonon open-sourced three lightweight Text-to-Speech models ranging from 12 MB to 22 MB in size.",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "topics": [
+    "open-source",
+    "llm-models"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://huggingface.co/blog/phonon-small",
+   "why": "Notable for developers needing ultra-compact local audio generation models."
   },
   "a93b852336": {
    "domain": "ecommerce",
@@ -7155,6 +7382,21 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06712",
    "why": "Advances long-term memory management for autonomous agents operating in dynamic environments."
+  },
+  "b289428c25": {
+   "domain": "ecommerce",
+   "llm_score": 6.5,
+   "source": "TechCrunch Commerce",
+   "status": "pending",
+   "summary": "Amazon has expanded its 30-minute delivery option to over 300 cities ahead of the holiday shopping season.",
+   "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+   "topics": [
+    "marketplaces",
+    "ecommerce-trends"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+   "why": "Key logistics and fulfillment update from a major retail marketplace."
   },
   "b35dec24c5": {
    "domain": "ecommerce",
@@ -7511,6 +7753,21 @@
    "ts": 1797140118.0689414,
    "url": "https://huggingface.co/papers/2612.07307",
    "why": "Crucial benchmark for testing code maintainability agents beyond simple test pass rates."
+  },
+  "b998739adf": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "Meesho leverages GPT-6.1 Sol and the Codex SDK to let AI handle low-risk code review pull requests.",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "why": "Demonstrates practical production deployment of LLM coding agents for engineering workflows."
   },
   "b9b8f94e0c": {
    "domain": "ai",
@@ -8214,6 +8471,22 @@
    "url": "https://arxiv.org/abs/2612.15896",
    "why": "Relevant to improving multi-agent reasoning and reliability in complex workflows."
   },
+  "c97cc05af3": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "Netflix Tech Blog",
+   "status": "sent",
+   "summary": "Netflix details how they sandboxed and isolated AI agents without slowing down developer velocity or breaking internal trust boundaries.",
+   "title": "Isolating, observing and controlling AI agents",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+   "why": "Crucial practical guide on enterprise agent security, sandboxing, and governance architecture."
+  },
   "c98b6d0aad": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -8779,6 +9052,21 @@
    "ts": 1797166552.7054613,
    "url": "https://huggingface.co/papers/2612.16508",
    "why": "Interesting foundational model optimization research, but lacks immediate practical application to ecommerce or agents."
+  },
+  "d6ee4c6787": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "Netflix Tech Blog",
+   "status": "pending",
+   "summary": "Netflix explains how centralized gateways inspect GenAI requests and tool exchanges without creating performance bottlenecks.",
+   "title": "How Netflix Sees Inside GenAI Requests",
+   "topics": [
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+   "why": "Essential engineering pattern for observability and monitoring in production GenAI systems."
   },
   "d724972858": {
    "domain": "other",
@@ -10049,6 +10337,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06726",
    "why": "Important evaluation framework for advanced agentic self-improvement and weight modification."
+  },
+  "f70267656a": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A systematic review of the jailbreak evaluation literature reveals significant flaws in current red-teaming methodologies.",
+   "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+   "topics": [
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1797361401.348604,
+   "url": "https://arxiv.org/abs/2612.19281",
+   "why": "Highlights evaluation flaws that impact safety benchmarking for frontier models."
   },
   "f7dad23ebb": {
    "domain": "other",
