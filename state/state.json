@@ -748,6 +748,21 @@
    "url": "https://huggingface.co/papers/2612.07734",
    "why": "Demonstrates efficient task-specific vision-action modeling without heavy language grounding overhead."
   },
+  "156f77142f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers propose decomposing KV cache dependencies into weight-derived and activation-dependent components to improve compression.",
+   "title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+   "topics": [
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://arxiv.org/abs/2612.18227",
+   "why": "Optimizes long-context inference memory footprints and serving costs."
+  },
   "1606d3a94d": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1143,6 +1158,21 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06564",
    "why": "Compares LLM agent setups with traditional Bayesian decision models in healthcare."
+  },
+  "1efe026272": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Perplexity has raised funding at a $35 billion valuation with backing from Nvidia, driven by successful enterprise pivot.",
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "topics": [
+    "ai-business",
+    "llm-models"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "why": "Major market-moving valuation and growth indicator for conversational AI search competitors."
   },
   "1f0daf73b1": {
    "domain": "ecommerce",
@@ -1591,6 +1621,21 @@
    "url": "https://huggingface.co/papers/2612.08340",
    "why": "Vital safety evaluation for understanding unintended autonomous agent behaviors in enterprise deployments."
   },
+  "2a1271dd5d": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Amazon Science",
+   "status": "pending",
+   "summary": "Amazon Science demonstrates using LLMs to write formal specifications and proofs for AWS Aurora, checked via Lean 4.",
+   "title": "Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
+   "why": "Innovative application of LLMs to formal methods and protocol verification."
+  },
   "2a377cd05f": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -1872,6 +1917,21 @@
    "url": "https://arxiv.org/abs/2612.13755",
    "why": "Advances multi-agent communication capabilities and emergent symbolic understanding."
   },
+  "3418a83087": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A simple supervision method uses model logits to rapidly calibrate confidence in reasoning models without verbalized uncertainty.",
+   "title": "Logits Don't Lie: Simple Supervision Rapidly Calibrates Reasoning Models",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://arxiv.org/abs/2612.18000",
+   "why": "Improves reliability and confidence calibration for decision-making LLMs."
+  },
   "347d71f1c4": {
    "domain": "other",
    "llm_score": 4.0,
@@ -1899,6 +1959,21 @@
    "ts": 1796950906.8774402,
    "url": "https://huggingface.co/blog/phonon-15-languages",
    "why": "Too thin; lacks substantive technical details or benchmarks."
+  },
+  "34a2aa26c8": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "TechCrunch AI",
+   "status": "sent",
+   "summary": "OpenAI introduced Skydive, enabling high-speed voice-controlled computer use and real-time Mac operation.",
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "why": "Major frontier release advancing multimodal computer-use agents and real-time execution capabilities."
   },
   "34b91454b0": {
    "domain": "other",
@@ -2005,6 +2080,21 @@
    "ts": 1797059329.8956573,
    "url": "https://arxiv.org/abs/2612.16699",
    "why": "Important reliability and evaluation insight for builders deploying structured output models."
+  },
+  "37937f29f5": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SwingState is a new benchmark evaluating AI forecasting agents against prediction market prices across the 2026 U.S. elections.",
+   "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://huggingface.co/papers/2612.17741",
+   "why": "Provides rigorous evaluation for agentic decision-making, search, and revision capabilities."
   },
   "37ef355da3": {
    "domain": "ai",
@@ -2416,6 +2506,20 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
    "why": "Geographic expansion of a basic prototyping tool."
   },
+  "42faa470ee": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Holiday spending is up due to lower-income shoppers and Gen Z, though average transaction sizes face downward pressure.",
+   "title": "Holiday spending is up, thanks to lower-income shoppers",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/",
+   "why": "Useful macroeconomic growth and consumer behavior benchmark for retail."
+  },
   "436a84cbc1": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -2593,6 +2697,21 @@
    "ts": 1796974036.524619,
    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
    "why": "Handy browser-level automation for developers and power users."
+  },
+  "46743ac54e": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Async attention delays attention outputs to later decode steps, running them in parallel or offloading KV-cache reads to CPU.",
+   "title": "Async Attention",
+   "topics": [
+    "infra-cost",
+    "llm-models"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://huggingface.co/papers/2612.13771",
+   "why": "Crucial infrastructure technique for speeding up long-context LLM decoding and reducing memory bottlenecks."
   },
   "46d56f5f14": {
    "domain": "ai",
@@ -5414,6 +5533,36 @@
    "url": "https://arxiv.org/abs/2612.11785",
    "why": "Advances speech-language model performance on unstandardized, code-switched vernaculars."
   },
+  "91ad74633a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers evaluate whether frontier LLM agents can complete foundational physics experiments rather than just theoretical problem-solving.",
+   "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://arxiv.org/abs/2612.17605",
+   "why": "Important benchmark evaluation for physical-world agent capabilities."
+  },
+  "9225170b8e": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Sarah Drasner highlights how AI lowers the friction of targeting WebAssembly, making it viable for agent sandboxes and edge compute.",
+   "title": "Quoting Sarah Drasner",
+   "topics": [
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "why": "Connects AI toolchains with efficient portable sandboxes for running agent-generated code."
+  },
   "92ab4a2432": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -6147,6 +6296,22 @@
    "ts": 1796929350.1485882,
    "url": "https://arxiv.org/abs/2612.13924",
    "why": "Assesses practical vulnerability detection capabilities of autonomous coding agents."
+  },
+  "a6b295e618": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A new study explores how models handle request updates that arrive mid-reasoning, a common challenge for interactive agents.",
+   "title": "Learning to Revise When Updates Arrive Mid-Reasoning",
+   "topics": [
+    "research",
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://arxiv.org/abs/2612.17973",
+   "why": "Directly impacts how dynamic, real-time reasoning agents handle changing user inputs."
   },
   "a728329252": {
    "domain": "ecommerce",
@@ -7002,6 +7167,21 @@
    "url": "https://huggingface.co/papers/2612.13699",
    "why": "New benchmark testing multi-image visual tool use for agents."
   },
+  "beb531d9ed": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Google is rolling out a major revamp to Gemini, giving it an agentic makeover similar to Meta's Muse.",
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "topics": [
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "why": "Major product and capability update for a frontier assistant model."
+  },
   "befd6a70f8": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -7166,6 +7346,22 @@
    "ts": 1796713052.9609683,
    "url": "https://arxiv.org/abs/2612.06883",
    "why": "Addresses real-world architectural challenges of balancing cost and flexibility in production multi-agent systems."
+  },
+  "c21fae4c1f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "ActiViM introduces an active visual-memory framework that aligns memory compression with task progress for long-horizon agents.",
+   "title": "ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents",
+   "topics": [
+    "research",
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://arxiv.org/abs/2612.18158",
+   "why": "Advances memory management and context handling for long-running multimodal agents."
   },
   "c2721a64bf": {
    "domain": "ai",
@@ -7802,6 +7998,21 @@
    "ts": 1796974036.524619,
    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
    "why": "The provided text contains no substantive content."
+  },
+  "d16c77688c": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "An industry report explores how retailers are defending against AI fraud in the context of agentic commerce.",
+   "title": "What defending against AI fraud looks like in 2026",
+   "topics": [
+    "retail-ai",
+    "payments-logistics"
+   ],
+   "ts": 1797296777.0330656,
+   "url": "https://www.digitalcommerce360.com/2026/12/14/defending-against-ai-fraud/",
+   "why": "Directly addresses security challenges emerging in AI-driven shopping environments."
   },
   "d1ea4ce071": {
    "domain": "ecommerce",
