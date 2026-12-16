@@ -120,6 +120,20 @@
    "url": "https://huggingface.co/papers/2612.12662",
    "why": "Narrow evaluation utility for video generation tooling."
   },
+  "04b1c17c4f": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A three-stage study evaluates LLM text simplification of complex German for psychosocial counselling apps to ensure therapeutic meaning is preserved.",
+   "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.23275",
+   "why": "Narrow domain evaluation of text simplification safety."
+  },
   "04cd69e363": {
    "domain": "ecommerce",
    "llm_score": 6.5,
@@ -194,6 +208,21 @@
    "ts": 1796842180.2313273,
    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
    "why": "Major enterprise agent rollout from a frontier lab impacting builder workflows."
+  },
+  "05e9926c93": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Applies metareasoning strategies to help intelligent troubleshooting agents select and adapt methods when facing unknown faults.",
+   "title": "Using Metareasoning for Strategy Guidance during Troubleshooting",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.23505",
+   "why": "Agent troubleshooting strategy research."
   },
   "06709e64f5": {
    "domain": "ai",
@@ -835,6 +864,21 @@
    "url": "https://arxiv.org/abs/2612.15929",
    "why": "Directly impacts recommendation and retrieval performance for large ecommerce catalogs."
   },
+  "13db0d9b8a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "PACE is a Progress-Aware Curriculum method for agentic reinforcement learning that uses partial rollouts from historical pre-error contexts. It aims to reduce the high cost of trajectory collection by focusing exploration near failures.",
+   "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.23090",
+   "why": "Optimizes reinforcement learning efficiency for LLM agents."
+  },
   "14ad14ef5d": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -1082,6 +1126,32 @@
    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
    "why": "Too thin and tangential to core AI development."
   },
+  "19e31c1d63": {
+   "domain": "other",
+   "llm_score": 1.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Empty content placeholder from Hugging Face.",
+   "title": "Hugging Face Memo Series",
+   "topics": [],
+   "ts": 1797445660.7785382,
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "why": "No meaningful content provided."
+  },
+  "19fa3ed30b": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces new datasets for evaluating open-ended, long-horizon legal reasoning and dispute resolution in LLMs.",
+   "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.23283",
+   "why": "Academic legal reasoning benchmark for LLMs."
+  },
   "1a7155e628": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1199,6 +1269,22 @@
    "url": "https://arxiv.org/abs/2612.15508",
    "why": "Directly impacts reliability and safety when building production tool-calling agents."
   },
+  "1ce8657d9b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Reinforcement Learning with Semi-Privileged Critics (SPC) uses a frontier Vision-Language Model to supply asymmetric state conditioning and binary intermediate rewards for real-world off-policy RL.",
+   "title": "Semi-Privileged Critics for Real-World RL",
+   "topics": [
+    "agents",
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.23433",
+   "why": "Improves real-world RL critic learning using frontier VLM guidance."
+  },
   "1d57f0c6bd": {
    "domain": "other",
    "llm_score": 2.0,
@@ -1283,6 +1369,20 @@
    "ts": 1796792356.072431,
    "url": "https://arxiv.org/abs/2612.08470",
    "why": "Highlights crucial liability and authorization challenges for autonomous agentic commerce."
+  },
+  "1e933dd5a3": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Release of datasette-secrets 0.3a1 enables encrypted API key and secret management directly inside Datasette instances.",
+   "title": "datasette-secrets 0.3a1",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+   "why": "Niche developer tooling update for lightweight database exploration."
   },
   "1eb0fd16f6": {
    "domain": "ai",
@@ -2236,6 +2336,20 @@
    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
    "why": "Critical infrastructure provider risk disclosures affecting builders."
   },
+  "31933f54da": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Evaluates LLMs on cyberbullying detection and participant-role classification using Instagram conversation datasets.",
+   "title": "Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.23378",
+   "why": "Academic evaluation of safety classification failures."
+  },
   "3234257a61": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -2814,6 +2928,21 @@
    "ts": 1796879691.4240804,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
    "why": "Security regulation and foundational cryptography warning for builders."
+  },
+  "3e457bc640": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "An early look at ChatGPT's desktop-based Skydive voice control mode showcases advanced interactive capabilities.",
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "topics": [
+    "multimodal",
+    "dev-tools"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "why": "Highlights novel multimodal desktop interfaces changing user interaction models."
   },
   "3e6302f57c": {
    "domain": "other",
@@ -3504,6 +3633,21 @@
    "url": "https://arxiv.org/abs/2612.08011",
    "why": "Crucial infrastructure for debugging and evaluating local agent execution paths."
   },
+  "4c652b4198": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "Brex is testing OpenAI's Daybreak tool for application security to speed up security reviews and prioritize alerts.",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "topics": [
+    "dev-tools",
+    "ai-business"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "why": "Demonstrates practical enterprise deployment of specialized AI development tools."
+  },
   "4c8e7aa07b": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -3697,6 +3841,21 @@
    "ts": 1797234715.3391435,
    "url": "https://arxiv.org/abs/2612.17476",
    "why": "Solves static benchmark saturation for enterprise document QA evaluation."
+  },
+  "51b3baa196": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "SPECTER3 introduces a new family of embedding models ranging from 270M to 4B parameters for scientific literature search and patent retrieval.",
+   "title": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.23488",
+   "why": "New embedding models tailored for dense document search and retrieval."
   },
   "51dbd305d9": {
    "domain": "ai",
@@ -4542,6 +4701,21 @@
    "url": "https://arxiv.org/abs/2612.16560",
    "why": "Offers technical improvements for RL training efficiency and model capability expansion."
   },
+  "66353d85ff": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes an evidence-constrained multi-agent framework for mechanical design featuring closed-loop design-analysis verification.",
+   "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.22966",
+   "why": "Specialized engineering multi-agent workflow framework."
+  },
   "664c1a72d8": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -4616,6 +4790,20 @@
    "url": "https://arxiv.org/abs/2612.19513",
    "why": "Practical application of multi-VLM consensus workflows for real-world auditing."
   },
+  "6950492700": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proof-Obligation-Guided Bridging combines neural LLMs with symbolic solvers to align natural language translation with formal reasoning.",
+   "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.22994",
+   "why": "Neuro-symbolic reasoning integration technique."
+  },
   "696c49d846": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -4644,6 +4832,21 @@
    "ts": 1797340600.8850498,
    "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
    "why": "Generic enterprise deployment advice without concrete architectural blueprints."
+  },
+  "69aa693c4a": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Hacker News discussion explores how AI-driven attack tools accelerate the pressure of technical debt on organizations.",
+   "title": "AI attack tools are making margin calls on tech debt",
+   "topics": [
+    "dev-tools",
+    "ai-business"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "why": "Highlights emerging security challenges posed by automated attack vectors."
   },
   "69faaf25ab": {
    "domain": "ai",
@@ -5588,6 +5791,20 @@
    "url": "https://huggingface.co/papers/2612.05429",
    "why": "Shows significant latency and capability improvements for real-time generative video models."
   },
+  "7cfa5184d6": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Proposes open-vocabulary hypothesis-written memos to help conversational ASR systems adapt to emerging entities mid-call without error propagation.",
+   "title": "Note to Self: Grounded Entity Memory for Conversational ASR",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.23471",
+   "why": "Research on speech recognition vocabulary adaptation."
+  },
   "7d373dab32": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -6032,6 +6249,21 @@
    "ts": 1796665757.7199414,
    "url": "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Highlights trends in digital retail marketing channels."
+  },
+  "8413e38425": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Examines how human auditors can oversee frontier AI companies where AI agents autonomously conduct research and generate complex execution traces.",
+   "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.23541",
+   "why": "Oversight frameworks for autonomous agent research."
   },
   "841bfb967b": {
    "domain": "ai",
@@ -6983,6 +7215,22 @@
    "ts": 1796879691.4240804,
    "url": "https://www.modernretail.co/marketing/poshmark-thredup-fashionphile-promotions-holiday-shoppers-resale/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Current holiday strategy trends in the resale marketplace sector."
+  },
+  "95555c4fae": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "Practical Ecommerce highlights new tools including agent payments, AI shopping assistants, and checkout from YouTube ads.",
+   "title": "New Ecommerce Tools: December 16, 2026",
+   "topics": [
+    "retail-ai",
+    "agents",
+    "payments-logistics"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
+   "why": "Useful roundup of emerging AI and checkout tech directly impacting online retail."
   },
   "9581553184": {
    "domain": "ecommerce",
@@ -8017,6 +8265,21 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
    "why": "Lacks specific data or actionable takeaways in the snippet."
   },
+  "abd11cb3bd": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Adobe is introducing a setting in Photoshop and Lightroom to completely turn off all generative AI features.",
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "topics": [
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "why": "Major software vendor response to user demand for transparency and control over creative AI."
+  },
   "ac68a1e308": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -8061,6 +8324,20 @@
    "ts": 1796801323.7856557,
    "url": "https://arxiv.org/abs/2612.11744",
    "why": "Reduces inference overhead in multi-step agent workflows by optimizing low-level decisions."
+  },
+  "add23c2fff": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "USA Fencing is partnering with luxury brands and global ambassadors ahead of the LA28 Olympics.",
+   "title": "USA Fencing is courting luxury brands ahead of the 2028 Olympics",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://www.modernretail.co/marketing/usa-fencing-is-courting-luxury-brands-ahead-of-the-2028-olympics/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Sports marketing and sponsorship strategy."
   },
   "adda1201fe": {
    "domain": "ai",
@@ -8401,6 +8678,20 @@
    "ts": 1797147681.9671662,
    "url": "https://huggingface.co/papers/2612.14114",
    "why": "Addresses reliability and alignment challenges in iterative self-play training."
+  },
+  "b58f395e0b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "OpenAI's leadership suggests that AI agents need to become simpler to handle real-world tasks effectively.",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "why": "Reflects shifting industry strategy on simplifying agent architectures for practical deployment."
   },
   "b5a8f93887": {
    "domain": "ai",
@@ -10230,6 +10521,22 @@
    "url": "https://arxiv.org/abs/2612.06943",
    "why": "Crucial for persistent memory reliability in autonomous agents."
   },
+  "dab79a89e4": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "AWS introduces new authorization tools like AWS IAM for agents and Greenlight to safely delegate enterprise tasks.",
+   "title": "Trust in Depth at work: Let agents do more, on your terms",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+   "why": "Crucial infrastructure for safely deploying enterprise AI agents with controlled access."
+  },
   "dacd2da274": {
    "domain": "ecommerce",
    "llm_score": 4.0,
@@ -10433,6 +10740,20 @@
    "ts": 1796864999.4761295,
    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
    "why": "Generic case study on digital financing and scaling without significant AI novelty."
+  },
+  "e04ac360ed": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussion on Hacker News regarding Gemini Decision 2 garnered significant community engagement.",
+   "title": "Gemini Decision 2",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "why": "Community reaction to Google's model update."
   },
   "e0da6b24cb": {
    "domain": "ai",
@@ -11279,6 +11600,35 @@
    "ts": 1796950906.8774402,
    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "why": "Domain-specific AI benchmark testing frontier capabilities."
+  },
+  "f258e33b5e": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Tokenizers v1.0.0 has been released with performance and correctness improvements across environments.",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "topics": [
+    "dev-tools",
+    "open-source"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "why": "Core developer infrastructure update for LLM text processing pipelines."
+  },
+  "f30ec7e206": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Investigates a hybrid ICD coding system combining discriminative classifiers for frequent codes with LLM retrieval for rare codes.",
+   "title": "Mind the Gap: A Diagnostic Study of Hybrid ICD Coding",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797445660.7785382,
+   "url": "https://arxiv.org/abs/2612.23415",
+   "why": "Domain-specific hybrid medical classification study."
   },
   "f33ffe9324": {
    "domain": "ai",
