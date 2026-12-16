@@ -689,6 +689,21 @@
    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
    "why": "Niche formal verification discussion with low direct relevance to LLM ecommerce applications."
   },
+  "1137d186a2": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on achieving significantly faster lossless compression rates using large language models.",
+   "title": "Way faster lossless compression with LLMs",
+   "topics": [
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1797424595.2697587,
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "why": "Innovative LLM application touching on performance and infrastructure efficiency."
+  },
   "116f61e384": {
    "domain": "ai",
    "llm_score": 1.0,
@@ -819,6 +834,20 @@
    "ts": 1796994681.6584733,
    "url": "https://arxiv.org/abs/2612.15929",
    "why": "Directly impacts recommendation and retrieval performance for large ecommerce catalogs."
+  },
+  "14ad14ef5d": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Tuesday Labs is developing a relatable robot design to drive consumer adoption.",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797424595.2697587,
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "why": "Consumer robotics speculation with little immediate relevance to LLMs or ecommerce."
   },
   "14efd4e08b": {
    "domain": "ai",
@@ -1927,6 +1956,20 @@
    "ts": 1797296777.0330656,
    "url": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
    "why": "Innovative application of LLMs to formal methods and protocol verification."
+  },
+  "2a27334f1c": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on how AI costs may rise as dependency on the technology increases.",
+   "title": "AI was cheap until we couldn't work without it",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797424595.2697587,
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "why": "General commentary lacking concrete technical or commerce insights."
   },
   "2a377cd05f": {
    "domain": "ai",
@@ -4870,6 +4913,20 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
    "why": "Government administrative use-case for AI tool deployment."
   },
+  "6e041aacb5": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Allstate attributes a major technology outage to AI-driven cyberattacks, while investigating the full scope of the incident.",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797424595.2697587,
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "why": "Major enterprise security incident involving automated AI attacks."
+  },
   "6ea6e0d3bf": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -6733,6 +6790,21 @@
    "url": "https://arxiv.org/abs/2612.17605",
    "why": "Important benchmark evaluation for physical-world agent capabilities."
   },
+  "91d0dd82b0": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "An exploration of how AI-driven shopping experiences are currently glitchy and messy, yet hold massive potential for business transformation.",
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "topics": [
+    "retail-ai",
+    "ecommerce-trends"
+   ],
+   "ts": 1797424595.2697587,
+   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "why": "Examines real-world retail AI adoption friction and commercial potential."
+  },
   "91f25bb736": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -8286,6 +8358,20 @@
    "url": "https://arxiv.org/abs/2612.13756",
    "why": "Addresses critical memory limitations and context management for long-horizon AI agents."
   },
+  "b4a7dbed6a": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Meta launches its Muse app exclusively on iOS in India following prior adjustments to messaging services in the region.",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797424595.2697587,
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "why": "Highlights major lab product moves in key emerging markets like India."
+  },
   "b4f7bc30a4": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -8641,6 +8727,20 @@
    "ts": 1796665757.7199414,
    "url": "https://huggingface.co/papers/2612.04464",
    "why": "Crucial benchmark for testing complex, multi-step agentic workflows in real organizational environments."
+  },
+  "bab42aca15": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "Deutsche Telekom integrates OpenAI models to deploy real-time AI phone call translation capabilities.",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797424595.2697587,
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "why": "Practical enterprise deployment of frontier LLMs for real-time communication."
   },
   "badd932a3b": {
    "domain": "ai",
