@@ -1599,6 +1599,20 @@
    "url": "https://huggingface.co/papers/2612.18324",
    "why": "Specialized audio generation research without broad applicability."
   },
+  "2451a939ec": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Startup Freebuff raised $15M, betting on ads to fund free AI tools with 1 million users.",
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "why": "Early-stage funding and ad-supported consumer AI model announcement."
+  },
   "246982eb15": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -2178,6 +2192,20 @@
    "ts": 1796879691.4240804,
    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
    "why": "Critical infrastructure provider risk disclosures affecting builders."
+  },
+  "3234257a61": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "An essay explores how the cost of advice leaves room for human judgment alongside superintelligent AI.",
+   "title": "The judgement bubble",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "why": "Philosophical discussion rather than technical or market moving news."
   },
   "325140267a": {
    "domain": "ecommerce",
@@ -5053,6 +5081,21 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "why": "Policy-focused AI tool with limited direct relevance to tech builders or ecommerce."
   },
+  "75734feb34": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers evaluate compressed tree ensembles on retrospective e-commerce and card-transaction fraud review queues.",
+   "title": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
+   "topics": [
+    "retail-ai",
+    "payments-logistics"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://arxiv.org/abs/2612.23208",
+   "why": "Directly evaluates e-commerce fraud system compression and queue fidelity."
+  },
   "763f7b94f1": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -5653,6 +5696,20 @@
    "ts": 1797361401.348604,
    "url": "https://arxiv.org/abs/2612.19310",
    "why": "Directly addresses core reliability challenges for business metric and analytics agents."
+  },
+  "8084db0a1c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "AI agent swarms face productivity measurement challenges as real-world execution tracking remains difficult.",
+   "title": "AI agents are running into a busywork problem",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "why": "Highlights practical limits of deploying agent swarms."
   },
   "80b033061a": {
    "domain": "ai",
@@ -6600,6 +6657,20 @@
    "ts": 1797394076.1895406,
    "url": "https://arxiv.org/abs/2612.19421",
    "why": "Improves inference performance and speculative decoding efficiency for LLM serving."
+  },
+  "8f8989a21c": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Datasette 1.0a49 introduces column extraction, an API explorer, and improved tracking for permission checks.",
+   "title": "datasette 1.0a49",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+   "why": "Useful developer tooling update for database inspection and debugging permissions."
   },
   "8fc781fed1": {
    "domain": "ai",
@@ -7860,6 +7931,36 @@
    "url": "https://arxiv.org/abs/2612.13901",
    "why": "Improves LLM inference efficiency and cost reduction across edge-cloud setups."
   },
+  "aaba4e5903": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google AI Blog teased findings from ATLAS v2.0 analyzing 60 million AI interactions.",
+   "title": "3 things we learned from 60 million AI interactions",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "why": "Lacks specific data or actionable takeaways in the snippet."
+  },
+  "ac68a1e308": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study investigates length penalties in GRPO to achieve token-efficient mathematical reasoning without harming accuracy.",
+   "title": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+   "topics": [
+    "llm-models",
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://arxiv.org/abs/2612.23441",
+   "why": "Directly addresses inference cost optimization and token efficiency for reasoning models."
+  },
   "ac882912f8": {
    "domain": "ecommerce",
    "llm_score": 4.0,
@@ -7917,6 +8018,21 @@
    "ts": 1796777741.9137828,
    "url": "https://arxiv.org/abs/2612.08502",
    "why": "Academic study on multi-model evaluation methodology."
+  },
+  "ae32fbd774": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Google DeepMind",
+   "status": "pending",
+   "summary": "Google DeepMind announced Lyria 4 for music generation co-production, though text details are missing.",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "why": "Too thin on details to assess practical impact."
   },
   "ae77276cff": {
    "domain": "ai",
@@ -9378,6 +9494,21 @@
    "url": "https://huggingface.co/papers/2612.15277",
    "why": "Combines VLM reasoning with precise action execution for robotics."
   },
+  "cc4c4d38c4": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Datasette-agent-sandbox 0.1a0 provides a sandboxing abstraction layer for agent applications.",
+   "title": "datasette-agent-sandbox 0.1a0",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+   "why": "Practical developer tool for securely running AI agents in isolated environments."
+  },
   "cc87b25e86": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -9647,6 +9778,20 @@
    "ts": 1796864999.4761295,
    "url": "https://arxiv.org/abs/2612.12016",
    "why": "Theoretical paper on the limitations of offline reinforcement learning from logs."
+  },
+  "d2e5e381a1": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google AI Blog shared early insights on how scientists actually use artificial intelligence.",
+   "title": "How scientists really use AI, according to new data",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "why": "Too thin on actual data to provide actionable builder insights."
   },
   "d339d76c9e": {
    "domain": "ecommerce",
@@ -10088,6 +10233,20 @@
    "ts": 1797037435.156578,
    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "why": "Grid management tools relevant to power infrastructure scaling for AI compute."
+  },
+  "dd7b110826": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Former Microsoft executive Joe Belfiore launched Galileo, an experimental app designed to connect chat threads across different platforms.",
+   "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+   "why": "Minor product launch for multi-chat aggregation."
   },
   "dde32f4c69": {
    "domain": "ai",
@@ -10874,6 +11033,20 @@
    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
    "why": "Market intelligence regarding major lab financial performance."
   },
+  "ee80c8b267": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on Hacker News explores Go programming language contributions during the LLM era.",
+   "title": "Go Contributions in the LLM Era",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://go.dev/blog/llm-era",
+   "why": "General developer discussion with limited primary technical value."
+  },
   "ee91a0572e": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -10934,6 +11107,21 @@
    "ts": 1796879691.4240804,
    "url": "https://huggingface.co/papers/2612.00978",
    "why": "Advances physical task execution for embodied AI agents."
+  },
+  "f0574f1635": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A new multi-label benchmark, A2X-MultiLabel, guards agent-to-agent conversations against privacy and coordination failures.",
+   "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://arxiv.org/abs/2612.23324",
+   "why": "Crucial safety infrastructure for managing cross-organizational agentic transactions and communications."
   },
   "f057d4f17b": {
    "domain": "ai",
@@ -11216,6 +11404,20 @@
    "ts": 1797394076.1895406,
    "url": "https://arxiv.org/abs/2612.19445",
    "why": "Provides practical insights into the limits and capabilities of frontier coding agents."
+  },
+  "f75bb34ebc": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Fujifilm warned users against installing vibe-coded, AI-generated custom firmware on its digital cameras.",
+   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797402882.4437401,
+   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "why": "Interesting anecdote on AI coding tools hitting physical hardware risks."
   },
   "f7dad23ebb": {
    "domain": "other",
