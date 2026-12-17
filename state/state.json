@@ -3078,6 +3078,21 @@
    "url": "https://arxiv.org/abs/2612.11982",
    "why": "Solves long-horizon agent memory and inference cost bottlenecks for builders."
   },
+  "3bf7f4bcff": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "Global matcha brand PerfectTed uses OpenAI's API and ChatGPT to scale workflows and operations.",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "topics": [
+    "ai-business",
+    "ecommerce-trends"
+   ],
+   "ts": 1797510618.3818831,
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "why": "Real-world example of an ecommerce brand leveraging OpenAI tools for operational scaling."
+  },
   "3c635c6b1a": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -7072,6 +7087,21 @@
    "url": "https://www.practicalecommerce.com/noah-kagans-toughest-year",
    "why": "Personal founder narrative lacking specific AI or ecommerce platform breakthroughs."
   },
+  "87e23eb420": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "An ablation study reveals the impact of literature grounding versus evolutionary search in agentic alpha-factor research.",
+   "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797510618.3818831,
+   "url": "https://arxiv.org/abs/2612.25399",
+   "why": "Provides empirical design insights for building effective domain-specific research agents."
+  },
   "883758f93f": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -10423,6 +10453,21 @@
    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
    "why": "Addresses critical data center power bottlenecks constraining AI infrastructure scaling."
   },
+  "c871c7e258": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Adobe now allows Photoshop and Lightroom users to completely disable generative AI editing features.",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "topics": [
+    "multimodal",
+    "dev-tools"
+   ],
+   "ts": 1797510618.3818831,
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "why": "Major software adjustment addressing photographer authenticity concerns and user control over generative tools."
+  },
   "c8c75f0c29": {
    "domain": "ecommerce",
    "llm_score": 3.0,
@@ -10527,6 +10572,21 @@
    "ts": 1796864999.4761295,
    "url": "https://weightspacelabs.ai/theta/",
    "why": "Novel foundational model architecture approach training on weights."
+  },
+  "caa4b0f5df": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "AIDE is an autonomous multi-agent framework utilizing LLMs and VLMs for inverse structural design of electronics.",
+   "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797510618.3818831,
+   "url": "https://arxiv.org/abs/2612.25217",
+   "why": "Demonstrates practical multi-agent engineering workflows driving real-world simulation and optimization loops."
   },
   "cb00936668": {
    "domain": "ai",
