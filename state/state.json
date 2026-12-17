@@ -194,6 +194,21 @@
    "url": "https://arxiv.org/abs/2612.08464",
    "why": "Empirical security benchmark for autonomous offensive cyber agents."
   },
+  "057414f2b5": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Google DeepMind",
+   "status": "pending",
+   "summary": "Google DeepMind detailed Gemini Live 1 and Gemini Live Duplex 1 to push the frontier of natural, real-time conversations.",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "topics": [
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "why": "Important voice-interaction capability upgrades from a frontier lab."
+  },
   "05cea06771": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -478,6 +493,21 @@
    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
    "why": "Addresses high inference infrastructure costs using agentic acceleration."
   },
+  "0d28915101": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "MemForage introduces reinforcement learning to help LLMs forage and navigate structured external memory architectures.",
+   "title": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://arxiv.org/abs/2612.23512",
+   "why": "Addresses long-horizon context and memory limitations in agentic applications."
+  },
   "0d39e04ed1": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -536,6 +566,21 @@
    "ts": 1796704435.7626834,
    "url": "https://arxiv.org/abs/2612.06903",
    "why": "Improves real-world robustness and dynamic adaptation for autonomous task-oriented agents."
+  },
+  "0e555d8606": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "TechCrunch AI",
+   "status": "sent",
+   "summary": "Google launched Titanium, a dedicated frontier cyber model used to help researchers uncover critical zero-day vulnerabilities.",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "topics": [
+    "llm-models",
+    "policy-safety"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "why": "Major new frontier model release focused on specialized cybersecurity capabilities."
   },
   "0e8074df34": {
    "domain": "ai",
@@ -657,6 +702,20 @@
    "url": "https://arxiv.org/abs/2612.11745",
    "why": "Relevant benchmark data for multilingual model evaluation."
   },
+  "10841f7423": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Amazon is testing delivery assistant robots in Texas to help drivers improve safety during delivery routes.",
+   "title": "Amazon tests robots in Texas that can assist delivery drivers",
+   "topics": [
+    "payments-logistics"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/",
+   "why": "Relevant logistics and fulfillment automation updates from major players."
+  },
   "1087f03a13": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -671,6 +730,22 @@
    "ts": 1796704435.7626834,
    "url": "https://simonwillison.net/2026/Dec/7/llm/",
    "why": "Handy developer tooling update for monitoring and interacting with reasoning models from the command line."
+  },
+  "10b6497575": {
+   "domain": "ecommerce",
+   "llm_score": 9.0,
+   "source": "Digital Commerce 360",
+   "status": "sent",
+   "summary": "Major retailers like Walmart, Newegg, and Gap are adapting their ecommerce platforms to handle referral traffic and interactions from AI shopping agents.",
+   "title": "How Walmart, Newegg and Gap are adapting ecommerce for AI shopping agents",
+   "topics": [
+    "retail-ai",
+    "agents",
+    "ecommerce-trends"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://www.digitalcommerce360.com/2026/12/16/how-walmart-newegg-and-gap-are-adapting-ecommerce-for-ai-shopping-agents/",
+   "why": "Crucial insights on how retail infrastructure is shifting to accommodate autonomous shopping agents."
   },
   "10f21b99b5": {
    "domain": "ai",
@@ -1606,6 +1681,22 @@
    "ts": 1797225442.768295,
    "url": "https://huggingface.co/papers/2612.12533",
    "why": "Addresses the challenge of training reliable agents on unfamiliar, poorly documented APIs."
+  },
+  "21428610be": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Cybersecurity startup Cyera raised $1 billion at a $20 billion valuation to sell software that monitors and approves agent behavior.",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "why": "Massive market validation for enterprise agent safety and governance tooling."
   },
   "216567e859": {
    "domain": "ai",
@@ -3115,6 +3206,21 @@
    "url": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/",
    "why": "Useful macroeconomic growth and consumer behavior benchmark for retail."
   },
+  "4355db63ce": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Datasette Enrichments added support for Datasette Agent, enabling agents to suggest and configure row-by-row data transformations.",
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "topics": [
+    "dev-tools",
+    "agents"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "why": "Great developer tool integration for data-focused agent workflows."
+  },
   "436a84cbc1": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -4133,6 +4239,49 @@
    "url": "https://arxiv.org/abs/2612.06578",
    "why": "Useful infrastructure optimization for reducing large language model training costs."
   },
+  "57752613ef": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS and Listen Labs demonstrated using MCP servers to build agentic customer research workflows that convert interviews into findings briefs.",
+   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+   "why": "Practical architectural patterns for building agentic workflows using cloud tooling."
+  },
+  "578819d008": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Sworn statements from former researchers allege that commercial pressures caused OpenAI and Anthropic to bend safety standards.",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "why": "Highlights internal governance and competitive safety pressures at major labs."
+  },
+  "57e55e4fa5": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "State attorneys general are invoking longstanding negligence and public nuisance laws to regulate frontier AI development without waiting for new statutes.",
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "why": "Notable regulatory and legal maneuverings targeting AI labs."
+  },
   "57f715b733": {
    "domain": "other",
    "llm_score": 4.0,
@@ -4789,6 +4938,21 @@
    "ts": 1797394076.1895406,
    "url": "https://arxiv.org/abs/2612.19513",
    "why": "Practical application of multi-VLM consensus workflows for real-world auditing."
+  },
+  "691e64a24b": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Sevii built an autonomous cyber defense platform using Amazon Bedrock to power agents that hunt, investigate, and remediate threats.",
+   "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "why": "Real-world enterprise deployment of autonomous agents using cloud infrastructure."
   },
   "6950492700": {
    "domain": "ai",
@@ -7367,6 +7531,21 @@
    "url": "https://www.retaildive.com/news/mattel-evolution-toymaker-entertainment-company-fandoms/877246/",
    "why": "General retail strategy update lacking concrete digital commerce tooling or data."
   },
+  "9912243e4b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "TraceCoach benchmarks biomedical AI agent efficiency, tracking resource use, tokens, and execution time.",
+   "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://arxiv.org/abs/2612.23640",
+   "why": "Focuses on end-to-end resource efficiency for specialized AI agents."
+  },
   "9917da0938": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -9278,6 +9457,21 @@
    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
    "why": "Demonstrates enterprise deployment of desktop AI agents paired with accelerated local infrastructure."
   },
+  "c04b4a57e0": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers test how various GGUF quantisation levels impact small 3-4B language models across English and Ukrainian datasets.",
+   "title": "Which Correct Answers Survive Quantisation? Paired Evidence from Ukrainian and English Questions in Small GGUF Language Models",
+   "topics": [
+    "open-source",
+    "llm-models"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://arxiv.org/abs/2612.23549",
+   "why": "Useful data for developers deploying small local models efficiently."
+  },
   "c0a2f834c4": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -10712,6 +10906,21 @@
    "url": "https://huggingface.co/papers/2612.15490",
    "why": "Niche systems architecture proposal for video monitoring tasks."
   },
+  "dfa5c4bd86": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "VeriMA proposes a memory-enhanced multi-agent framework for hardware design and Verilog code generation.",
+   "title": "VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://arxiv.org/abs/2612.23601",
+   "why": "Demonstrates advanced agentic workflows for specialized engineering tasks."
+  },
   "dfa74f8d55": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -11153,6 +11362,21 @@
    "ts": 1796965640.8917627,
    "url": "https://www.retaildive.com/news/retail-crime-bill-advances-as-part-of-military-spending-authorization/876966/",
    "why": "Legislative process update unrelated to tech or commerce strategy."
+  },
+  "e979dc1b92": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "RelGraph-Judge detects relational hallucinations where individual facts are correct, but their logical connections are unsupported.",
+   "title": "RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://arxiv.org/abs/2612.23642",
+   "why": "Advances long-form factuality evaluation and output verification."
   },
   "e9e709dd79": {
    "domain": "ai",
@@ -11600,6 +11824,21 @@
    "ts": 1796950906.8774402,
    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "why": "Domain-specific AI benchmark testing frontier capabilities."
+  },
+  "f24469fce2": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "This paper explores training LLM agents to recover from tool-use interruptions like timeouts or malformed responses.",
+   "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797467432.3359706,
+   "url": "https://arxiv.org/abs/2612.23508",
+   "why": "Improves agent reliability and error recovery during complex tool execution."
   },
   "f258e33b5e": {
    "domain": "ai",
