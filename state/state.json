@@ -403,6 +403,21 @@
    "url": "https://www.digitalcommerce360.com/2026/12/10/google-adds-ucp-support-for-purchases-through-youtube-ads/",
    "why": "Crucial update on AI agent checkout infrastructure and payment integration for ecommerce."
   },
+  "09d1b085e5": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Embodied-SafeWorld is a new benchmark designed to evaluate human-centric safety in embodied AI systems.",
+   "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://huggingface.co/papers/2612.21936",
+   "why": "Relevant safety evaluation research for physical and embodied AI agent deployments."
+  },
   "0a5038fa93": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -730,6 +745,20 @@
    "ts": 1796755575.17012,
    "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
    "why": "Clear enterprise productivity gains using managed agent infrastructure."
+  },
+  "0fefa54199": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Signal Foundation president Meredith Whittaker discusses concerns that AI advancements could undermine the future of private messaging.",
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "why": "Broad editorial warning without specific technical breakthroughs or commerce relevance."
   },
   "0ff39bbb1b": {
    "domain": "ai",
@@ -1287,6 +1316,21 @@
    "ts": 1797445660.7785382,
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "why": "No meaningful content provided."
+  },
+  "19ec5b8992": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "RSIGraph introduces a recursively self-improving planner designed to distribute graph reasoning tasks across multi-agent systems.",
+   "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://arxiv.org/abs/2612.25152",
+   "why": "Relevant algorithmic advance for complex multi-agent reasoning and task planning."
   },
   "19fa3ed30b": {
    "domain": "ai",
@@ -1984,6 +2028,21 @@
    "ts": 1797311392.7139225,
    "url": "https://openai.com/index/meet-skydive",
    "why": "Major new agent capability for desktop automation and human-computer interaction."
+  },
+  "2521eacaea": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Hugging Face publishes an overview mapping the current AI evaluation ecosystem regarding expertise, access, and openness.",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "why": "Overview of evaluation standards important for assessing frontier AI models."
   },
   "25b638e110": {
    "domain": "ai",
@@ -3238,6 +3297,21 @@
    "ts": 1797037435.156578,
    "url": "https://huggingface.co/papers/2612.14377",
    "why": "Solves household mobile manipulation challenges via specialized agent architecture."
+  },
+  "3ef6ee814e": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "An empirical study decomposes context conditioning to determine what text a VLM planner should pass to a vision-language-action model.",
+   "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://huggingface.co/papers/2612.23105",
+   "why": "Practical insights into multi-model task division for robotic agent systems."
   },
   "3f1b15fb07": {
    "domain": "ai",
@@ -5186,6 +5260,20 @@
    "url": "https://arxiv.org/abs/2612.19513",
    "why": "Practical application of multi-VLM consensus workflows for real-world auditing."
   },
+  "68a9ea4540": {
+   "domain": "ecommerce",
+   "llm_score": 4.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Brands evaluating creator-led ad production are weighing the benefits of influencer authenticity against the need for strict, distinctive brand consistency.",
+   "title": "Marketers seeking distinctive ads mull limits of creator-led production",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://www.modernretail.co/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "General marketing strategy discussion with minimal relevance to core AI or tech infrastructure."
+  },
   "691d655c9e": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -5469,6 +5557,36 @@
    "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
    "why": "Direct primary source on lab safety policy changes."
   },
+  "6c5f962414": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Meta made its Muse voice interaction model available to developers to power app audio features.",
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "topics": [
+    "dev-tools",
+    "multimodal"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "why": "Expands developer access to native voice interaction AI models."
+  },
+  "6c75df686b": {
+   "domain": "ecommerce",
+   "llm_score": 4.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Lawmakers have urged major retailers like Amazon, Walmart, and Target to exclude tariff refunds from executive pay packages.",
+   "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+   "topics": [
+    "marketplaces",
+    "policy-safety"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+   "why": "Policy pressure involving major retail marketplaces."
+  },
   "6c99b196ea": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -5498,6 +5616,21 @@
    "ts": 1796879691.4240804,
    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
    "why": "New research venture probing physical world representations in AI."
+  },
+  "6d0f8cd816": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers developed CulTURLU to train open language models on Turkish culture while retaining their general foundational skills.",
+   "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://arxiv.org/abs/2612.25428",
+   "why": "Highlights ongoing efforts in localized cultural adaptation for open-weight models."
   },
   "6d1aade10c": {
    "domain": "ai",
@@ -5645,6 +5778,22 @@
    "ts": 1797480443.538903,
    "url": "https://arxiv.org/abs/2612.23581",
    "why": "Practical evaluation method for checking local model output reliability in specialized tasks."
+  },
+  "70025ebda4": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Apriel Agent Preview is a new open-weight enterprise agent model post-trained from Gemma-26B using an automated synthetic data pipeline.",
+   "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+   "topics": [
+    "llm-models",
+    "agents",
+    "open-source"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://huggingface.co/papers/2612.25636",
+   "why": "Valuable open-weight enterprise agent model released with a practical post-training recipe."
   },
   "7069f19c37": {
    "domain": "ai",
@@ -6424,6 +6573,21 @@
    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
    "why": "Reflects market shifts in AI-powered application development tooling."
   },
+  "7e8121007e": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "PerfRace is a new benchmark introduced to study recursive harness self-improvement for long-running software tasks.",
+   "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://huggingface.co/papers/2611.09218",
+   "why": "Explores long-running optimization challenges for autonomous software agents."
+  },
   "7ec4b0d9e5": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -6708,6 +6872,22 @@
    "url": "https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206/",
    "why": "Provides macro context on consumer spending and retail health."
   },
+  "824bc94222": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Hugging Face introduces SmolSwarm, exploring how small models learn to collaborate effectively through self-distillation techniques.",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "topics": [
+    "agents",
+    "open-source",
+    "research"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://huggingface.co/blog/smolswarm",
+   "why": "Actionable open-source insights into multi-agent collaboration patterns and efficiency."
+  },
   "829797b782": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -6893,6 +7073,22 @@
    "ts": 1796974036.524619,
    "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
    "why": "Consumer gadget review with limited relevance to core AI development or ecommerce."
+  },
+  "852911b8ef": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "VideoFoundry proposes a self-evolving agentic data engine for automated video collection and annotation to train VideoLLMs.",
+   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+   "topics": [
+    "research",
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://huggingface.co/papers/2612.26190",
+   "why": "Useful agentic workflow research for scaling multimodal video dataset generation."
   },
   "85411f52d7": {
    "domain": "ai",
@@ -7405,6 +7601,22 @@
    "ts": 1797015564.3344162,
    "url": "https://arxiv.org/abs/2612.16233",
    "why": "Relevant to managing state and long-horizon agent workflows over weeks or months."
+  },
+  "8cf416be3e": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Amazon SageMaker AI optimizer introduces an agentic workflow that plans, tests, and optimizes custom model fine-tuning and hosting.",
+   "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+   "topics": [
+    "dev-tools",
+    "llm-models",
+    "agents"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+   "why": "Useful developer tooling automating model selection, fine-tuning, and deployment experiments."
   },
   "8cfcb627df": {
    "domain": "other",
@@ -8702,6 +8914,21 @@
    "url": "https://arxiv.org/abs/2612.17973",
    "why": "Directly impacts how dynamic, real-time reasoning agents handle changing user inputs."
   },
+  "a6bdc50cf0": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "AuraWorld introduces an agent harness where coding agents iteratively write and refine executable program world models.",
+   "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://huggingface.co/papers/2612.26709",
+   "why": "Interesting research on self-evolving code-driven agent environments."
+  },
   "a6dff007c9": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -9471,6 +9698,21 @@
    "url": "https://huggingface.co/papers/2612.09708",
    "why": "Valuable open-weight model release with practical post-training methodology for agentic workflows."
   },
+  "b7179f5afc": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Claude added voice-triggered task execution, email drafting, and real-time conversation translation features.",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "why": "Practical workflow capability expansions for consumer AI assistants."
+  },
   "b79ee67df3": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -9870,6 +10112,21 @@
    "url": "https://arxiv.org/abs/2612.19300",
    "why": "Academic study on evaluating language model semantic consistency."
   },
+  "bd3f7bc849": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "The Claude desktop app introduced a quick write beta feature enabling direct speech-to-text dictation across other apps and websites.",
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "topics": [
+    "dev-tools",
+    "multimodal"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "why": "Notable developer and end-user productivity tool update for multimodal AI integration."
+  },
   "bd4d97a731": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -9946,6 +10203,22 @@
    "ts": 1797296777.0330656,
    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
    "why": "Major product and capability update for a frontier assistant model."
+  },
+  "beea060f09": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "The Verge AI",
+   "status": "sent",
+   "summary": "Major financial institutions are updating their terms to warn customers that they bear the liability for any financial actions taken by autonomous AI agents given access to their accounts.",
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "payments-logistics"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "why": "Crucial liability and authorization shift for agentic commerce and AI financial tools."
   },
   "befd6a70f8": {
    "domain": "ai",
@@ -10218,6 +10491,21 @@
    "url": "https://arxiv.org/abs/2612.14246",
    "why": "Security and safety implications for RAG architectures."
   },
+  "c2e6e3b30e": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Pocket announced strong revenue growth as it prepares to launch a new work automation agent.",
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "topics": [
+    "ai-business",
+    "agents"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "why": "Commercial milestone for a hardware and software automation player."
+  },
   "c315317a87": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -10291,6 +10579,20 @@
    "ts": 1797340600.8850498,
    "url": "https://arxiv.org/abs/2612.19228",
    "why": "Novel architectural exploration for sub-billion parameter language model reasoning."
+  },
+  "c4b0537d73": {
+   "domain": "ai",
+   "llm_score": 2.0,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "A brief visual collage highlighting what artists taught Google about creative tooling throughout 2026.",
+   "title": "What artists taught us about creative tools in 2026",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "why": "Pure marketing and artistic summary with no technical substance."
   },
   "c4d12c020c": {
    "domain": "ai",
@@ -10481,6 +10783,21 @@
    "ts": 1796777741.9137828,
    "url": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/",
    "why": "Retail bankruptcy and store closure news."
+  },
+  "c8e41075ba": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "AI app builder Lovable now allows users to vibe-code native iOS and Android apps for mobile app stores.",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "topics": [
+    "dev-tools",
+    "ai-business"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "why": "Expands AI-driven app creation capabilities into native mobile platform development."
   },
   "c8e4942567": {
    "domain": "ai",
@@ -10945,6 +11262,21 @@
    "ts": 1796690961.1897337,
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
    "why": "Streamlines infrastructure management for machine learning builders."
+  },
+  "d09764f2d2": {
+   "domain": "ecommerce",
+   "llm_score": 6.5,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "Retailers are advised to analyze 2026 holiday fulfillment metrics as a baseline benchmark to prepare operational strategies ahead of the 2027 season.",
+   "title": "Learn from Holiday Ecommerce Fulfillment",
+   "topics": [
+    "payments-logistics",
+    "ecommerce-trends"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://www.practicalecommerce.com/learn-from-holiday-ecommerce-fulfillment",
+   "why": "Useful logistical benchmarking data for ecommerce fulfillment planning."
   },
   "d0aba22eec": {
    "domain": "ai",
@@ -11520,6 +11852,20 @@
    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "why": "Grid management tools relevant to power infrastructure scaling for AI compute."
   },
+  "dd7959584f": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "AI safety researchers state they lack sufficient access from frontier labs to properly evaluate chatbot mental health safety.",
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "why": "Highlights ongoing industry transparency and safety evaluation debates."
+  },
   "dd7b110826": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -11621,6 +11967,20 @@
    "url": "https://arxiv.org/abs/2612.06886",
    "why": "Provides evaluation insights for personalized agent personas and conversational AI user simulation."
   },
+  "dfd8b8a6f0": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS details a placement-aware workflow for multi-node model training to prevent network throughput bottlenecks on EKS and SageMaker.",
+   "title": "Where to split large models across GPU nodes, Part 1: Training",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+   "why": "Important infrastructure optimization strategies for distributed LLM training workloads."
+  },
   "e027dfec12": {
    "domain": "ecommerce",
    "llm_score": 3.0,
@@ -11663,6 +12023,21 @@
    "ts": 1797101555.6399472,
    "url": "https://arxiv.org/abs/2612.16865",
    "why": "Directly relevant to enterprise agent architectures and persistent context handling."
+  },
+  "e18d50b4bc": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers explore streaming video understanding in MLLMs, addressing the trade-off between past memory retention and recent frame focus.",
+   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://huggingface.co/papers/2612.26075",
+   "why": "Technical research addressing memory bottlenecks in streaming video multimodal models."
   },
   "e1aa29bc75": {
    "domain": "ai",
@@ -11963,6 +12338,21 @@
    "url": "https://arxiv.org/abs/2612.08353",
    "why": "Practical cost-efficiency framework for reducing inference costs in reasoning tasks."
   },
+  "e805c1a4b7": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Adidas has appointed Dan Barnicle to its executive board as CIO to further integrate technology into its business.",
+   "title": "Adidas appoints CIO to executive board",
+   "topics": [
+    "retail-ai",
+    "ecommerce-trends"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://www.retaildive.com/news/adidas-appoints-cio-executive-board/885908/",
+   "why": "Reflects growing executive-level tech integration in traditional retail brands."
+  },
   "e81b0f8a13": {
    "domain": "ecommerce",
    "llm_score": 6.0,
@@ -11992,6 +12382,21 @@
    "ts": 1796704435.7626834,
    "url": "https://arxiv.org/abs/2612.07120",
    "why": "Relevant to evaluating smaller open-source models for complex text evaluation tasks."
+  },
+  "e875584a2c": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "This AWS guide covers network-optimized multi-node model serving strategies for inference across GPU clusters.",
+   "title": "Where to split large models across GPU nodes, Part 2: Inference",
+   "topics": [
+    "infra-cost",
+    "llm-models"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+   "why": "Crucial infrastructure guidance for optimizing multi-node large model inference performance."
   },
   "e882d6a3c9": {
    "domain": "ecommerce",
@@ -12658,6 +13063,21 @@
    "ts": 1797382339.292077,
    "url": "https://www.digitalcommerce360.com/2026/12/15/google-adds-new-gemini-options-for-price-monitoring-and-calls-to-merchants/",
    "why": "Major platform move introducing consumer-facing shopping agents directly impacting ecommerce merchants."
+  },
+  "f466ca55ed": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers explore whether AI assistant memory systems accurately separate context-dependent references, such as correctly tracking distinct identities for 'my mom' across different users.",
+   "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797531987.903929,
+   "url": "https://arxiv.org/abs/2612.25673",
+   "why": "Directly impacts memory reliability and personalization for multi-user AI agents."
   },
   "f4d0bb4938": {
    "domain": "ai",
