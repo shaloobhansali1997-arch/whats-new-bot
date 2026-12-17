@@ -268,6 +268,21 @@
    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
    "why": "Political scrutiny of chipmakers with limited technical or builder relevance."
   },
+  "07a97e6e0c": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Ramp is raising $3 billion at a $78 billion valuation to expand its financial operations platform and AI tools.",
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "topics": [
+    "payments-logistics",
+    "ai-business"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "why": "Major fintech funding for AI-driven financial operations."
+  },
   "07ed850738": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -282,6 +297,21 @@
    "ts": 1797225442.768295,
    "url": "https://arxiv.org/abs/2612.17463",
    "why": "Provides a principled framework for cost-sensitive capability acquisition in agentic workflows."
+  },
+  "07fc61cf5d": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Opensky launched on Hacker News as an open-source alternative to OpenAI Skydive.",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "topics": [
+    "open-source",
+    "dev-tools"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://github.com/saadkamal/opensky",
+   "why": "New open-source developer tool alternative."
   },
   "085e8ace2e": {
    "domain": "ai",
@@ -1070,6 +1100,21 @@
    "ts": 1797340600.8850498,
    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
    "why": "Hardware infrastructure innovation tackling thermal bottlenecks for AI chips."
+  },
+  "15d0c101d2": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Cosmos-Latent-Policy uses video world model latent states directly as action policies, avoiding costly video generation steps for robotic control.",
+   "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://huggingface.co/papers/2612.23913",
+   "why": "Significant efficiency gain for world-action models and embodied agent architectures."
   },
   "1606d3a94d": {
    "domain": "ai",
@@ -2340,6 +2385,20 @@
    "url": "https://www.practicalecommerce.com/the-ux-of-trust-in-recommerce",
    "why": "Highlights UX considerations for trust in secondary marketplaces."
   },
+  "2d5e129190": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Google reversed its policy forcing school-focused products to use AI summaries following an FTC settlement.",
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "why": "Regulatory and policy shifts affecting AI deployment in education."
+  },
   "2dea53f276": {
    "domain": "ecommerce",
    "llm_score": 5.5,
@@ -2486,6 +2545,18 @@
    "ts": 1796879691.4240804,
    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
    "why": "Critical infrastructure provider risk disclosures affecting builders."
+  },
+  "3141be7860": {
+   "domain": "other",
+   "llm_score": 1.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "A personal blog post discussing California Brown Pelicans and ocean conditions affecting food scarcity.",
+   "title": "California Brown Pelican",
+   "topics": [],
+   "ts": 1797489394.4541695,
+   "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+   "why": "Off-topic environmental and wildlife content."
   },
   "31933f54da": {
    "domain": "ai",
@@ -3051,6 +3122,20 @@
    "ts": 1796929350.1485882,
    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
    "why": "Expands integration scope for e-commerce and business operations tooling."
+  },
+  "3cec60e80b": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Meta added teen safety features like 15-minute break reminders following an $18 billion settlement.",
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "why": "Platform safety regulations and usage limits for minors."
   },
   "3d1e187e75": {
    "domain": "ecommerce",
@@ -4412,6 +4497,21 @@
    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
    "why": "Cultural satire with no technical or ecommerce substance."
   },
+  "57fa64c29c": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "PixVerse-Omni natively generates 90-second videos at 2K resolution using a single multimodal backbone and flow-adaptive sparse attention.",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "topics": [
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://huggingface.co/papers/2612.25958",
+   "why": "Notable frontier capability advancement in omni-modal video generation models."
+  },
   "58180c0623": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -4791,6 +4891,20 @@
    "ts": 1796929350.1485882,
    "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
    "why": "Streamlines developer data pipelines for fine-tuning models."
+  },
+  "624affd4d8": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "THC brands are pivoting toward zero-THC alternatives like kanna and kava in response to the federal hemp ban.",
+   "title": "How THC brands are pivoting following the federal hemp ban",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://www.modernretail.co/operations/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Regulatory shift forcing product line pivots in specialized retail markets."
   },
   "6276ecf027": {
    "domain": "ai",
@@ -5370,6 +5484,21 @@
    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
    "why": "New research venture probing physical world representations in AI."
   },
+  "6d1aade10c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google announced Gemini Titanium focused on advancing frontier cyber defense.",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "topics": [
+    "llm-models",
+    "policy-safety"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "why": "New specialized security model variant announcement."
+  },
   "6d9e85c503": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -5546,6 +5675,20 @@
    "ts": 1796965640.8917627,
    "url": "https://arxiv.org/abs/2612.14773",
    "why": "Critical for builders developing reliable, production-grade agentic tools with robust state execution."
+  },
+  "72262e66d4": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers formulate the User Attention Prediction task to study attention misalignment in multi-turn human-AI interactions.",
+   "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://huggingface.co/papers/2612.11568",
+   "why": "Addresses communication friction and collaborative costs in conversational AI workflows."
   },
   "72b587d96c": {
    "domain": "ai",
@@ -6431,6 +6574,22 @@
    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
    "why": "An interesting commercial application of conversational digital twins in specialized market research."
   },
+  "813814546b": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "SkipStop introduces a self-distilling approach enabling hybrid reasoning models to dynamically determine whether and how long to think without requiring an external verifier.",
+   "title": "SkipStop: Self-Distilling Whether and How Long to Think without a Verifier",
+   "topics": [
+    "llm-models",
+    "agents",
+    "research"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://arxiv.org/abs/2612.25461",
+   "why": "Improves LLM reasoning efficiency and reduces inference overhead for builders."
+  },
   "813b4e391e": {
    "domain": "ecommerce",
    "llm_score": 5.0,
@@ -6867,6 +7026,22 @@
    "ts": 1796713052.9609683,
    "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
    "why": "Solves critical enterprise data governance and security hurdles for production AI agents."
+  },
+  "87873746dd": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This study analyzes the prompt cache as a distinct third category of agent context alongside memory and skills, directly impacting long-running agent costs.",
+   "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+   "topics": [
+    "agents",
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://arxiv.org/abs/2612.25352",
+   "why": "Crucial for optimizing the infrastructure costs of production AI agents."
   },
   "879cadf79f": {
    "domain": "ai",
@@ -7512,6 +7687,21 @@
    "url": "https://arxiv.org/abs/2612.14209",
    "why": "Practical optimization technique for constrained test-time search and reasoning."
   },
+  "931a5c2679": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "TRIDENT provides a contract-scoped framework for post-selection evidence accountability to improve token-efficient RAG systems.",
+   "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://arxiv.org/abs/2612.25259",
+   "why": "Enhances RAG reliability and accuracy by addressing post-selection inference challenges."
+  },
   "9346221def": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -7976,6 +8166,21 @@
    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "why": "Marketing-heavy case study with limited technical depth."
   },
+  "9c9a7a4a94": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Meta's Muse agent now generates and shares images and videos across Meta's applications.",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "topics": [
+    "multimodal",
+    "retail-ai"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "why": "Consumer deployment of multimodal generation agents by major platforms."
+  },
   "9cc70f26a0": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -8409,6 +8614,18 @@
    "url": "https://arxiv.org/abs/2612.17804",
    "why": "Guides production deployment and scaling of enterprise agent fleets."
   },
+  "a4d92262a4": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "A link to xkcd comic number 3338 titled Internet Friends.",
+   "title": "xkcd 3338: Internet Friends",
+   "topics": [],
+   "ts": 1797489394.4541695,
+   "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "why": "Off-topic web comic."
+  },
   "a60ac911e7": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -8516,6 +8733,20 @@
    "ts": 1797361401.348604,
    "url": "https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/",
    "why": "Landmark municipal policy regulating AI-driven retail pricing practices."
+  },
+  "a8714ddbcb": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Abercrombie & Fitch is bringing back its high-end Ruehl line with a new womenswear collection.",
+   "title": "Abercrombie & Fitch brings back Ruehl",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://www.retaildive.com/news/abercrombie-fitch-brings-back-ruehl-subbrand/886010/",
+   "why": "Brand revival and traditional retail news."
   },
   "a88e0d0936": {
    "domain": "ai",
@@ -8840,6 +9071,18 @@
    "ts": 1797340600.8850498,
    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
    "why": "Leadership PR interview offering little actionable technical substance."
+  },
+  "ae943c8f3d": {
+   "domain": "other",
+   "llm_score": 3.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A generic Hacker News discussion thread expressing frustration with LLM outputs.",
+   "title": "I don't want your goddamn Claude output",
+   "topics": [],
+   "ts": 1797489394.4541695,
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "why": "General community sentiment discussion without actionable engineering value."
   },
   "aec042072b": {
    "domain": "other",
@@ -9567,6 +9810,20 @@
    "ts": 1796965640.8917627,
    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
    "why": "UX update for voice and visual multimodal search."
+  },
+  "bc9e82c2ed": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Allstate has reportedly been attacked almost continuously by automated AI tools according to Hacker News discussions.",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://www.allstate.com/serviceupdate",
+   "why": "Cybersecurity and automated threat vectors."
   },
   "bca2aee216": {
    "domain": "ai",
@@ -10555,6 +10812,20 @@
    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
    "why": "Open-weight model training infrastructure updates."
   },
+  "cf7e75c039": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Walmart completed over 25 rapid store remodels for Neighborhood Markets featuring LED lighting and expanded aisles.",
+   "title": "Walmart completes over 25 rapid store remodels",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/",
+   "why": "Physical retail operational updates."
+  },
   "cfa5f4c852": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -10744,6 +11015,20 @@
    "ts": 1796734714.903192,
    "url": "https://news.ycombinator.com/item?id=50796504",
    "why": "Speculative forum discussion without primary research or technical substance."
+  },
+  "d46bf1f101": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on Hacker News suggests AI undermines decades of research on effective problem solving.",
+   "title": "AI undermines decades of research on effective problem solving",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "why": "Broad commentary on AI's impact on cognitive problem-solving methods."
   },
   "d4a931f13f": {
    "domain": "ai",
@@ -11777,6 +12062,21 @@
    "ts": 1796777741.9137828,
    "url": "https://simonwillison.net/2026/Dec/8/earshot/",
    "why": "Demonstrates efficient edge inference and browser-based speech models."
+  },
+  "ea7daf6e72": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Meta is rolling out Muse on its AI smart glasses in the US as a beta feature. Users can wake up the glasses to set shopping reminders for items they see.",
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "topics": [
+    "multimodal",
+    "retail-ai"
+   ],
+   "ts": 1797489394.4541695,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "why": "Multimodal wearable features supporting shopping use cases."
   },
   "ea9365aaf4": {
    "domain": "other",
