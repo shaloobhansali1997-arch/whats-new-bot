@@ -15,6 +15,20 @@
    "url": "https://arxiv.org/abs/2612.23691",
    "why": "Directly impacts fine-grained optimization and reasoning capabilities for frontier models."
   },
+  "003f88dba1": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Gap Inc. laid off 124 corporate employees at its San Francisco headquarters.",
+   "title": "Gap Inc. lays off 124 corporate employees",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://www.retaildive.com/news/gap-layoffs-corporate-emplyoees/886168/",
+   "why": "Retail corporate layoff news."
+  },
   "007e03f65a": {
    "domain": "ai",
    "llm_score": 3.5,
@@ -1206,6 +1220,21 @@
    "url": "https://arxiv.org/abs/2612.08167",
    "why": "New RLVR and reasoning methodology for handling complex multi-answer tasks."
   },
+  "164c1d5c01": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Refit uses LLMs to automate the adaptation of multi-agent path finding algorithms for different robotic warehouse form factors.",
+   "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+   "topics": [
+    "agents",
+    "retail-ai"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://arxiv.org/abs/2612.27557",
+   "why": "Directly impacts logistics and warehouse automation by streamlining robotic path planning."
+  },
   "168f06d525": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -1276,6 +1305,20 @@
    "ts": 1796879691.4240804,
    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
    "why": "Frontier model performance update on specialized capability benchmarks."
+  },
+  "179d80acf2": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Kohl's expanded store hours and discounts to capture last-minute holiday shoppers.",
+   "title": "Kohl’s makes bid for last-minute holiday shoppers",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://www.retaildive.com/news/kohls-last-minute-holiday-shoppers-deals-extended-hours/886054/",
+   "why": "Standard seasonal retail promotional news."
   },
   "180239027b": {
    "domain": "ai",
@@ -1909,6 +1952,20 @@
    "ts": 1797051358.0317256,
    "url": "https://arxiv.org/abs/2612.16587",
    "why": "Advances multi-expert agent capabilities and reinforcement learning efficiency."
+  },
+  "224080d562": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google introduced EmbeddingGemma for Biomedicine.",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "why": "New domain-specific model release from a major lab."
   },
   "232351092e": {
    "domain": "ai",
@@ -2623,6 +2680,20 @@
    "url": "https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
    "why": "Provides hard market data proving AI shopping assistance adoption and impact in peak retail seasons."
   },
+  "309c84e12d": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Mercor acknowledged customers paused projects following a security incident and allegations regarding its China business.",
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "why": "Low substance corporate security news."
+  },
   "309d0c9ecf": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -2681,6 +2752,21 @@
    "ts": 1796879691.4240804,
    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
    "why": "Critical infrastructure provider risk disclosures affecting builders."
+  },
+  "314173d4f3": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Viral social media clips show users leveraging GPT-6.3 Astra for various privacy-invasive tasks like reading lips and guessing PINs.",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "topics": [
+    "multimodal",
+    "policy-safety"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "why": "Highlights emerging multimodal capabilities and privacy implications."
   },
   "3141be7860": {
    "domain": "other",
@@ -4153,6 +4239,18 @@
    "url": "https://arxiv.org/abs/2612.08011",
    "why": "Crucial infrastructure for debugging and evaluating local agent execution paths."
   },
+  "4c1ecd2700": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Venture capital is exploring automated industrial manufacturing for fluid lines and metal piping.",
+   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "topics": [],
+   "ts": 1797575554.2730098,
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "why": "Industrial manufacturing focus, irrelevant to AI and ecommerce."
+  },
   "4c652b4198": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -4318,6 +4416,20 @@
    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
    "why": "Practical local small language model development guide."
   },
+  "4fefcc8d58": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Nike reports successful merchandise sales tied to the release of Grand Theft Auto VI despite missing overall revenue targets.",
+   "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://www.modernretail.co/operations/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Illustrates brand growth through gaming and virtual merchandise channels."
+  },
   "4ff0dc1479": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -4332,6 +4444,18 @@
    "ts": 1797382339.292077,
    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
    "why": "Crucial infrastructure upgrade for secure, sandboxed code execution in LLM agent workflows."
+  },
+  "5004236b28": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google released a new Google Finance app on iOS featuring real-time data and AI insights.",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "topics": [],
+   "ts": 1797575554.2730098,
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "why": "Consumer mobile app update."
   },
   "5054b89088": {
    "domain": "ecommerce",
@@ -4361,6 +4485,21 @@
    "ts": 1797480443.538903,
    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
    "why": "General enterprise data security considerations for AI integration."
+  },
+  "513b8a967f": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS Quick helps operations teams automate cross-system workflows and answer natural language data queries.",
+   "title": "How operations teams use AWS Quick to achieve operational excellence",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+   "why": "Enterprise workflow automation tool release."
   },
   "518f5acdb3": {
    "domain": "ai",
@@ -4436,6 +4575,21 @@
    "url": "https://huggingface.co/papers/2612.16424",
    "why": "Specific video generation technique without broader builder applications."
   },
+  "51ece29d8d": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Meta's planned AI data center in Louisiana triggers new utility infrastructure proposals and local electricity cost concerns.",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "topics": [
+    "infra-cost",
+    "policy-safety"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "why": "Illuminates the real-world infrastructure and energy bottlenecks facing hyperscale AI builders."
+  },
   "51f2b3cffc": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -4479,6 +4633,21 @@
    "ts": 1797037435.156578,
    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
    "why": "Infrastructure cooling innovation addressing high-density AI data center constraints."
+  },
+  "5325968aae": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Agent Arena conducts large-scale randomized controlled trials to measure agent performance improvements in knowledge work.",
+   "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://arxiv.org/abs/2612.27331",
+   "why": "Delivers rigorous empirical benchmarks for evaluating practical AI agent capability."
   },
   "534a152f98": {
    "domain": "ai",
@@ -5521,6 +5690,21 @@
    "url": "https://arxiv.org/abs/2612.19513",
    "why": "Practical application of multi-VLM consensus workflows for real-world auditing."
   },
+  "67b002383a": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Simon Willison shipped re2-pyodide v1.1.20261208 to bring Google's RE2 regular expression engine to WebAssembly/Pyodide.",
+   "title": "re2-pyodide v1.1.20261208",
+   "topics": [
+    "dev-tools",
+    "open-source"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+   "why": "Useful open-source developer tooling update for WebAssembly."
+  },
   "683e5dc1ea": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -6146,6 +6330,20 @@
    "url": "https://huggingface.co/papers/2612.11844",
    "why": "Broader production paradigm for agentic code generation."
   },
+  "7379159793": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "OpenAI published a post-election report reviewing how ChatGPT aided voters and handled misuse.",
+   "title": "Global post-election report",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://openai.com/index/global-post-election-report",
+   "why": "Retrospective safety report rather than technical news."
+  },
   "739d9f9703": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -6762,6 +6960,21 @@
    "url": "https://huggingface.co/papers/2612.05429",
    "why": "Shows significant latency and capability improvements for real-time generative video models."
   },
+  "7cd4eaa9f5": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "MIT Technology Review reviewed ten charts tracking AI's impact across cyberattacks, mathematics, and geopolitical power concentration in 2026.",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "why": "Year-in-review summary of macroeconomic and technical AI trends."
+  },
   "7cfa5184d6": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -6986,6 +7199,21 @@
    "ts": 1797553834.66643,
    "url": "https://arxiv.org/abs/2612.25603",
    "why": "Lowers barriers for domain experts to customize models without deep ML engineering expertise."
+  },
+  "803b9f5d4a": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A research paper formally defines enterprise AI agents that operate autonomously over company records and production tools.",
+   "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://arxiv.org/abs/2612.27320",
+   "why": "Provides a conceptual framework for autonomous agents functioning as corporate coworkers."
   },
   "8073aed766": {
    "domain": "ai",
@@ -7861,6 +8089,20 @@
    "url": "https://arxiv.org/abs/2612.14480",
    "why": "Relevant research on specialized graph-grounded LLM agents for engineering tasks."
   },
+  "8a35124681": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Lawmakers ordered Nvidia's board to testify publicly regarding alleged AI chip smuggling to China.",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "why": "Geopolitical and regulatory news without direct builder impact."
+  },
   "8a8078fe23": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -8478,6 +8720,21 @@
    "url": "https://www.retaildive.com/news/build-a-bear-just-getting-started-holiday-toy-retail/877178/",
    "why": "Traditional brick-and-mortar retail strategy."
   },
+  "95bf780375": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Walmart partners with FabFitFun to test premium beauty products on its e-commerce and retail shelves.",
+   "title": "How Walmart is testing the premium beauty proposition",
+   "topics": [
+    "marketplaces",
+    "ecommerce-trends"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://www.modernretail.co/marketing/how-walmart-is-testing-the-premium-beauty-proposition/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Highlights marketplace expansion strategies into luxury retail."
+  },
   "9670c5327b": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -8584,6 +8841,20 @@
    "ts": 1797037435.156578,
    "url": "https://arxiv.org/abs/2612.16328",
    "why": "Advances agent architecture and efficient execution control without retraining."
+  },
+  "98485e87b1": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussion thread titled Claude Conjectures on Hacker News.",
+   "title": "Claude Conjectures",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://www.anthropic.com/conjectures",
+   "why": "Discussion forum link without primary source content."
   },
   "9856c281f8": {
    "domain": "ecommerce",
@@ -9598,6 +9869,20 @@
    "ts": 1796887947.32666,
    "url": "https://arxiv.org/abs/2612.13901",
    "why": "Improves LLM inference efficiency and cost reduction across edge-cloud setups."
+  },
+  "aa97968cf8": {
+   "domain": "ecommerce",
+   "llm_score": 4.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "NRF predicts record-breaking numbers for Super Saturday shopping ahead of Christmas.",
+   "title": "NRF: Super Saturday will set record-breaking numbers",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
+   "why": "General holiday retail traffic forecast."
   },
   "aaba4e5903": {
    "domain": "ai",
@@ -12987,6 +13272,21 @@
    "url": "https://arxiv.org/abs/2612.23642",
    "why": "Advances long-form factuality evaluation and output verification."
   },
+  "e9ab975cab": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "The acumen framework optimizes package-specific agent skills using quantitative evaluation loops across various models.",
+   "title": "acumen: optimizing package-specific agentic skills",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://arxiv.org/abs/2612.27552",
+   "why": "Improves coding agent accuracy and domain-specific tool utilization."
+  },
   "e9e709dd79": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -13584,6 +13884,21 @@
    "url": "https://www.digitalcommerce360.com/2026/12/15/google-adds-new-gemini-options-for-price-monitoring-and-calls-to-merchants/",
    "why": "Major platform move introducing consumer-facing shopping agents directly impacting ecommerce merchants."
   },
+  "f4110be563": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Granite Switch 4.1.2 aims to augment frontier models using Granite Switch architecture.",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "topics": [
+    "llm-models",
+    "open-source"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "why": "Too thin on text details to evaluate fully."
+  },
   "f466ca55ed": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -13687,6 +14002,20 @@
    "url": "https://arxiv.org/abs/2612.19471",
    "why": "Addresses edge-cloud LLM serving infrastructure and request routing challenges."
   },
+  "f5bb7c120a": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Commerce Secretary Howard Lutnick defended Nvidia CEO Jensen Huang against national security allegations from lawmakers.",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "why": "Political commentary without technical or market substance."
+  },
   "f5ce7f711b": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -13715,6 +14044,22 @@
    "ts": 1796755575.17012,
    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
    "why": "High-level commentary rather than concrete technical analysis."
+  },
+  "f605ccbb9f": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Penro Loop examines the cost and efficiency limits of continuously growing agent context windows versus bounded summaries.",
+   "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+   "topics": [
+    "agents",
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://arxiv.org/abs/2612.27532",
+   "why": "Addresses core latency and cost bottlenecks in long-running agentic workflows."
   },
   "f60b9bf801": {
    "domain": "ai",
@@ -14055,6 +14400,22 @@
    "ts": 1797394076.1895406,
    "url": "https://huggingface.co/papers/2612.19433",
    "why": "Relevant open-source multimodal tooling updates for builders handling document perception."
+  },
+  "ffdefa0201": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers explore weight-space programming where open-weight LLMs directly read, edit, and write neural network weights.",
+   "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+   "topics": [
+    "llm-models",
+    "agents",
+    "research"
+   ],
+   "ts": 1797575554.2730098,
+   "url": "https://arxiv.org/abs/2612.27474",
+   "why": "Explores novel model capabilities and autonomous optimization for open-weight systems."
   },
   "ffeb3bcfc1": {
    "domain": "ai",
