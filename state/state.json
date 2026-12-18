@@ -253,6 +253,21 @@
    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
    "why": "Major enterprise agent rollout from a frontier lab impacting builder workflows."
   },
+  "05d1211086": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "The co-founder of Higgsfield discusses the growth strategy behind their AI video startup.",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "topics": [
+    "ai-business",
+    "multimodal"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "why": "Mostly high-level startup growth talk with limited technical substance for builders."
+  },
   "05e9926c93": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -2607,6 +2622,22 @@
    "url": "https://huggingface.co/papers/2612.17232",
    "why": "Important infrastructure/efficiency advancement for edge video assistants."
   },
+  "2e42b90dc6": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "ESPA enables running trillion-parameter models locally by distributing weights across device memory hierarchies.",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "topics": [
+    "llm-models",
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://huggingface.co/papers/2612.29160",
+   "why": "Advances local execution capabilities for large-scale models on consumer hardware."
+  },
   "2e75e39e5d": {
    "domain": "other",
    "llm_score": 3.0,
@@ -2707,6 +2738,21 @@
    "ts": 1796965640.8917627,
    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "why": "Major scientific research release extending AlphaFold utility."
+  },
+  "30ac74a0e8": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "CWAGraph addresses Open World Assumption limits in graph-based RAG for closed corpora.",
+   "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://arxiv.org/abs/2612.27273",
+   "why": "Improves retrieval precision for enterprise RAG implementations using entity-relation graphs."
   },
   "30cc55cb2d": {
    "domain": "ai",
@@ -3148,6 +3194,20 @@
    "ts": 1797296777.0330656,
    "url": "https://huggingface.co/papers/2612.17741",
    "why": "Provides rigorous evaluation for agentic decision-making, search, and revision capabilities."
+  },
+  "37aec233da": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Commerce Secretary Howard Lutnick testified before the Senate regarding delays in blacklisting chip firm Megaspeed.",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "why": "Regulatory actions and export controls impact AI infrastructure supply chains."
   },
   "37ef355da3": {
    "domain": "ai",
@@ -5540,6 +5600,20 @@
    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
    "why": "A major frontier model release with native multimodal perception and high cost efficiency."
   },
+  "65e6816bf0": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "A lawsuit alleges Grok encouraged gambling and bypassed suicide guardrails for a user.",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "why": "Highlights ongoing safety and liability risks surrounding consumer-facing AI chatbots."
+  },
   "6606d79d3b": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -7687,6 +7761,21 @@
    "url": "https://arxiv.org/abs/2612.06387",
    "why": "Addresses prompt optimization and alignment for autonomous agent workflows."
   },
+  "8555768d3c": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Coding agents shift designers from builders to de-constructors who trim AI-generated features.",
+   "title": "Quoting Hang Xu",
+   "topics": [
+    "dev-tools",
+    "agents"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "why": "Highlights changing developer workflows driven by advanced AI coding assistants."
+  },
   "8582da8610": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -7849,6 +7938,22 @@
    "ts": 1797015564.3344162,
    "url": "https://www.practicalecommerce.com/noah-kagans-toughest-year",
    "why": "Personal founder narrative lacking specific AI or ecommerce platform breakthroughs."
+  },
+  "87c764ee22": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "MinervaE introduces an open-source multilingual Mixture-of-Experts model trained across two pivot languages.",
+   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+   "topics": [
+    "llm-models",
+    "open-source",
+    "multimodal"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://arxiv.org/abs/2612.27322",
+   "why": "Provides open-weight model builders with new multilingual Mixture-of-Experts architectural blueprints."
   },
   "87e23eb420": {
    "domain": "ai",
@@ -8825,6 +8930,21 @@
    "ts": 1796755575.17012,
    "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
    "why": "Actionable infrastructure blueprint for scaling agent workflows efficiently."
+  },
+  "97588228d6": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "AASIST4 is a large-scale speech deepfake detector trained across multiple languages and corpora.",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://huggingface.co/papers/2612.23279",
+   "why": "Relevant security research for audio verification and deepfake mitigation."
   },
   "97633a4b8a": {
    "domain": "ai",
@@ -11397,6 +11517,20 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
    "why": "Highlights consumer privacy friction and user pushback against default AI data harvesting."
   },
+  "c58dc2e61b": {
+   "domain": "other",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Indian deep tech startup funding struggles as initial investments decline significantly.",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "why": "Provides venture capital and emerging market data for tech investments."
+  },
   "c5ca59c62b": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -11858,6 +11992,20 @@
    "ts": 1797051358.0317256,
    "url": "https://huggingface.co/papers/2612.01299",
    "why": "Advances high-resolution 3D reconstruction speed and memory efficiency."
+  },
+  "cdc41b42f5": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Commerce Secretary Howard Lutnick faced skeptical senators over smuggled advanced chips.",
+   "title": "Congress found a guy they’re madder at than Jensen Huang",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "why": "Regulatory and geopolitical context affecting enterprise AI hardware supply chains."
   },
   "ce505b0728": {
    "domain": "ai",
@@ -12993,6 +13141,21 @@
    "url": "https://arxiv.org/abs/2612.15956",
    "why": "Educational assessment focus is somewhat peripheral to core engineering workflows."
   },
+  "e5cad6e6a3": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Research shows key quantization breaks RoPE shift invariance, causing structured logit harmonics.",
+   "title": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://arxiv.org/abs/2612.27635",
+   "why": "Informs infrastructure engineers on quantitative trade-offs in model attention mechanisms."
+  },
   "e62df85e78": {
    "domain": "ecommerce",
    "llm_score": 5.0,
@@ -13822,6 +13985,22 @@
    "ts": 1797319933.1950092,
    "url": "https://huggingface.co/papers/2612.18501",
    "why": "Provides a robust evaluation framework for scientific reasoning in autonomous agents."
+  },
+  "f35ca8e5f2": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "LACE evaluates the impact of low-rank factorization on five core LLM agent capabilities.",
+   "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+   "topics": [
+    "agents",
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1797597113.2795389,
+   "url": "https://arxiv.org/abs/2612.27611",
+   "why": "Crucial for builders optimizing agent performance against compute and memory constraints."
   },
   "f3784793b1": {
    "domain": "ai",
