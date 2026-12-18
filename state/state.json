@@ -508,6 +508,22 @@
    "url": "https://arxiv.org/abs/2612.15861",
    "why": "Explores monetization and trust mechanics for hiring autonomous specialized AI agents."
   },
+  "0c3a5f1e97": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A teacher-student distillation approach transfers a LoRA-adapted 7B LLM-ASR model down to a 300M-encoder student fitting consumer GPUs.",
+   "title": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+   "topics": [
+    "llm-models",
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://arxiv.org/abs/2612.25566",
+   "why": "Demonstrates practical distillation and memory optimization for deploying speech models on local hardware."
+  },
   "0c3b2c7ea4": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1129,6 +1145,21 @@
    "ts": 1797340600.8850498,
    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
    "why": "Hardware infrastructure innovation tackling thermal bottlenecks for AI chips."
+  },
+  "15beb7c6a1": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A study investigates whether LLMs can plan without PDDL post-training, analyzing how chain-of-thought and RL impact planning capabilities.",
+   "title": "Can LLMs Plan Without PDDL Post-Training?",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://arxiv.org/abs/2612.25471",
+   "why": "Sheds light on the drivers behind reasoning model planning improvements."
   },
   "15d0c101d2": {
    "domain": "ai",
@@ -3076,6 +3107,21 @@
    "url": "https://huggingface.co/papers/2612.18226",
    "why": "Improves how LLM agents leverage world models for better task decision-making."
   },
+  "3b16193d10": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "New York City passed the Delivery Protection Act, increasing regulatory oversight on last-mile delivery models despite Amazon's threats to pull out.",
+   "title": "New York City passes bill tightening oversight on Amazon delivery model",
+   "topics": [
+    "payments-logistics",
+    "marketplaces"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/",
+   "why": "Major metro regulatory shift impacting last-mile logistics and marketplace operations."
+  },
   "3b535143f8": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -3662,6 +3708,21 @@
    "url": "https://www.digitalcommerce360.com/2026/12/14/a-limassol-based-technology-holding-marks-five-years-by-moving-product-development-to-a-multi-agent-ai-system/",
    "why": "Sponsored content lacking technical depth or practical architecture details."
   },
+  "460b149b75": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Mistral released two new smaller, open-weight models designed to compete with Chinese open AI models on efficiency and capability.",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "topics": [
+    "llm-models",
+    "open-source"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "why": "New competitive open-weight frontier models for developers building locally or custom pipelines."
+  },
   "4610acea2a": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -4075,6 +4136,22 @@
    "ts": 1797480443.538903,
    "url": "https://arxiv.org/abs/2612.23653",
    "why": "Advances techniques for internal model reasoning and error correction without external voting."
+  },
+  "4d10b12966": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers test linear-attention language models with advance hints and questions to improve selective memory retention in multi-document QA tasks.",
+   "title": "Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers",
+   "topics": [
+    "llm-models",
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://arxiv.org/abs/2612.25687",
+   "why": "Directly impacts inference efficiency and memory management for long-form agentic workloads."
   },
   "4dfa9feace": {
    "domain": "ai",
@@ -4560,6 +4637,22 @@
    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
    "why": "Highlights internal governance and competitive safety pressures at major labs."
   },
+  "57db267e8e": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "CLAREX proposes a collaborative legal agent retrieval method using term expansion and query reformulation over graph-based experiential memory.",
+   "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+   "topics": [
+    "agents",
+    "search-recsys",
+    "research"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://arxiv.org/abs/2612.25402",
+   "why": "Improves retrieval alignment between informal user inputs and formal domain terminology."
+  },
   "57e55e4fa5": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -4713,6 +4806,22 @@
    "ts": 1796665757.7199414,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
    "why": "Platform policy shift addressing generative AI content and copyright."
+  },
+  "59f1bf3e6f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "A guide on fine-tuning NVIDIA Nemotron 3.5 Decision for handling model handoffs within multi-agent systems.",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "topics": [
+    "agents",
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "why": "Useful dev tooling and methodology for routing tasks efficiently between specialized agents."
   },
   "5a0e934a84": {
    "domain": "ai",
@@ -4895,6 +5004,22 @@
    "ts": 1796887947.32666,
    "url": "https://huggingface.co/papers/2612.15097",
    "why": "Advances multi-modal and cross-task embedding architectures for advanced retrieval and perception."
+  },
+  "5f1c962486": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "According to the 2026 Global Digital Shopping Index, 47% of shoppers used AI in their most recent purchase, pushing businesses to prepare for autonomous agent transactions.",
+   "title": "AI Shopping Agents Are Ready to Buy. Is Your Business Ready to Trust Them?",
+   "topics": [
+    "retail-ai",
+    "agents",
+    "payments-logistics"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://www.digitalcommerce360.com/2026/12/17/ai-shopping-agents-are-ready-to-buy-is-your-business-ready-to-trust-them/",
+   "why": "Hard industry data proving rapid consumer adoption of shopping agents and checkout changes."
   },
   "5f4904d937": {
    "domain": "ecommerce",
@@ -5170,6 +5295,22 @@
    "ts": 1797037435.156578,
    "url": "https://arxiv.org/abs/2612.16560",
    "why": "Offers technical improvements for RL training efficiency and model capability expansion."
+  },
+  "66173a397b": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "PinPatch introduces a method for small open LLM agents to learn from failures on long-horizon tasks using frozen policy hidden state probes instead of verbal self-diagnosis.",
+   "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+   "topics": [
+    "agents",
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://arxiv.org/abs/2612.25716",
+   "why": "Crucial technique for making smaller, open-weight models reliable agent actors."
   },
   "66353d85ff": {
    "domain": "ai",
@@ -6324,6 +6465,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
    "why": "Important capability update in multimodal audio generation models."
   },
+  "79a1e89b9d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A self-improving rubric-generation agent automates the creation of complex, hierarchical evaluation criteria for long-horizon machine learning workflows.",
+   "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://arxiv.org/abs/2612.25198",
+   "why": "Automates the expensive task of building evaluation frameworks for complex AI agent workflows."
+  },
   "79ad044c4c": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -6664,6 +6820,22 @@
    "url": "https://claude.com/resources/articles/explore-artifacts",
    "why": "Major platform expansion for sharing and distributing LLM artifacts."
   },
+  "800a3f5b46": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Model Specializer is an agentic system designed to democratize LLM fine-tuning, helping domain experts handle complex ML methodological design decisions.",
+   "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "ai-business"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://arxiv.org/abs/2612.25603",
+   "why": "Lowers barriers for domain experts to customize models without deep ML engineering expertise."
+  },
   "8073aed766": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -6887,6 +7059,22 @@
    "ts": 1797531987.903929,
    "url": "https://huggingface.co/blog/smolswarm",
    "why": "Actionable open-source insights into multi-agent collaboration patterns and efficiency."
+  },
+  "826ff95d40": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "Hugging Face added support for segmentation and text-free pointing to vLLM for Molmo 3.",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "topics": [
+    "multimodal",
+    "open-source",
+    "dev-tools"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "why": "Inference engine update expanding multimodal capabilities for open-weight vision models."
   },
   "829797b782": {
    "domain": "ai",
@@ -8737,6 +8925,21 @@
    "url": "https://arxiv.org/abs/2612.06444",
    "why": "Relevant to inference efficiency and architectural changes for LLM reasoning."
   },
+  "a1b16386ab": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "CE-Agree is a new benchmark featuring double center embeddings to test how scaling affects grammatical agreement at embedded verb locations in LLMs.",
+   "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://arxiv.org/abs/2612.25450",
+   "why": "Niche linguistic evaluation of syntactic handling in scaling LLMs."
+  },
   "a21de86eb7": {
    "domain": "ecommerce",
    "llm_score": 2.0,
@@ -8856,6 +9059,21 @@
    "url": "https://arxiv.org/abs/2612.17804",
    "why": "Guides production deployment and scaling of enterprise agent fleets."
   },
+  "a4c3cb4415": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "AS1Bench is a new benchmark designed to evaluate System-One decision making across the entire AI agent lifecycle.",
+   "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://huggingface.co/papers/2612.22634",
+   "why": "Practical evaluation tooling for agentic lifecycle decisions and performance tracking."
+  },
   "a4d92262a4": {
    "domain": "other",
    "llm_score": 2.0,
@@ -8867,6 +9085,21 @@
    "ts": 1797489394.4541695,
    "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
    "why": "Off-topic web comic."
+  },
+  "a4fc44b05d": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "Ikea and Kodiak AI launched a daily driverless trucking service moving freight between Houston and Dallas without safety drivers.",
+   "title": "Ikea begins daily driverless trucking service with Kodiak AI in Texas",
+   "topics": [
+    "payments-logistics",
+    "ecommerce-trends"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://www.digitalcommerce360.com/2026/12/17/ikea-driverless-trucks-from-kodiak/",
+   "why": "First commercial-scale autonomous logistics deployment for major retail fulfillment."
   },
   "a60ac911e7": {
    "domain": "ai",
@@ -11627,6 +11860,20 @@
    "url": "https://arxiv.org/abs/2612.17471",
    "why": "Provides minor insights into model internals and mechanistic interpretability."
   },
+  "d8a19cb414": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers propose the Drift Responsiveness Score to separate changing class proportions from intra-class performance shifts in zero-shot LLM classifiers.",
+   "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://arxiv.org/abs/2612.25438",
+   "why": "Methodological evaluation metric for zero-shot text classification drift."
+  },
   "d8bd4a38ad": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -11776,6 +12023,21 @@
    "ts": 1796887947.32666,
    "url": "https://huggingface.co/papers/2612.13254",
    "why": "Crucial evaluation framework for assessing autonomous coding agents' capability from scratch."
+  },
+  "db8e0a43e7": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "BaLeQA is a new large-scale, human-verified benchmark designed to evaluate LLMs on legal reasoning in low-resource Bangla and Bangladeshi law.",
+   "title": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797553834.66643,
+   "url": "https://arxiv.org/abs/2612.25477",
+   "why": "Highlights progress and evaluation challenges in low-resource language legal domains."
   },
   "dcc27e5ec7": {
    "domain": "ai",
