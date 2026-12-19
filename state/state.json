@@ -1146,6 +1146,21 @@
    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
    "why": "Consumer robotics speculation with little immediate relevance to LLMs or ecommerce."
   },
+  "14edffff12": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Introduces Agentic Behavioral Perception and DyadKit, framing behavioral observation as an active investigation over dyadic streams.",
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://huggingface.co/papers/2612.29005",
+   "why": "Niche research paper on multimodal agent observation in dyadic interactions."
+  },
   "14efd4e08b": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1506,6 +1521,20 @@
    "ts": 1796777741.9137828,
    "url": "https://arxiv.org/abs/2612.08372",
    "why": "Diagnostic research into LLM inference execution stability and robustness."
+  },
+  "1ac17e5a29": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A popular Hacker News discussion analyzing AI benchmarking methodologies and current pitfalls.",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "why": "Community critique on evaluating LLM capabilities reliably."
   },
   "1ad955abc8": {
    "domain": "ai",
@@ -2384,6 +2413,21 @@
    "url": "https://arxiv.org/abs/2612.12011",
    "why": "New evaluation method for efficiently diagnosing vision-language model performance."
   },
+  "2829ba3d0b": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "ATHENA is a task-agnostic harness providing vision-language models with basic perception and movement tools for embodied navigation.",
+   "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27944",
+   "why": "Simplifies task-agnostic setup for multimodal agentic workflows."
+  },
   "285e388834": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -2728,6 +2772,20 @@
    "url": "https://huggingface.co/papers/2612.29160",
    "why": "Advances local execution capabilities for large-scale models on consumer hardware."
   },
+  "2e65fb6fb4": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Decision-Process Cards are proposed to standardise how reinforcement learning claims, reward optimisation, and reasoning are reported.",
+   "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27947",
+   "why": "Brings rigorous clarity to ML research reporting standards."
+  },
   "2e75e39e5d": {
    "domain": "other",
    "llm_score": 3.0,
@@ -2771,6 +2829,21 @@
    "ts": 1797037435.156578,
    "url": "https://huggingface.co/papers/2612.15631",
    "why": "Bridges multimodal semantic gaps using executable code as a shared representation."
+  },
+  "2fe628f83e": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "OpenAI expanded its Skydive voice control desktop mode to Windows and opened access to more affordable plans.",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "topics": [
+    "multimodal",
+    "dev-tools"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "why": "Major product feature rollout making multimodal voice capabilities more widely accessible to users."
   },
   "3091439079": {
    "domain": "ecommerce",
@@ -4244,6 +4317,21 @@
    "url": "https://www.retaildive.com/news/stitch-fix-gains-sales-glp-1-weight-loss-boom/877077/",
    "why": "Retail strategy shift responding to broader consumer health and demographic trends."
   },
+  "48e52c1535": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "VERGE-Mem is a counterfactual policy learning framework designed to decide when LLM agents should actually apply past memories.",
+   "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27839",
+   "why": "Optimizes long-horizon agent memory use and cost trade-offs."
+  },
   "4904b6c2b0": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -4313,6 +4401,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06971",
    "why": "Interesting long-context evaluation, but limited immediate builder application."
+  },
+  "4a61230312": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "AutoCV-Bench evaluates frontier models on 46 application-level computer vision engineering problems across six domains.",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://huggingface.co/papers/2612.29408",
+   "why": "Benchmark evaluating autonomous computer vision engineering capabilities of frontier models."
   },
   "4a758d36c0": {
    "domain": "ai",
@@ -5002,6 +5105,21 @@
    "ts": 1797340600.8850498,
    "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
    "why": "Consumer feature delay without significant technical takeaways for builders."
+  },
+  "57107b47d8": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SceneCompiler is a training-free framework for token-efficient spatial reasoning over monocular videos.",
+   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://huggingface.co/papers/2612.26210",
+   "why": "Academic approach to reducing token budgets for video spatial reasoning tasks."
   },
   "5739de1ede": {
    "domain": "ai",
@@ -5853,6 +5971,21 @@
    "ts": 1797051358.0317256,
    "url": "https://openface.co/",
    "why": "Notable repository initiative for preserving open-source AI assets."
+  },
+  "6703a3d5e3": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "Digital Commerce 360 highlights key 2026 holiday shopping trends, focusing on conversion rates and agentic commerce.",
+   "title": "5 ecommerce trends retailers should watch from the 2026 holiday shopping season",
+   "topics": [
+    "ecommerce-trends",
+    "retail-ai"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://www.digitalcommerce360.com/2026/12/18/ecommerce-trends-holiday-shopping-season/",
+   "why": "Provides timely performance benchmarks and trend analysis for retail and ecommerce professionals."
   },
   "671caa2498": {
    "domain": "ai",
@@ -6732,6 +6865,21 @@
    "url": "https://arxiv.org/abs/2612.23649",
    "why": "Insights into improving model reliability and metacognitive calibration for reasoning tasks."
   },
+  "75f4bbc240": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A three-layer evaluation framework tests post-incident compliance, transfer, and judge reliability for AI coding agents.",
+   "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27948",
+   "why": "Methodology for evaluating coding agent reliability."
+  },
   "763f7b94f1": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -7080,6 +7228,21 @@
    "ts": 1797567251.1060216,
    "url": "https://arxiv.org/abs/2612.25628",
    "why": "Provides safety and evaluation benchmarks for autonomous agents operating real-world tools."
+  },
+  "7a08bef75e": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "RoboForcing proposes action-conditioned video world models to simulate physical interactions across diverse embodiment action spaces.",
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://huggingface.co/papers/2612.28590",
+   "why": "Embodied AI research addressing simulation challenges across varied physical setups."
   },
   "7a211479a0": {
    "domain": "ai",
@@ -8443,6 +8606,21 @@
    "url": "https://huggingface.co/papers/2612.15683",
    "why": "Data resource release for human-object interaction research with niche direct impact."
   },
+  "8be3536e6d": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "NebulaGuard introduces a unified content-safety and action-risk guardrail specifically for mobile GUI agents handling payments and authorizations.",
+   "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27884",
+   "why": "Essential security framework for agentic workflows handling commerce and actions."
+  },
   "8bffe9801b": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -8780,6 +8958,20 @@
    "ts": 1797340600.8850498,
    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
    "why": "Interesting programmatic approach to improving inference reliability and verification."
+  },
+  "921569846f": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Evaluating whether LLMs can capture interpretive diversity in human emotion judgments of body movements.",
+   "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27802",
+   "why": "Psychology and affective computing research."
   },
   "9225170b8e": {
    "domain": "ai",
@@ -10226,6 +10418,20 @@
    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
    "why": "Major software vendor response to user demand for transparency and control over creative AI."
   },
+  "ac3f270541": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance.",
+   "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27260",
+   "why": "Specialized drug safety algorithmic research."
+  },
   "ac68a1e308": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -10608,6 +10814,20 @@
    "url": "https://arxiv.org/abs/2612.13756",
    "why": "Addresses critical memory limitations and context management for long-horizon AI agents."
   },
+  "b477619c49": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "An efficient clinical inference pipeline reduces patient-note context length for small language models in mobile health systems.",
+   "title": "Mobilizing Patient Outcome Analysis by Small Language Models",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27546",
+   "why": "Healthcare-focused SLM context optimization."
+  },
   "b4a7dbed6a": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -10741,6 +10961,20 @@
    "ts": 1797531987.903929,
    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
    "why": "Practical workflow capability expansions for consumer AI assistants."
+  },
+  "b7826f1362": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Joint argument identification and causal relation classification for discourse causality extraction in NLP.",
+   "title": "Joint Argument Identification and Causal Relation Classification for Discourse Causality Extraction",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27722",
+   "why": "Pure theoretical NLP research."
   },
   "b79ee67df3": {
    "domain": "ai",
@@ -12393,6 +12627,21 @@
    "url": "https://huggingface.co/papers/2612.17072",
    "why": "Demonstrates practical agentic skill transfer across different robot embodiments."
   },
+  "d0c14dbf5a": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "OpenAI News",
+   "status": "sent",
+   "summary": "New model iterations increase code review speed by 1.5x while lowering token consumption by 50%, and raise bug-finding action rates.",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "topics": [
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "why": "Direct developer tool upgrades affecting inference economics and agent utility."
+  },
   "d144f5d457": {
    "domain": "ai",
    "llm_score": 3.0,
@@ -12481,6 +12730,21 @@
    "ts": 1797402882.4437401,
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
    "why": "Too thin on actual data to provide actionable builder insights."
+  },
+  "d2f963af8d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "The FTC and DOJ announced that reverse acquihires of talent and technology must undergo antitrust review.",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "topics": [
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "why": "Regulatory shift impacting how tech giants and AI startups structure talent and tech acquisitions."
   },
   "d339d76c9e": {
    "domain": "ecommerce",
@@ -12730,6 +12994,20 @@
    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
    "why": "Macro observation on data volumes but lacks specific tooling or practical engineering impact."
   },
+  "d823f0eb64": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "An audit assessing whether different LLM-as-a-judge families agree with human expert evaluations on clinical agent benchmarks.",
+   "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27710",
+   "why": "Academic study on benchmark evaluation agreement."
+  },
   "d82503c0f8": {
    "domain": "ai",
    "llm_score": 4.5,
@@ -12772,6 +13050,21 @@
    "ts": 1797225442.768295,
    "url": "https://arxiv.org/abs/2612.17471",
    "why": "Provides minor insights into model internals and mechanistic interpretability."
+  },
+  "d89c0cd582": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "OpenAI News",
+   "status": "sent",
+   "summary": "OpenAI models achieved up to 97% of estimated performance ceiling on Etched chips, accelerating inference kernels within 28 hours.",
+   "title": "From better models to faster inference with Etched",
+   "topics": [
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "why": "Crucial hardware and inference performance milestone for scaling LLMs efficiently."
   },
   "d8a19cb414": {
    "domain": "ai",
@@ -13199,6 +13492,21 @@
    "url": "https://arxiv.org/abs/2612.16865",
    "why": "Directly relevant to enterprise agent architectures and persistent context handling."
   },
+  "e17ded7d12": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Streaming contextual biasing technique improves automatic speech recognition accuracy for small on-device speech LLMs.",
+   "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
+   "topics": [
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27663",
+   "why": "Improves on-device speech model performance for wearable devices."
+  },
   "e18d50b4bc": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -13617,6 +13925,21 @@
    "url": "https://arxiv.org/abs/2612.07120",
    "why": "Relevant to evaluating smaller open-source models for complex text evaluation tasks."
   },
+  "e86c773126": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hugging Face Blog",
+   "status": "pending",
+   "summary": "An examination of Arabic automatic speech recognition using NVIDIA Nemotron models highlighting the impact of prompt language.",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "topics": [
+    "multimodal",
+    "open-source"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "why": "Niche speech model optimization details."
+  },
   "e875584a2c": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -13646,6 +13969,21 @@
    "ts": 1796879691.4240804,
    "url": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
    "why": "Retail marketplace sales performance metrics."
+  },
+  "e8a3a402c6": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Z.ai's GLM 5.4 flagship model is now available on Amazon Bedrock with API and OpenCode support.",
+   "title": "Introducing GLM 5.4 on Amazon Bedrock",
+   "topics": [
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "why": "New frontier model availability on major cloud infrastructure helps developers build applications."
   },
   "e8fc4e553b": {
    "domain": "ai",
@@ -14238,6 +14576,21 @@
    "url": "https://huggingface.co/blog/tokenizers-v1-release",
    "why": "Core developer infrastructure update for LLM text processing pipelines."
   },
+  "f297deb1ca": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Amazon SageMaker AI inference recommendations now support precise numeric latency, throughput, and cost targets.",
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "why": "Direct infrastructure tooling improvement for optimizing production AI inference costs and performance."
+  },
   "f30ec7e206": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -14552,6 +14905,21 @@
    "url": "https://arxiv.org/abs/2612.06726",
    "why": "Important evaluation framework for advanced agentic self-improvement and weight modification."
   },
+  "f6b4b9b5d8": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Amazon Science",
+   "status": "pending",
+   "summary": "Grouping tokens into communities via attention graphs speeds up long-context LLM inference by up to 71% without retraining.",
+   "title": "Finding communities in a token graph speeds up long-context LLM inference",
+   "topics": [
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+   "why": "Practical research breakthrough significantly improving long-context LLM inference speed and efficiency."
+  },
   "f70267656a": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -14711,6 +15079,20 @@
    "ts": 1797567251.1060216,
    "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
    "why": "Practical case study on using AI agents to streamline ML infrastructure and developer workflows."
+  },
+  "fa1da67b97": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Using longitudinal electronic health records to provide patient-specific context for LLM clinical predictions.",
+   "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797640172.3054066,
+   "url": "https://arxiv.org/abs/2612.27409",
+   "why": "Medical domain RAG technique with limited broad retail/ecommerce relevance."
   },
   "fa988c3ffb": {
    "domain": "ai",
