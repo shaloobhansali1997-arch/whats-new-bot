@@ -790,6 +790,21 @@
    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
    "why": "General hardware executive interview on AI integration."
   },
+  "0eccac5c75": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Ageval is a composable, durable evaluation framework for long-running agents that persists execution state across interruptions.",
+   "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797683163.317492,
+   "url": "https://huggingface.co/papers/2612.28044",
+   "why": "Provides necessary tooling infrastructure for reliably testing and building extended agent workflows."
+  },
   "0eed3d618a": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1935,6 +1950,21 @@
    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
    "why": "Major market-moving valuation and growth indicator for conversational AI search competitors."
   },
+  "1eff93af51": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Generative verification optimizes code generation decisions and reinforcement learning rewards by managing state changes and feedback loops.",
+   "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+   "topics": [
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1797683163.317492,
+   "url": "https://huggingface.co/papers/2612.29253",
+   "why": "Relevant developer tooling and RL approach for automated coding assistants."
+  },
   "1f0daf73b1": {
    "domain": "ecommerce",
    "llm_score": 5.0,
@@ -2486,6 +2516,22 @@
    "url": "https://arxiv.org/abs/2612.19412",
    "why": "Directly impacts LLM inference cost, speed, and deployment architecture."
   },
+  "272a16f1d3": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers trained Cirrus-Search-35B using self-improving search agents and policy-guided task synthesis built on Qwen3.5.",
+   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+   "topics": [
+    "agents",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797683163.317492,
+   "url": "https://huggingface.co/papers/2612.28290",
+   "why": "Advances autonomous agent capabilities for complex information retrieval and multi-step reasoning."
+  },
   "274d9af97c": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -2516,6 +2562,21 @@
    "ts": 1796755575.17012,
    "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/",
    "why": "Highlights growing consumer adoption of conversational and agentic shopping tools."
+  },
+  "27e08b379d": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Netflix Tech Blog",
+   "status": "pending",
+   "summary": "Netflix is exploring how large language models and semantic IDs can solve the cold-start problem for newly released content with no viewing history.",
+   "title": "Generative Recommendation at Netflix with Semantic IDs",
+   "topics": [
+    "search-recsys",
+    "retail-ai"
+   ],
+   "ts": 1797683163.317492,
+   "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+   "why": "Directly applies cutting-edge generative recommendation methods to solve core ecommerce and personalization challenges."
   },
   "280831a616": {
    "domain": "ai",
@@ -6641,6 +6702,21 @@
    "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
    "why": "Direct primary source on lab safety policy changes."
   },
+  "6c5c4712fc": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Flint is a benchmark of 283 physical puzzles designed to evaluate embodied fluid intelligence from a first-person perspective.",
+   "title": "Benchmarking Embodied Fluid Intelligence",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797683163.317492,
+   "url": "https://huggingface.co/papers/2612.29393",
+   "why": "Useful evaluation standard for spatial reasoning in interactive AI environments."
+  },
   "6c5f962414": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -8327,6 +8403,21 @@
    "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
    "why": "Important context regarding copyright practices and data acquisition for frontier AI labs."
   },
+  "8467528618": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "OctoPhys uses orthogonal disentanglement of concurrent events to improve physically plausible video generation for complex multi-event scenes.",
+   "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797683163.317492,
+   "url": "https://huggingface.co/papers/2612.29445",
+   "why": "Addresses simulation fidelity for physics-based visual generation models."
+  },
   "8474899cf0": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -9239,6 +9330,21 @@
    "ts": 1797234715.3391435,
    "url": "https://huggingface.co/papers/2612.18943",
    "why": "Major open-weight foundation model release for image generation and editing."
+  },
+  "90bf9525c7": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Weir is an elastic serving system for test-time search that adapts compute budgets to meet quality-aware service level objectives under varying load.",
+   "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
+   "topics": [
+    "infra-cost",
+    "llm-models"
+   ],
+   "ts": 1797683163.317492,
+   "url": "https://huggingface.co/papers/2612.28028",
+   "why": "Crucial infrastructure innovation for managing the high inference costs and latency of reasoning models."
   },
   "9119b2bd2c": {
    "domain": "ai",
@@ -13263,6 +13369,20 @@
    "url": "https://twitter.com/paulg/status/2132515722815316160",
    "why": "General speculation thread with no concrete research or technical insights."
   },
+  "d5ccfb2a42": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A^2-JEPA introduces action dynamics learning in joint-embedding predictive architecture world models to improve goal-conditioned planning beyond expert trajectories.",
+   "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797683163.317492,
+   "url": "https://huggingface.co/papers/2612.28528",
+   "why": "Improves world model planning capabilities, useful for advanced agentic decision-making."
+  },
   "d63d78ba22": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -13540,6 +13660,21 @@
    "ts": 1797015564.3344162,
    "url": "https://arxiv.org/abs/2612.16149",
    "why": "Addresses hallucination and grounding in a specialized scientific domain."
+  },
+  "d920b52889": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper analyzes the grounded learning curriculum for self-evolving large multimodal models, addressing Proposer bias and self-reward trust issues.",
+   "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797683163.317492,
+   "url": "https://huggingface.co/papers/2612.29446",
+   "why": "Offers technical insights into self-improving multimodal systems."
   },
   "d9f159d8e1": {
    "domain": "ai",
@@ -14249,6 +14384,20 @@
    "ts": 1797147681.9671662,
    "url": "https://huggingface.co/papers/2612.15170",
    "why": "Deepens technical understanding of multimodal model architecture and visual processing."
+  },
+  "e73420fba4": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "An updated plugin for Simon Willison's LLM tool routes requests through existing OpenAI Codex or ChatGPT sessions.",
+   "title": "llm-openai-via-codex 0.1a1",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797683163.317492,
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "why": "Minor developer utility update for personal LLM workflows."
   },
   "e7565dd661": {
    "domain": "ai",
