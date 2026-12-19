@@ -2563,6 +2563,21 @@
    "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/",
    "why": "Highlights growing consumer adoption of conversational and agentic shopping tools."
   },
+  "27a9cbe634": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Understudy offers a training-free method to protect copyrighted intellectual property in text-to-image generation models.",
+   "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1797704468.5755837,
+   "url": "https://huggingface.co/papers/2612.27258",
+   "why": "Practical safety and copyright compliance tool for generative image models."
+  },
   "27e08b379d": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -3685,6 +3700,22 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
    "why": "Essential architectural blueprint for multi-agent memory sharing and namespace design."
   },
+  "39c650adbc": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "FaithProfile-Bench evaluates the faithfulness of LLM-generated natural language user profiles in recommender systems using 1,021 profiles across 10 LLMs.",
+   "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+   "topics": [
+    "search-recsys",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797704468.5755837,
+   "url": "https://huggingface.co/papers/2612.28814",
+   "why": "Crucial for understanding preference tracking and faithfulness in LLM-driven ecommerce recommendations."
+  },
   "3a773297d4": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -4569,6 +4600,20 @@
    "ts": 1796704435.7626834,
    "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
    "why": "Real-world enterprise RAG architecture pattern using secure internal data sources."
+  },
+  "4980d15ecb": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Former employees allege that OpenAI and Anthropic prioritized commercial victory over internal safety measures.",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797704468.5755837,
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "why": "Provides industry context on the ongoing tensions between safety cultures and scaling races."
   },
   "4995950d19": {
    "domain": "ecommerce",
@@ -10939,6 +10984,20 @@
    "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
    "why": "Handy developer tooling update for data enrichment and SQLite workflows."
   },
+  "acb691f532": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Datasette-unsafe-root-for-all 0.1a0 is a tiny plugin that automatically returns a root session actor for local testing.",
+   "title": "datasette-unsafe-root-for-all 0.1a0",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797704468.5755837,
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+   "why": "A niche local developer tooling utility for Datasette workflows."
+  },
   "ad7dea88ed": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -12583,6 +12642,20 @@
    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
    "why": "Addresses critical data center power bottlenecks constraining AI infrastructure scaling."
   },
+  "c8674f293d": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Hacker News discussion debates whether Anthropic's policies pose a threat to open scientific freedom.",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797704468.5755837,
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "why": "Reflects builder and researcher sentiment around lab safety policies and restrictions."
+  },
   "c871c7e258": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -12881,6 +12954,21 @@
    "ts": 1796755575.17012,
    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
    "why": "Highlights frontier model deployment in production AI search applications."
+  },
+  "cd03932848": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A study on backdoor poisoning thresholds shows that clean mentions of a trigger raise the poisoning threshold significantly.",
+   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+   "topics": [
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1797704468.5755837,
+   "url": "https://huggingface.co/papers/2612.29300",
+   "why": "Important security insight regarding pretraining data contamination and model backdoors."
   },
   "cd4c629de4": {
    "domain": "ai",
@@ -13383,6 +13471,21 @@
    "url": "https://huggingface.co/papers/2612.28528",
    "why": "Improves world model planning capabilities, useful for advanced agentic decision-making."
   },
+  "d608a5b048": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussion on Hacker News regarding a new license model ('Mitnc') that excludes Anthropic.",
+   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "topics": [
+    "policy-safety",
+    "open-source"
+   ],
+   "ts": 1797704468.5755837,
+   "url": "https://github.com/the-shop/mitnc",
+   "why": "Highlights ongoing licensing debates and restrictions regarding commercial LLM labs."
+  },
   "d63d78ba22": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -13529,6 +13632,21 @@
    "ts": 1797210295.964436,
    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
    "why": "Macro observation on data volumes but lacks specific tooling or practical engineering impact."
+  },
+  "d81584a9c9": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Joint discrete diffusion (JoDD) adds a CRF head to a frozen diffusion backbone to model joint token distributions for parallel generation.",
+   "title": "Joint Discrete Diffusion",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1797704468.5755837,
+   "url": "https://huggingface.co/papers/2612.29437",
+   "why": "Interesting architectural advance for parallel token generation and discrete diffusion language models."
   },
   "d823f0eb64": {
    "domain": "ai",
