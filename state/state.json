@@ -1132,6 +1132,21 @@
    "url": "https://huggingface.co/papers/2612.17336",
    "why": "Demonstrates advanced agentic tool use and multimodal reasoning capabilities."
   },
+  "132639c5ca": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "DirectAct introduces a deterministic approach for action experts in robotics to predict action chunks directly without iterative denoising.",
+   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://huggingface.co/papers/2612.29037",
+   "why": "Reduces computation overhead for action generation in embodied AI."
+  },
   "136c2debc7": {
    "domain": "ecommerce",
    "llm_score": 8.0,
@@ -1454,6 +1469,20 @@
    "url": "https://www.digitalcommerce360.com/2026/12/08/survey-shows-what-online-shoppers-value-in-personalization-and-customer-service/",
    "why": "Data-backed consumer preferences for retail AI applications."
   },
+  "1938080b3b": {
+   "domain": "other",
+   "llm_score": 3.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Puma faces partner payment issues while lifestyle brands alter product distribution strategies.",
+   "title": "Puma slows down, Kourtney Kardashian Barker’s brand inks acquisition deal",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://www.retaildive.com/news/puma-slows-down-kourtney-kardashian-barkers-brand-inks-acquisition-deal/886255/",
+   "why": "Brand acquisition and licensing news."
+  },
   "19471c727f": {
    "domain": "ecommerce",
    "llm_score": 6.0,
@@ -1771,6 +1800,20 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06667",
    "why": "Helps developers verify API authenticity and prevent silent model substitution by resellers."
+  },
+  "1e81f7a864": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussions on expanding safety safeguards for AI research across labs and developer platforms.",
+   "title": "Expanding our safeguards on AI research",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "why": "Reflects evolving industry standards around safe AI development."
   },
   "1e906f3696": {
    "domain": "ecommerce",
@@ -2100,6 +2143,21 @@
    "ts": 1797575554.2730098,
    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
    "why": "New domain-specific model release from a major lab."
+  },
+  "22cc66b773": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "ActAlign presents action-aware representation alignment to improve out-of-domain generalization in vision-language-action models.",
+   "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://huggingface.co/papers/2612.21677",
+   "why": "Addresses generalization challenges in embodied AI policy training."
   },
   "232351092e": {
    "domain": "ai",
@@ -2502,6 +2560,20 @@
    "ts": 1796950906.8774402,
    "url": "https://arxiv.org/abs/2612.14714",
    "why": "Niche field study on conversational LLM personas in a tourism setting."
+  },
+  "2865f0bf53": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Release of datasette-import-from-url 0.1a1 for importing data via UI pastes.",
+   "title": "datasette-import-from-url 0.1a1",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "why": "Minor developer tooling update."
   },
   "2897132784": {
    "domain": "ai",
@@ -3612,6 +3684,21 @@
    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
    "why": "Relevant to regulatory compliance and safety reporting for AI models."
   },
+  "3b71120326": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Wall Street projects high revenues for Anthropic while the lab and policymakers advocate for regulated development pacing.",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "topics": [
+    "ai-business",
+    "policy-safety"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "why": "Highlights the tension between commercial scaling and safety guardrails."
+  },
   "3b99dddccd": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -4449,6 +4536,21 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
    "why": "Purely visual alt-text with no substantive information."
   },
+  "4a56307fe3": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Pelican-Sim 2.0 offers a unified world model simulator featuring composable control and persistent scene context for open-world embodied interaction.",
+   "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://huggingface.co/papers/2612.28983",
+   "why": "Advances scalable generative world simulation for robotics."
+  },
   "4a5c1bceea": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -5051,6 +5153,20 @@
    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
    "why": "Regulatory oversight trends affecting corporate AI deployment and executive liability."
   },
+  "545cacf34d": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Release of ijson-pyodide providing a WebAssembly wheel for streaming JSON parsing in Pyodide.",
+   "title": "ijson-pyodide 3.6.0.post1",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+   "why": "Helpful infrastructure patch for running Python streaming tools in browser environments."
+  },
   "547eb3e54a": {
    "domain": "ai",
    "llm_score": 9.0,
@@ -5078,6 +5194,21 @@
    "ts": 1796879691.4240804,
    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
    "why": "Important safety intervention updates for conversational model platforms."
+  },
+  "550f5b152a": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on Hacker News explores ways developers can contribute to improving open-source models.",
+   "title": "Ask HN: How can one help improve open models?",
+   "topics": [
+    "open-source",
+    "llm-models"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://news.ycombinator.com/item?id=50960937",
+   "why": "Community-driven ideas for open-weight model enhancement."
   },
   "554819691c": {
    "domain": "ai",
@@ -5651,6 +5782,20 @@
    "ts": 1796792356.072431,
    "url": "https://huggingface.co/papers/2612.05657",
    "why": "Provides critical practical insights for building and optimizing coding agent infrastructure."
+  },
+  "5d21ce2fab": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Investor Martin Casado shares perspectives on why cybersecurity threats from AI might be overstated.",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "why": "High-level commentary on AI risk perspectives."
   },
   "5d94d1309a": {
    "domain": "ai",
@@ -10317,6 +10462,21 @@
    "url": "https://huggingface.co/papers/2612.26709",
    "why": "Interesting research on self-evolving code-driven agent environments."
   },
+  "a6d660b2d0": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "AudioGram evaluates text-LLMs on reading spectrograms and writing executable programs to synthesize sound without task-specific models.",
+   "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://huggingface.co/papers/2612.22854",
+   "why": "Explores direct cross-domain auditory capabilities in text-based frontier models."
+  },
   "a6dff007c9": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -10771,6 +10931,21 @@
    "ts": 1797489394.4541695,
    "url": "https://news.ycombinator.com/item?id=50927814",
    "why": "General community sentiment discussion without actionable engineering value."
+  },
+  "aebbdb4c05": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Nike reports ongoing struggles in Q2 across problem areas and flat performance segments.",
+   "title": "Nike’s turnaround may be running into more trouble",
+   "topics": [
+    "ecommerce-trends",
+    "marketplaces"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://www.retaildive.com/news/nike-turnaround-running-into-trouble-q2-earnings-sales-declines/886265/",
+   "why": "Brand-specific retail performance news."
   },
   "aec042072b": {
    "domain": "other",
@@ -12053,6 +12228,21 @@
    "url": "https://huggingface.co/papers/2612.16310",
    "why": "Explores alternative continuous-state generation mechanisms for transformer models."
   },
+  "c37397a821": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "StereoGraft is a training-free method that converts frozen text-to-video models into controllable stereo video generators using early depth estimation.",
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://huggingface.co/papers/2612.29130",
+   "why": "Novel technique for efficient video generation without retraining."
+  },
   "c385a9732a": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -12794,6 +12984,21 @@
    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
    "why": "Useful multimodal capability update for voice-based application builders and end users."
   },
+  "d0688ed982": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A study on depth pruning examines how remaining layers handle recovery during transformer block removal.",
+   "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://huggingface.co/papers/2612.29360",
+   "why": "Offers technical insights into efficient model compression and pruning."
+  },
   "d081aecc0d": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -13336,6 +13541,21 @@
    "url": "https://arxiv.org/abs/2612.16149",
    "why": "Addresses hallucination and grounding in a specialized scientific domain."
   },
+  "d9f159d8e1": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "EMCoP optimizes multi-task cooperative perception for connected agents handling safety-critical decisions simultaneously.",
+   "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://huggingface.co/papers/2612.29142",
+   "why": "Improves data sharing and perception coordination among autonomous systems."
+  },
   "d9fc9d8a0d": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -13424,6 +13644,21 @@
    "ts": 1796755575.17012,
    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "why": "Too thin on technical details to be useful for builders."
+  },
+  "db082cdccc": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "TwinTrial introduces a paired evaluation protocol to test whether action-conditioned world models reliably predict real-world robot success.",
+   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://huggingface.co/papers/2612.26425",
+   "why": "Provides stricter evaluation standards for simulated robot policy testing."
   },
   "db37a8d91c": {
    "domain": "ai",
@@ -14196,6 +14431,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
    "why": "New frontier model availability on major cloud infrastructure helps developers build applications."
   },
+  "e8be404c71": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Release of datasette-open-data-search 0.1a0 for querying Socrata open data portals.",
+   "title": "datasette-open-data-search 0.1a0",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "why": "Minor developer tooling update."
+  },
   "e8fc4e553b": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -14907,6 +15156,20 @@
    "url": "https://arxiv.org/abs/2612.12051",
    "why": "Combines search and LLMs to improve mathematical equation discovery from data."
   },
+  "f3a3fa97a4": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Simon Willison demonstrates new Datasette plugins for importing URLs and searching open government data portals.",
+   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+   "why": "Useful developer utility for handling open data ingestion."
+  },
   "f3d576b073": {
    "domain": "ecommerce",
    "llm_score": 7.5,
@@ -15320,6 +15583,21 @@
    "url": "https://arxiv.org/abs/2612.27409",
    "why": "Medical domain RAG technique with limited broad retail/ecommerce relevance."
   },
+  "fa4dce7ac3": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Retail data indicates shifting holiday mall traffic patterns and compressed shopping calendars.",
+   "title": "Where are the holiday mall shoppers?",
+   "topics": [
+    "ecommerce-trends",
+    "marketplaces"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/",
+   "why": "General seasonal retail trends without technical depth."
+  },
   "fa988c3ffb": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -15378,6 +15656,20 @@
    "ts": 1797382339.292077,
    "url": "https://arxiv.org/abs/2612.19234",
    "why": "Niche evaluation benchmark for companion agents."
+  },
+  "fb9ba942e8": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussion and reception of Gemini Helium across the tech community following new performance drops or updates.",
+   "title": "Gemini Helium",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1797661660.8549988,
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "why": "Major model ecosystem release or milestone."
   },
   "fc55a24f9a": {
    "domain": "ai",
