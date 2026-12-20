@@ -2756,6 +2756,20 @@
    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
    "why": "Directly impacts future retail architecture and agentic commerce."
   },
+  "293a93e689": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussion surges around techniques and instructions for blocking Anthropic web-crawler traffic from websites.",
+   "title": "Block Anthropic traffic from your websites",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797791739.5273767,
+   "url": "https://github.com/LEXUGE/robotic",
+   "why": "Important infrastructure and policy trend for web publishers managing LLM scrapers."
+  },
   "2963b44452": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -4274,6 +4288,20 @@
    "ts": 1796965640.8917627,
    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
    "why": "Geographic expansion of a basic prototyping tool."
+  },
+  "42f62d9a91": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "A16Z partner Martin Casado is building a Westworld-inspired persistent world and experimenting with personal AI agents at home.",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797791739.5273767,
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "why": "Anecdotal personal experimentation without actionable technical or commercial value."
   },
   "42faa470ee": {
    "domain": "ecommerce",
@@ -12775,6 +12803,21 @@
    "url": "https://arxiv.org/abs/2612.19228",
    "why": "Novel architectural exploration for sub-billion parameter language model reasoning."
   },
+  "c42d354102": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "The Verge AI",
+   "status": "sent",
+   "summary": "OpenAI claims its AI has solved a prestigious Millennium Prize mathematical problem that has eluded mathematicians for decades.",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797791739.5273767,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "why": "Major frontier capability milestone demonstrating advanced AI reasoning and mathematical problem-solving."
+  },
   "c4b0537d73": {
    "domain": "ai",
    "llm_score": 2.0,
@@ -13097,6 +13140,20 @@
    "ts": 1796734714.903192,
    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
    "why": "Useful pattern for platform and IT teams governing multi-model enterprise LLM deployments."
+  },
+  "ca4e492657": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Actor Timothée Chalamet made a plea for AI guardrails during an SNL appearance.",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797791739.5273767,
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "why": "Irrelevant pop culture mention with no practical substance."
   },
   "ca703b2957": {
    "domain": "ai",
@@ -16435,6 +16492,20 @@
    "ts": 1797394076.1895406,
    "url": "https://huggingface.co/papers/2612.19433",
    "why": "Relevant open-source multimodal tooling updates for builders handling document perception."
+  },
+  "ffbf30d93d": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "A practical guide on applying unit economics to handle Christmas returns and turn returned stock into cash.",
+   "title": "Recover Revenue from Christmas Returns",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797791739.5273767,
+   "url": "https://www.practicalecommerce.com/recover-revenue-from-christmas-returns",
+   "why": "Useful baseline ecommerce operational advice, though lacking AI or advanced tech focus."
   },
   "ffdefa0201": {
    "domain": "ai",
