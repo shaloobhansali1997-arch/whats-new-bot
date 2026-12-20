@@ -1368,6 +1368,21 @@
    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
    "why": "Consumer hardware review for meeting recording gadgets."
   },
+  "16c98403c8": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "DangerWorld is a controllable safety-critical world model designed to generate both safe and unsafe autonomous driving futures.",
+   "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://huggingface.co/papers/2612.29367",
+   "why": "Contributes to safety evaluation and world model training."
+  },
   "1715c39d24": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -1715,6 +1730,21 @@
    "ts": 1797037435.156578,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
    "why": "Enhances AI media attribution and watermarking detection capabilities."
+  },
+  "1caddd2ab4": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "PixelPrism addresses efficient high-resolution pixel diffusion generation with high-fidelity previews.",
+   "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://huggingface.co/papers/2612.27478",
+   "why": "Improves generative image model efficiency."
   },
   "1cb048ba5f": {
    "domain": "ai",
@@ -3506,6 +3536,21 @@
    "url": "https://arxiv.org/abs/2612.25872",
    "why": "Explores alternative post-training methods for LLMs beyond traditional reinforcement learning."
   },
+  "35ef05455c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Depth-MOPD introduces multi-teacher on-policy distillation across dynamic model depths to bridge teacher-student gaps.",
+   "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://huggingface.co/papers/2612.28238",
+   "why": "Offers architectural insights for model distillation and efficiency."
+  },
   "36e8e74ad6": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -4952,6 +4997,20 @@
    "url": "https://www.modernretail.co/operations/costcos-slowing-membership-growth-puts-a-damper-on-earnings/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Provides macro retail growth data from a major traditional wholesale player."
   },
+  "4f6bc47880": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Maciej Cegłowski highlights a divide between professionals who actively code with AI and those who view it through text.",
+   "title": "Quoting Maciej Cegłowski",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "why": "Offers perspective on the practical impact of AI coding assistants."
+  },
   "4fd2cc89ad": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -5827,6 +5886,21 @@
    "url": "https://www.practicalecommerce.com/im-finally-quitting-meta-ads",
    "why": "Highlights changing customer acquisition realities for direct-to-consumer ecommerce operators."
   },
+  "5b3f78fd6e": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "WoodCrafter evaluates multimodal LLM agents on generating functional 3D wooden assemblies capable of withstanding physical loads.",
+   "title": "WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://huggingface.co/papers/2612.09051",
+   "why": "Highlights physical reasoning capabilities in frontier multimodal agents."
+  },
   "5b88d023a8": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -6092,6 +6166,33 @@
    "ts": 1797361401.348604,
    "url": "https://openai.com/index/enterprise-ai-in-2027",
    "why": "Provides market validation and trend data on enterprise agent deployment."
+  },
+  "628588c4c4": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "A weekly recommendation newsletter covering diverse internet and consumer products.",
+   "title": "Our favorite Installer things of 2026",
+   "topics": [],
+   "ts": 1797726049.6435144,
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "why": "Consumer lifestyle roundup with no direct AI or ecommerce relevance."
+  },
+  "62ac0a4ffa": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "A year-in-review analysis notes how AI evolved from basic chatbots to agents amidst growing public backlash.",
+   "title": "The year AI got better, and the backlash got worse",
+   "topics": [
+    "ai-business",
+    "agents"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "why": "General year-end review of AI capability shifts."
   },
   "63ac3dcd48": {
    "domain": "ai",
@@ -6580,6 +6681,20 @@
    "ts": 1796879691.4240804,
    "url": "https://www.retaildive.com/news/lululemon-ceo-outlines-strategy-reset-year/876823/",
    "why": "Major retail strategy pivot from a prominent brand."
+  },
+  "6a914baea0": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "ULoC is a sparse foundation model trained on synthetic causal models to answer association, intervention, and counterfactual questions.",
+   "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://huggingface.co/papers/2612.27545",
+   "why": "Advances causal inference capabilities in foundational models."
   },
   "6af8794393": {
    "domain": "ai",
@@ -7732,6 +7847,21 @@
    "ts": 1797015564.3344162,
    "url": "https://huggingface.co/papers/2612.17181",
    "why": "Academic overview of emerging 3D generative asset representations."
+  },
+  "7bbd39d1de": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News discussion thread debates ways to optimize or reduce costs associated with Claude API rates.",
+   "title": "Don't Pay Claude API Rates",
+   "topics": [
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "why": "Community discussion on API cost management."
   },
   "7c5d254ffa": {
    "domain": "ai",
@@ -9300,6 +9430,21 @@
    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
    "why": "Useful developer tooling update for local data exploration apps."
   },
+  "8f25d47ed7": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers propose PACE-GRPO to improve exploration in online reinforcement learning for diffusion-based robot policies.",
+   "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://huggingface.co/papers/2612.17766",
+   "why": "Advances reinforcement learning techniques for robot policy post-training."
+  },
   "8f7a6c38bc": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -9420,6 +9565,21 @@
    "ts": 1797296777.0330656,
    "url": "https://arxiv.org/abs/2612.17605",
    "why": "Important benchmark evaluation for physical-world agent capabilities."
+  },
+  "91c9519235": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Surround generates camera-controllable 360-degree video from sparse perspective images using persistent 3D conditioning.",
+   "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://huggingface.co/papers/2612.22924",
+   "why": "Pushes multimodal generative video capabilities."
   },
   "91d0dd82b0": {
    "domain": "ecommerce",
@@ -10317,6 +10477,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
    "why": "Highlights real-world infrastructure and hardware cost pressures driven by AI usage."
   },
+  "a0810aa18a": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Anthropic addresses questions regarding whether its safety research restrictions are intended to limit competitors.",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "topics": [
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "why": "Highlights regulatory and competitive dynamics among major AI labs."
+  },
   "a0beaac744": {
    "domain": "ai",
    "llm_score": 9.5,
@@ -10983,6 +11158,21 @@
    "ts": 1797567251.1060216,
    "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
    "why": "Handy developer tooling update for data enrichment and SQLite workflows."
+  },
+  "acaf804dd1": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "The DECIDE benchmark evaluates decision-making in voice AI call systems that process raw audio directly rather than cascaded text.",
+   "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://huggingface.co/papers/2612.28106",
+   "why": "Relevant to conversational agent evaluation in customer-facing domains."
   },
   "acb691f532": {
    "domain": "ai",
@@ -13929,6 +14119,20 @@
    "url": "https://huggingface.co/papers/2612.13254",
    "why": "Crucial evaluation framework for assessing autonomous coding agents' capability from scratch."
   },
+  "db38421563": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "An FAA whistleblower claims that the rapid integration of the SMART AI tool has left air traffic controllers confused.",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797726049.6435144,
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "why": "Illustrates deployment challenges of safety-critical AI systems."
+  },
   "db8e0a43e7": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -14487,6 +14691,18 @@
    "ts": 1797382339.292077,
    "url": "https://arxiv.org/abs/2612.19399",
    "why": "Explores domain-specific agent design and customization principles."
+  },
+  "e6d959b1ae": {
+   "domain": "other",
+   "llm_score": 3.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Commentary on the cultural and technical achievements behind human-made video games like Grand Theft Auto VI.",
+   "title": "Of course AI can’t make GTA VI",
+   "topics": [],
+   "ts": 1797726049.6435144,
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "why": "Off-topic gaming culture piece."
   },
   "e72694ce5a": {
    "domain": "ai",
