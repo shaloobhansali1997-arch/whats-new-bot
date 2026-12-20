@@ -341,6 +341,20 @@
    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
    "why": "Political scrutiny of chipmakers with limited technical or builder relevance."
   },
+  "073cb237a5": {
+   "domain": "ai",
+   "llm_score": 2.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper presents RotSTHN, a rotation-aware deep homography estimator for UAV thermal geo-localization without GNSS.",
+   "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797748218.1503603,
+   "url": "https://huggingface.co/papers/2612.23820",
+   "why": "Specialized computer vision and robotics research unrelated to LLMs or ecommerce."
+  },
   "07a97e6e0c": {
    "domain": "ecommerce",
    "llm_score": 6.0,
@@ -13186,6 +13200,21 @@
    "ts": 1796965640.8917627,
    "url": "https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964/",
    "why": "Minor physical retail expansion for Meta's hardware."
+  },
+  "cbae93f8fd": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers used AI agents to extract field inventories from over 146,000 physics papers to build the BSM Atlas.",
+   "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797748218.1503603,
+   "url": "https://huggingface.co/papers/2612.27739",
+   "why": "Niche physics research automation with little relevance to commercial AI or ecommerce."
   },
   "cbb286c84d": {
    "domain": "ai",
