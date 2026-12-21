@@ -671,6 +671,21 @@
    "url": "https://huggingface.co/papers/2612.10884",
    "why": "Crucial study on scaling agent memory and experience transfer well beyond standard context windows."
   },
+  "0ccd895e96": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers explore training reasoning LLMs under time constraints to implicitly encourage shorter response lengths.",
+   "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29871",
+   "why": "Useful for controlling latency and inference costs in reasoning models."
+  },
   "0d0d957bf3": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1790,6 +1805,20 @@
    "url": "https://arxiv.org/abs/2612.15508",
    "why": "Directly impacts reliability and safety when building production tool-calling agents."
   },
+  "1cdcc8fd3a": {
+   "domain": "ai",
+   "llm_score": 2.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Community discussion on Hacker News about unexpected goal drift during the use of an internal model.",
+   "title": "Unexpected goal drift during use of an internal model",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "why": "Anecdotal developer discussion without primary documentation."
+  },
   "1ce8657d9b": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -1859,6 +1888,36 @@
    "ts": 1796755575.17012,
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
    "why": "Discussion thread without primary source data or breakthroughs."
+  },
+  "1dfa853453": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A deployed long-term memory system for advertiser support assistants successfully distinguishes additions from replacements at write time.",
+   "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+   "topics": [
+    "agents",
+    "retail-ai"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://huggingface.co/papers/2612.30884",
+   "why": "Directly relevant to practical memory handling in customer support automation and ecommerce agents."
+  },
+  "1e03b985b9": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "TriAD investigates using low-rank updates via SVD to recover diffusion performance on a frozen autoregressive language model backbone.",
+   "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+   "topics": [
+    "llm-models",
+    "open-source"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29567",
+   "why": "Explores efficient alternatives for combining autoregressive and diffusion decoding."
   },
   "1e268d722e": {
    "domain": "ai",
@@ -2068,6 +2127,22 @@
    "ts": 1796665757.7199414,
    "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
    "why": "Addresses core structural challenges in retail payment workflows for AI agents."
+  },
+  "1f8e59af8b": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Web2LongTraj introduces a corpus-first pipeline mining web corpora to scale long-horizon agent trajectories for mid-training.",
+   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+   "topics": [
+    "agents",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://huggingface.co/papers/2612.29491",
+   "why": "Advances training methodologies for complex, multi-step agent problem-solving."
   },
   "1fca8039b6": {
    "domain": "ecommerce",
@@ -3462,6 +3537,21 @@
    "url": "https://arxiv.org/abs/2509.24372",
    "why": "Explores alternative scaling and fine-tuning techniques for large language models."
   },
+  "33d44529bb": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "TurboReflect optimizes infrastructure for agentic reflection by addressing redundant context prefill and KV cache bottlenecks.",
+   "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+   "topics": [
+    "agents",
+    "infra-cost"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://huggingface.co/papers/2612.27680",
+   "why": "Tackles the high inference costs associated with multi-stage agentic reasoning."
+  },
   "33d472d40e": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -4703,6 +4793,20 @@
    "url": "https://huggingface.co/papers/2612.17162",
    "why": "Research progress in world models tracking multi-agent physical state."
   },
+  "474d81a8d7": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "The paper adapts Item Response Theory using item-marginalized maximum likelihood for modern LLM evaluation regimes.",
+   "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29610",
+   "why": "Methodological improvement for benchmarking language models."
+  },
   "476289695a": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -4953,6 +5057,21 @@
    "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-8-2026",
    "why": "A useful roundup of practical AI and software tool launches for online retailers."
   },
+  "4aaa4a118c": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A study adapts a whole-brain fMRI foundation model to unscripted live dialogue conversations with separate audio streams.",
+   "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29697",
+   "why": "Highly specialized neuro-AI research."
+  },
   "4ac54195fe": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -5188,6 +5307,21 @@
    "url": "https://www.modernretail.co/operations/costcos-slowing-membership-growth-puts-a-damper-on-earnings/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Provides macro retail growth data from a major traditional wholesale player."
   },
+  "4f09e38c2d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "PITA introduces a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or codecs.",
+   "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+   "topics": [
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://huggingface.co/papers/2612.30448",
+   "why": "Represents a notable architectural shift in multimodal model design."
+  },
   "4f6bc47880": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -5302,6 +5436,20 @@
    "ts": 1797653189.3921864,
    "url": "https://arxiv.org/abs/2612.28117",
    "why": "Relevant for improving system reliability and automated debugging using AI agents."
+  },
+  "5107cb9bc9": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "General Mills' Cheerios is returning to advertise at the Super Bowl after a 13-year absence.",
+   "title": "Why Cheerios is returning to the Super Bowl after 13 years away",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://www.modernretail.co/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Standard marketing news with no technical or ecommerce platform insights."
   },
   "513b8a967f": {
    "domain": "ai",
@@ -5668,6 +5816,20 @@
    "ts": 1797340600.8850498,
    "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
    "why": "Consumer feature delay without significant technical takeaways for builders."
+  },
+  "56d175c499": {
+   "domain": "ai",
+   "llm_score": 2.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Hacker News discussion regarding Anthropic's internal tool Rattle and its constraints on ML research.",
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "why": "Speculative community discussion lacking primary technical details."
   },
   "57107b47d8": {
    "domain": "ai",
@@ -6314,6 +6476,21 @@
    "url": "https://arxiv.org/abs/2612.19049",
    "why": "Expands open-weight audio processing capabilities for complex multilingual acoustic conditions."
   },
+  "6146344f2e": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "An audit of long-context multi-model mathematical discovery sessions evaluates file-edit recall across active prompt tokens.",
+   "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29781",
+   "why": "Narrowly focused mathematical agent study."
+  },
   "617c5fe853": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -6858,6 +7035,20 @@
    "ts": 1796669684.2523828,
    "url": "https://huggingface.co/papers/2612.07890",
    "why": "Advanced video generation control architectures for creative and media tech."
+  },
+  "6a249c8b21": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Von Dutch expanded its retail presence with a New York flagship store, boosting annual revenue significantly over two years.",
+   "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://www.modernretail.co/operations/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Brand growth case study, though lacking direct AI or platform technology depth."
   },
   "6a2c8a8f59": {
    "domain": "ecommerce",
@@ -7559,6 +7750,20 @@
    "url": "https://arxiv.org/abs/2612.23208",
    "why": "Directly evaluates e-commerce fraud system compression and queue fidelity."
   },
+  "758bc81322": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Delta3R presents a streaming 3D reconstruction model using Frame-wise Delta Attention for bounded memory and computation.",
+   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://huggingface.co/papers/2612.31363",
+   "why": "Interesting spatial AI research with constrained memory overhead."
+  },
   "75bfa80429": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -8023,6 +8228,20 @@
    "ts": 1797382339.292077,
    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
    "why": "Empty content body."
+  },
+  "7b2f3a6b80": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A neuro-symbolic cut generation framework uses LLMs to propose cut families and separation algorithms for optimization solvers.",
+   "title": "Cut Generation with Large Language Models and Formal Verification",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29783",
+   "why": "Niche application in mixed-integer programming."
   },
   "7b716b1d14": {
    "domain": "ai",
@@ -8854,6 +9073,20 @@
    "ts": 1796755575.17012,
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
    "why": "Educational program announcement with limited technical depth."
+  },
+  "84da11aad7": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "An audit reveals that forcing LLMs to repair physical rule violations during data extraction frequently fabricates incorrect records.",
+   "title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29853",
+   "why": "Demonstrates critical failure modes in automated data extraction pipelines."
   },
   "85003d960b": {
    "domain": "ai",
@@ -11597,6 +11830,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
    "why": "Valuable developer tooling for monitoring and debugging production AI agents."
   },
+  "af8f754267": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Drift-WAM tailors video and action objectives for one-step world-action models to mitigate performance drops in robotic control.",
+   "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://huggingface.co/papers/2612.29867",
+   "why": "Specialized robotics research rather than core LLM or ecommerce focus."
+  },
   "afce8991c6": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -12144,6 +12392,22 @@
    "url": "https://www.retaildive.com/news/fullbeauty-pushes-destination-xl-merger/876518/",
    "why": "Corporate merger financial news without retail tech relevance."
   },
+  "b8cbc89d03": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "NVIDIA researchers present NOCA, a secure and scalable computer-use agent designed to operate machine interfaces while keeping effects strictly scoped.",
+   "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29645",
+   "why": "Crucial for safely deploying autonomous computer-use agents in enterprise environments."
+  },
   "b8fac27677": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -12391,6 +12655,21 @@
    "ts": 1796887947.32666,
    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
    "why": "Signals potential shifts in corporate AI infrastructure spending and economic sustainability."
+  },
+  "bc0781766b": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SelfLoop-RL analyzes looped language models, separating the drivers of accuracy gains from token-saving mechanisms.",
+   "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://huggingface.co/papers/2612.28220",
+   "why": "Offers technical insights into optimizing reasoning traces and inference efficiency."
   },
   "bc75fa0710": {
    "domain": "ai",
@@ -13022,6 +13301,21 @@
    "ts": 1797340600.8850498,
    "url": "https://arxiv.org/abs/2612.19228",
    "why": "Novel architectural exploration for sub-billion parameter language model reasoning."
+  },
+  "c409d3906c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A study systematically ablates Thinking With Images to demystify how region cropping and grounding improve multimodal benchmarks.",
+   "title": "Demystifying Thinking With Images",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://huggingface.co/papers/2612.12272",
+   "why": "Provides mechanistic insight into multimodal reasoning techniques."
   },
   "c42d354102": {
    "domain": "ai",
@@ -14000,6 +14294,21 @@
    "url": "https://huggingface.co/papers/2612.16321",
    "why": "Crucial open domain-specific multimodal AI for scaling ecommerce operations efficiently."
   },
+  "d341003d96": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study shows that LLMs deliver harsher judgments when prompts are phrased using figurative language like metaphor or sarcasm.",
+   "title": "LLMs Judge You Harshly When You Speak Figuratively",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29571",
+   "why": "Highlights subtle prompt sensitivity issues in LLM-based evaluation and moderation."
+  },
   "d3b3949e6f": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -14422,6 +14731,20 @@
    "url": "https://huggingface.co/papers/2612.29446",
    "why": "Offers technical insights into self-improving multimodal systems."
   },
+  "d9cd44b95f": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers generalize recommendation strategies using Hanabi card game hints across different player counts.",
+   "title": "Encoding Move Recommendations using Hanabi Hints",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29698",
+   "why": "Game theory exercise with minimal practical AI engineering relevance."
+  },
   "d9f159d8e1": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -14745,6 +15068,21 @@
    "ts": 1797225442.768295,
    "url": "https://huggingface.co/papers/2612.15490",
    "why": "Niche systems architecture proposal for video monitoring tasks."
+  },
+  "df44aaeed6": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A specialized framework addresses schema drift and statutory chain routing challenges when dispatching queries to MCP tools across languages.",
+   "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+   "topics": [
+    "agents",
+    "search-recsys"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29724",
+   "why": "Niche routing architecture with limited broad application."
   },
   "dfa5c4bd86": {
    "domain": "ai",
@@ -16418,6 +16756,21 @@
    "ts": 1797402882.4437401,
    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
    "why": "Interesting anecdote on AI coding tools hitting physical hardware risks."
+  },
+  "f789244ec6": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Research proposes decoupling item sequences from discrete tokens in generative retrieval to optimize recommendation performance and lower costs.",
+   "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+   "topics": [
+    "search-recsys",
+    "retail-ai"
+   ],
+   "ts": 1797836145.994846,
+   "url": "https://arxiv.org/abs/2612.29693",
+   "why": "Directly impacts generative recommendation systems and retrieval architectures in ecommerce."
   },
   "f7dad23ebb": {
    "domain": "other",
