@@ -520,6 +520,21 @@
    "url": "https://huggingface.co/papers/2612.21936",
    "why": "Relevant safety evaluation research for physical and embodied AI agent deployments."
   },
+  "0a46f6e870": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Audits financial agents for portfolio benchmark sensitivity and dangerous deference to tool outputs.",
+   "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797856883.2029765,
+   "url": "https://arxiv.org/abs/2612.29821",
+   "why": "Highlights crucial safety and agent-evaluation challenges for automated advisors."
+  },
   "0a5038fa93": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2246,6 +2261,21 @@
    "ts": 1796879691.4240804,
    "url": "https://simonwillison.net/2026/Dec/10/donate/",
    "why": "Python ecosystem fundraising update."
+  },
+  "212fcffe24": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces KNIT to recover missing context cut by top-k truncation in RAG pipelines.",
+   "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+   "topics": [
+    "llm-models",
+    "search-recsys"
+   ],
+   "ts": 1797856883.2029765,
+   "url": "https://arxiv.org/abs/2612.30020",
+   "why": "Crucial for improving retrieval and reasoning accuracy in RAG systems."
   },
   "2130fb9110": {
    "domain": "ai",
@@ -6608,6 +6638,21 @@
    "url": "https://nu-mcp.nubank.com.br/?lang=en",
    "why": "Major fintech opening secure agentic infrastructure for commerce and financial automation."
   },
+  "6465c74aba": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Identifies delegated-authority underuse (DAU), where LLMs fail to exercise explicitly granted final decision authority.",
+   "title": "Delegated-Authority Underuse in Large Language Models",
+   "topics": [
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1797856883.2029765,
+   "url": "https://arxiv.org/abs/2612.30125",
+   "why": "Directly impacts how autonomous business and shopping agents are designed."
+  },
   "64add71e3a": {
    "domain": "ecommerce",
    "llm_score": 6.5,
@@ -10019,6 +10064,21 @@
    "ts": 1796864999.4761295,
    "url": "https://arxiv.org/abs/2612.11785",
    "why": "Advances speech-language model performance on unstandardized, code-switched vernaculars."
+  },
+  "9187a8f995": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Explores how reranking resolves conflicting reports in conversational memory systems.",
+   "title": "When Does Reranking Resolve Conflicts in Conversational Memory?",
+   "topics": [
+    "llm-models",
+    "search-recsys"
+   ],
+   "ts": 1797856883.2029765,
+   "url": "https://arxiv.org/abs/2612.30091",
+   "why": "Improves conversational context handling for customer support and shopping bots."
   },
   "91ad74633a": {
    "domain": "ai",
