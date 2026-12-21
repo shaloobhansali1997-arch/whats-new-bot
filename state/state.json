@@ -10624,6 +10624,20 @@
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "why": "Primary source release announcement for OpenAI's latest flagship frontier model."
   },
+  "a0e914825c": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News discussion highlights an issue exposing a live feed of Gemini chat titles.",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797813559.3974464,
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "why": "Anecdotal security issue with limited technical details."
+  },
   "a0ef2fd6b7": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -12171,6 +12185,18 @@
    "url": "https://openrouter.ai/state-of-ai/2026",
    "why": "Community commentary thread on the broad state of AI."
   },
+  "bb3ff95e94": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "The director of Dune stated there is no AI used in the film.",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "topics": [],
+   "ts": 1797813559.3974464,
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "why": "Purely cultural commentary with no technical or ecommerce substance."
+  },
   "bb7c53c0d7": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -12397,6 +12423,21 @@
    "ts": 1797653189.3921864,
    "url": "https://arxiv.org/abs/2612.27951",
    "why": "Provides practical insights on LLM compression and inference cost reduction."
+  },
+  "bf6839663c": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "The US Senate passed new chip export controls, with the House expected to review the bill soon.",
+   "title": "US Senate passes new chip export controls",
+   "topics": [
+    "policy-safety",
+    "infra-cost"
+   ],
+   "ts": 1797813559.3974464,
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "why": "Regulatory moves affect AI hardware infrastructure and availability."
   },
   "bfc5081aad": {
    "domain": "ai",
@@ -13675,6 +13716,20 @@
    "ts": 1797296777.0330656,
    "url": "https://www.digitalcommerce360.com/2026/12/14/defending-against-ai-fraud/",
    "why": "Directly addresses security challenges emerging in AI-driven shopping environments."
+  },
+  "d1d09a2cb4": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Simon Willison released a new npm package for the datasette-lite Web Component.",
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797813559.3974464,
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "why": "Niche developer tooling, not directly relevant to LLM or ecommerce core topics."
   },
   "d1ea4ce071": {
    "domain": "ecommerce",
