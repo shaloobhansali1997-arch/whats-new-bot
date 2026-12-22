@@ -2012,6 +2012,18 @@
    "url": "https://arxiv.org/abs/2612.23433",
    "why": "Improves real-world RL critic learning using frontier VLM guidance."
   },
+  "1d334f1fc6": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on Hacker News regarding the desire for a non-AI frontpage.",
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "topics": [],
+   "ts": 1797942998.6132545,
+   "url": "https://news.ycombinator.com/item?id=51004044",
+   "why": "Off-topic meta-discussion about AI news fatigue."
+  },
   "1d57f0c6bd": {
    "domain": "other",
    "llm_score": 2.0,
@@ -2991,6 +3003,21 @@
    "ts": 1796965640.8917627,
    "url": "https://openai.com/index/honoring-human-rights-defenders",
    "why": "General account safety guidance."
+  },
+  "269f7cb689": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This research provides a stochastic framework to evaluate the economic trade-offs between building, buying, or sharing enterprise AI agent services. It uses a six-year simulation to model cost, value, and rollout timing.",
+   "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+   "topics": [
+    "ai-business",
+    "agents"
+   ],
+   "ts": 1797942998.6132545,
+   "url": "https://arxiv.org/abs/2612.31632",
+   "why": "Provides a data-driven approach to enterprise AI investment and infrastructure strategy."
   },
   "26b2fde3b9": {
    "domain": "ai",
@@ -7276,6 +7303,21 @@
    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
    "why": "Consumer lifestyle roundup with no direct AI or ecommerce relevance."
   },
+  "62a3d624d2": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "OPENTEAM is a new harness for decentralized agent teams that enables scaling using smaller, open-weight models. It addresses the cost and transparency issues associated with scaling proprietary multi-agent systems.",
+   "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
+   "topics": [
+    "agents",
+    "open-source"
+   ],
+   "ts": 1797942998.6132545,
+   "url": "https://arxiv.org/abs/2612.31619",
+   "why": "Enables cost-effective scaling of agentic workflows using open-source models."
+  },
   "62ac0a4ffa": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -7807,6 +7849,20 @@
    "ts": 1796879691.4240804,
    "url": "https://www.retaildive.com/news/lululemon-ceo-outlines-strategy-reset-year/876823/",
    "why": "Major retail strategy pivot from a prominent brand."
+  },
+  "6a73d131bd": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "ProgramBench Pro is a new benchmark designed to evaluate the ability of coding agents to reconstruct complete, real-world GUI applications. It aims to move beyond simple CLI or isolated UI tasks.",
+   "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797942998.6132545,
+   "url": "https://huggingface.co/papers/2612.33947",
+   "why": "Provides a more rigorous standard for evaluating end-to-end software engineering agents."
   },
   "6a914baea0": {
    "domain": "ai",
@@ -10364,6 +10420,20 @@
    "url": "https://arxiv.org/abs/2612.06375",
    "why": "Improves long-term memory management for production agents."
   },
+  "87b9db5b84": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper discusses the challenges of organizing multi-agent teams, arguing that as tasks grow in complexity, centralized orchestration becomes a bottleneck. It proposes a shift toward collective intelligence.",
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797942998.6132545,
+   "url": "https://huggingface.co/papers/2612.34628",
+   "why": "Theoretical insight into the scalability limits of current agent orchestration patterns."
+  },
   "87c6929815": {
    "domain": "ecommerce",
    "llm_score": 4.0,
@@ -10774,6 +10844,20 @@
    "ts": 1797166552.7054613,
    "url": "https://huggingface.co/papers/2609.38492",
    "why": "Too academic and narrow for an ecommerce and applied AI reader."
+  },
+  "8c4b2ccedb": {
+   "domain": "ecommerce",
+   "llm_score": 4.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Costco discussed operational preparations for the holiday season during their Q1 2027 earnings call. The text provides no specific details on the moves made.",
+   "title": "How Costco prepared for peak holiday shopping",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797942998.6132545,
+   "url": "https://www.modernretail.co/operations/how-costco-prepared-for-peak-holiday-shopping/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Too thin on actionable information regarding retail strategy."
   },
   "8c84d61ae0": {
    "domain": "ai",
@@ -12150,6 +12234,21 @@
    "url": "https://www.retaildive.com/news/best-buy-new-music-collectibles-shops-expand-experiential-strategy/876685/",
    "why": "General retail store strategy news without specific tech angle."
   },
+  "9ff91d6f90": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "The paper highlights a 'search-budget' bias in automated recommender-system research, where agents spend more compute tuning their own methods than baseline models. It calls for parity in search effort to ensure valid experimental results.",
+   "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+   "topics": [
+    "search-recsys",
+    "research"
+   ],
+   "ts": 1797942998.6132545,
+   "url": "https://arxiv.org/abs/2612.31572",
+   "why": "Critical for researchers and practitioners evaluating AI-driven recommendation improvements."
+  },
   "a05fdcb076": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -12580,6 +12679,20 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06546",
    "why": "Aims to fix reasoning reliability issues in reinforcement learning with verifiable rewards."
+  },
+  "a7a6fff1f7": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "SURE is a safety guardrailing framework that uses lightweight classifiers on hidden states to detect harmful inputs. It aims to reduce over-refusal by operating outside the main inference pipeline.",
+   "title": "SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797942998.6132545,
+   "url": "https://arxiv.org/abs/2612.31640",
+   "why": "Offers a method to improve safety without sacrificing general model performance."
   },
   "a851a7ea2a": {
    "domain": "ecommerce",
@@ -14412,6 +14525,20 @@
    "ts": 1796713052.9609683,
    "url": "https://arxiv.org/abs/2612.06883",
    "why": "Addresses real-world architectural challenges of balancing cost and flexibility in production multi-agent systems."
+  },
+  "c20d3e9977": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A user reports that Claude refused to complete a security audit on their own website without specific access permissions.",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797942998.6132545,
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "why": "Anecdotal frustration with AI safety guardrails; lacks broader technical insight."
   },
   "c21225034e": {
    "domain": "ai",
@@ -17364,6 +17491,20 @@
    "url": "https://arxiv.org/abs/2612.09011",
    "why": "Demonstrates highly effective, cost-efficient agent distillation for localized customer support use cases."
   },
+  "ea13722bb6": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Meta has introduced the Muse Network, allowing individual Muse agents to communicate and collaborate on shared tasks. This enables background coordination between agents owned by different users.",
+   "title": "Meta Muses can now talk to each other",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797942998.6132545,
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "why": "Represents a shift toward agent-to-agent interoperability in consumer AI ecosystems."
+  },
   "ea42761fd1": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -18654,6 +18795,20 @@
    "ts": 1797661660.8549988,
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "why": "Major model ecosystem release or milestone."
+  },
+  "fbacbdbee4": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "The ReSource framework explores recycling 'discarded' real-world preference data for post-training rather than just selecting high-quality examples. It aims to extract more supervision value from noisy user interaction logs.",
+   "title": "Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1797942998.6132545,
+   "url": "https://arxiv.org/abs/2612.31639",
+   "why": "Potential to improve model training efficiency using existing, often ignored, interaction data."
   },
   "fc55a24f9a": {
    "domain": "ai",
