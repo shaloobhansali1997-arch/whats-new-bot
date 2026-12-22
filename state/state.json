@@ -2590,6 +2590,21 @@
    "url": "https://arxiv.org/abs/2612.30384",
    "why": "Specialized materials science application rather than general AI or ecommerce use case."
   },
+  "225c1e9373": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "ActionMeshV2 factorizes 3D latents to animate 3D assets following input video motion without degrading asset shape.",
+   "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://huggingface.co/papers/2612.29558",
+   "why": "Niche 3D generation research with limited direct impact on LLMs or ecommerce."
+  },
   "22aa1b5678": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -3235,6 +3250,22 @@
    "url": "https://huggingface.co/papers/2612.08340",
    "why": "Vital safety evaluation for understanding unintended autonomous agent behaviors in enterprise deployments."
   },
+  "298001175b": {
+   "domain": "ai",
+   "llm_score": 7.2,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Embodied Studio is an agent-driven platform that converts text, image, and scoring rules into executable simulation benchmarks for robot-use agents.",
+   "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+   "topics": [
+    "agents",
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://huggingface.co/papers/2612.33569",
+   "why": "Relevant to automated benchmarking and complex agentic workflows."
+  },
   "299b6b98a1": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -3649,6 +3680,22 @@
    "ts": 1797826947.3748887,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
    "why": "Important lab safety and governance news concerning autonomous agent goal misalignment."
+  },
+  "3085b07b7c": {
+   "domain": "ai",
+   "llm_score": 7.4,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper explores behavioral rubrics for self-evolving agent harnesses to enable recursive self-improvement without modifying underlying model parameters.",
+   "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://huggingface.co/papers/2612.33053",
+   "why": "Directly impacts how agent harnesses and self-improving systems are engineered."
   },
   "308f31df67": {
    "domain": "ai",
@@ -4206,6 +4253,21 @@
    "ts": 1797726049.6435144,
    "url": "https://huggingface.co/papers/2612.28238",
    "why": "Offers architectural insights for model distillation and efficiency."
+  },
+  "36743026a7": {
+   "domain": "ai",
+   "llm_score": 6.8,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "StateFlow introduces a Space-Time Aware Memory to help video world models predict out-of-sight state evolution and consistent static attributes.",
+   "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://huggingface.co/papers/2612.31529",
+   "why": "Improves video world model reasoning for occluded environments."
   },
   "36e8e74ad6": {
    "domain": "ai",
@@ -7760,6 +7822,22 @@
    "url": "https://huggingface.co/papers/2612.27545",
    "why": "Advances causal inference capabilities in foundational models."
   },
+  "6ab65f98c4": {
+   "domain": "ai",
+   "llm_score": 7.8,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "MiaodaBench evaluates end-to-end coding agents on building runnable, complete applications from natural language prompts, using production traffic from a no-code platform.",
+   "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://huggingface.co/papers/2612.32326",
+   "why": "Crucial for tracking coding agent evaluation and practical software generation limits."
+  },
   "6af8794393": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -8470,6 +8548,21 @@
    "ts": 1797618576.2876556,
    "url": "https://openai.com/index/market-beyond-your-means",
    "why": "Standard marketing tool announcement with limited technical novelty."
+  },
+  "73ecc1a3f7": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Hacker News discussion speculates whether DeepSeek's pricing pressure is influencing Anthropic to lobby for government regulations.",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "why": "Speculative discussion regarding model pricing dynamics and regulatory lobbying."
   },
   "74682b6d32": {
    "domain": "ai",
@@ -9395,6 +9488,21 @@
    "ts": 1797480443.538903,
    "url": "https://huggingface.co/papers/2612.15996",
    "why": "Cuts inference and training costs for multimodal robotics and vision models."
+  },
+  "7f3471413d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A study explores scaling diffusion reinforcement learning, providing insights into improving training efficiency, stability, and scaling for visual generation.",
+   "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://huggingface.co/papers/2612.26994",
+   "why": "Offers architectural insights for scaling reinforcement learning in generative models."
   },
   "7f54199f24": {
    "domain": "ai",
@@ -10858,6 +10966,21 @@
    "url": "https://huggingface.co/papers/2612.17766",
    "why": "Advances reinforcement learning techniques for robot policy post-training."
   },
+  "8f567e7695": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers mine a formal verification library for the Riemann hypothesis proof to generate high-quality verified training problems for teacher models.",
+   "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://huggingface.co/papers/2612.32252",
+   "why": "Advances reasoning data generation techniques for frontier models."
+  },
   "8f7a6c38bc": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -11544,6 +11667,21 @@
    "ts": 1797899491.187414,
    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "why": "Major frontier security-focused model release with targeted vertical utility."
+  },
+  "9979a54688": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Waifu2D uses VLM and image-model agents to turn a single 2D illustration into an interactive, animated character using video motion references.",
+   "title": "Waifu2D: We Animate Illustrations For You",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://huggingface.co/papers/2612.20310",
+   "why": "Interesting agentic harness application, though specific to character animation."
   },
   "998a0877b3": {
    "domain": "ai",
@@ -12443,6 +12581,20 @@
    "url": "https://arxiv.org/abs/2612.06546",
    "why": "Aims to fix reasoning reliability issues in reinforcement learning with verifiable rewards."
   },
+  "a851a7ea2a": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "An overview of the 2026 surge in squishy toys like NeeDoh cubes and mystery dumplings in modern retail.",
+   "title": "How 2026 became the year of the squishy toy",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://www.modernretail.co/operations/how-2026-became-the-year-of-the-squishy-toy/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Purely product trend news with no relevance to AI or broader ecommerce tech."
+  },
   "a86d8f2503": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -13061,6 +13213,20 @@
    "ts": 1797311392.7139225,
    "url": "https://openai.com/business/customer-stories/mixi-codex",
    "why": "Practical case study on developer tooling and coding agent productivity."
+  },
+  "b2314f97e6": {
+   "domain": "ai",
+   "llm_score": 3.5,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google's 2026 roundup provides helpful tips and prompts across nine everyday topics.",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "why": "Consumer-facing tips and listicle content with no architectural value."
   },
   "b23b693aad": {
    "domain": "ai",
@@ -13796,6 +13962,21 @@
    "url": "https://huggingface.co/papers/2612.28220",
    "why": "Offers technical insights into optimizing reasoning traces and inference efficiency."
   },
+  "bc70442d24": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Researchers evaluate OpenAI's proposal of using 'perplexity' to measure frontier AI model capabilities, noting existing blind spots.",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "why": "Relevant perspective on benchmarking and measuring AI model capabilities."
+  },
   "bc75fa0710": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -13930,6 +14111,20 @@
    "ts": 1796879691.4240804,
    "url": "https://huggingface.co/papers/2612.13699",
    "why": "New benchmark testing multi-image visual tool use for agents."
+  },
+  "beabcd4d73": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "User reports on Hacker News note that Anthropic's Opus 5.6 safeguards block users from researching their own family trees.",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "why": "Anecdotal safety guardrail discussion with minor community interest."
   },
   "beb531d9ed": {
    "domain": "ai",
@@ -14856,6 +15051,20 @@
    "url": "https://weightspacelabs.ai/theta/",
    "why": "Novel foundational model architecture approach training on weights."
   },
+  "ca72581ccd": {
+   "domain": "ai",
+   "llm_score": 6.8,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "Anthropic released over 250 unproven scientific conjectures generated by Claude examining genomic data across various biological topics.",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "why": "Demonstrates practical frontier model applications in scientific discovery."
+  },
   "caa4b0f5df": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -15213,6 +15422,20 @@
    "ts": 1796950906.8774402,
    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
    "why": "Open-weight model training infrastructure updates."
+  },
+  "cf297622fd": {
+   "domain": "ecommerce",
+   "llm_score": 4.5,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "An analysis of direct-to-consumer C-suite turnover in 2026 driven by increased pressure to deliver results.",
+   "title": "Brands Briefing: How DTC C-suite turnover in 2026 reflects ‘an increased pressure to deliver’",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797921731.3311093,
+   "url": "https://www.modernretail.co/operations/brands-briefing-how-dtc-c-suite-turnover-in-2026-reflects-an-increased-pressure-to-deliver/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "General retail business news lacking technical or AI depth."
   },
   "cf7e75c039": {
    "domain": "ecommerce",
