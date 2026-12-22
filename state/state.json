@@ -310,6 +310,21 @@
    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "why": "Important voice-interaction capability upgrades from a frontier lab."
   },
+  "05b4320b4b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Google DeepMind",
+   "status": "pending",
+   "summary": "Google DeepMind published an early assessment of its built-in security oversight agent designed for real-time monitoring.",
+   "title": "Bringing real-time security oversight to AI agents",
+   "topics": [
+    "policy-safety",
+    "agents"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "why": "Lab safety update on real-time runtime security oversight for AI agents."
+  },
   "05cea06771": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -682,6 +697,22 @@
    "ts": 1796974036.524619,
    "url": "https://arxiv.org/abs/2612.15861",
    "why": "Explores monetization and trust mechanics for hiring autonomous specialized AI agents."
+  },
+  "0b5b840308": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "RIPPLE proposes a framework where language agents recursively improve their own weights in unsupervised environments without a stronger teacher.",
+   "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
+   "topics": [
+    "agents",
+    "research",
+    "open-source"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://arxiv.org/abs/2612.31742",
+   "why": "Advances self-improving agent architectures for complex, multi-step environments."
   },
   "0c3a5f1e97": {
    "domain": "ai",
@@ -1118,6 +1149,21 @@
    "ts": 1796950906.8774402,
    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
    "why": "Practical agent tooling and simulation workflows for builders."
+  },
+  "112525612a": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers explore how to predict reasoning model fragility and robustness to prompt perturbations using hidden state probes.",
+   "title": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://arxiv.org/abs/2612.31614",
+   "why": "Directly impacts reliability and evaluation of frontier reasoning models."
   },
   "1135b00329": {
    "domain": "ai",
@@ -2316,6 +2362,21 @@
    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
    "why": "Scalable entity graph architectures offer relevant learnings for complex retail and ads platforms."
   },
+  "1f1f118694": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Analysis of Vision-Language Models as robot-use agents highlights how synchronous inference loops disrupt motion continuity.",
+   "title": "Keep Moving, Robot",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://huggingface.co/papers/2612.35234",
+   "why": "Identifies latency and continuity challenges for embodied multimodal agents."
+  },
   "1f3765cf46": {
    "domain": "ecommerce",
    "llm_score": 8.0,
@@ -3230,6 +3291,20 @@
    "ts": 1797382339.292077,
    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "why": "Practical insight into the limitations of purely cognitive AI robotics models."
+  },
+  "28d968d7b7": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "OpenAI is opening a new office in Toronto to hire locally and tap into the Canadian tech ecosystem.",
+   "title": "Opening an OpenAI Office in Canada",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "why": "Minor corporate expansion news with light mentions of inventory and document use cases."
   },
   "29306c557e": {
    "domain": "ecommerce",
@@ -4533,6 +4608,20 @@
    "ts": 1796755575.17012,
    "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
    "why": "Essential architectural blueprint for multi-agent memory sharing and namespace design."
+  },
+  "39bef7636b": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "An audit of text-code embedding benchmarks reveals that standard metrics routinely misclassify valid alternative code implementations as negatives.",
+   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://huggingface.co/papers/2612.33656",
+   "why": "Highlights systemic flaws in code retrieval evaluation datasets."
   },
   "39c650adbc": {
    "domain": "ai",
@@ -5948,6 +6037,21 @@
    "url": "https://huggingface.co/papers/2612.30448",
    "why": "Represents a notable architectural shift in multimodal model design."
   },
+  "4f1781f0cc": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Google acknowledged in a blog post that AI search features are actively reducing click-through traffic to publisher and web source sites.",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "topics": [
+    "retail-ai",
+    "search-recsys"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "why": "Direct confirmation of traffic impacts affecting ecommerce and content publishers from AI search."
+  },
   "4f6bc47880": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -6253,6 +6357,20 @@
    "ts": 1797225442.768295,
    "url": "https://arxiv.org/abs/2612.17348",
    "why": "Highlights critical flaws in popular tool-selection benchmarks that can mislead capability evaluations."
+  },
+  "520c04e3cc": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Restrictions on cryptanalysis introduced by major AI labs have sparked a debate with the American cryptography community over encryption controls.",
+   "title": "Are we in the middle of the next crypto war?",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "why": "Regulatory and safety tensions surrounding lab restrictions on cryptographic capabilities."
   },
   "5263ad0c38": {
    "domain": "ai",
@@ -7449,6 +7567,21 @@
    "url": "https://arxiv.org/abs/2612.14382",
    "why": "Relevant RAG improvement for multimodal data and relational retrieval."
   },
+  "65b9b4c7e4": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers introduced Ichnia, a family of 35B-A3B agents designed for general and medical deep research and evidence synthesis.",
+   "title": "Ichnia: From General to Medical Deep Research",
+   "topics": [
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://huggingface.co/papers/2612.34550",
+   "why": "New domain-specific deep research agents with context compression handling."
+  },
   "65bdf34714": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -7672,6 +7805,21 @@
    "ts": 1797575554.2730098,
    "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
    "why": "Useful open-source developer tooling update for WebAssembly."
+  },
+  "67de81ff16": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SwiftWAM introduces minimal latent flow-matching world-action models for low-latency, high-frequency closed-loop robot control.",
+   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+   "topics": [
+    "infra-cost",
+    "llm-models"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://huggingface.co/papers/2612.29342",
+   "why": "Optimizes inference latency for domain-specific robot control models."
   },
   "683e5dc1ea": {
    "domain": "ecommerce",
@@ -8044,6 +8192,20 @@
    "ts": 1797394076.1895406,
    "url": "https://huggingface.co/papers/2612.18082",
    "why": "Provides structured frameworks for scaling multi-agent systems and agent engineering."
+  },
+  "6c04f1d759": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Meta outlines a social networking vision where personal AI agents autonomously connect and coordinate schedules with friends' agents.",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "why": "Shifts agent utility toward interpersonal social network automation."
   },
   "6c2108ef58": {
    "domain": "ai",
@@ -8443,6 +8605,21 @@
    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
    "why": "Reflects significant developer friction regarding major lab policy and licensing changes."
   },
+  "71505c1afc": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Live commerce platform Whatnot has launched gift cards as part of its strategy to capture a larger market share.",
+   "title": "Whatnot launches gift cards as it makes a bigger play for live commerce sales",
+   "topics": [
+    "marketplaces",
+    "ecommerce-trends"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://www.modernretail.co/technology/whatnot-launches-gift-cards-as-it-makes-a-bigger-play-for-live-commerce-sales/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Platform feature expansion in live stream retail."
+  },
   "715e70014b": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -8487,6 +8664,20 @@
    "ts": 1796965640.8917627,
    "url": "https://arxiv.org/abs/2612.14773",
    "why": "Critical for builders developing reliable, production-grade agentic tools with robust state execution."
+  },
+  "71c858f37b": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A comprehensive handbook maps out spatial intelligence foundations, architectures, and applications for AI agents.",
+   "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://huggingface.co/papers/2612.31362",
+   "why": "Academic overview of spatial intelligence for embodied agents."
   },
   "72262e66d4": {
    "domain": "ai",
@@ -8544,6 +8735,22 @@
    "ts": 1797575554.2730098,
    "url": "https://openai.com/index/global-post-election-report",
    "why": "Retrospective safety report rather than technical news."
+  },
+  "739c570713": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Latent-R1 introduces hybrid reasoning that allows LLMs to alternate between text and discrete latent codes, cutting generation costs.",
+   "title": "Latent-R1: Learning Efficient Hybrid Reasoning with Discrete Latent Codes",
+   "topics": [
+    "llm-models",
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://arxiv.org/abs/2612.31836",
+   "why": "Crucial inference efficiency breakthrough for scaling LLM reasoning without massive token costs."
   },
   "739d9f9703": {
    "domain": "ai",
@@ -9146,6 +9353,21 @@
    "ts": 1797567251.1060216,
    "url": "https://arxiv.org/abs/2612.25628",
    "why": "Provides safety and evaluation benchmarks for autonomous agents operating real-world tools."
+  },
+  "79f7fba2b7": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "Recent ecommerce tool updates span AI-built custom software, ChatGPT marketing integration, stablecoin payments, and shoppable videos.",
+   "title": "New Ecommerce Tools: December 22, 2026",
+   "topics": [
+    "retail-ai",
+    "ecommerce-trends"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-22-2026",
+   "why": "Roundup of emerging software and AI tools for online merchants."
   },
   "7a08bef75e": {
    "domain": "ai",
@@ -9800,6 +10022,21 @@
    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
    "why": "Mostly political and regulatory news rather than core AI capabilities or ecommerce tech."
   },
+  "8158927062": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "An empirical analysis shows that semantic relevance in historical user data retrieval does not always imply utility for personalized text generation.",
+   "title": "Identify Then Generate: Curriculum Reinforcement Learning with Preference Utility Gain for Personalized Text Generation",
+   "topics": [
+    "research",
+    "search-recsys"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://arxiv.org/abs/2612.31934",
+   "why": "Directly relevant to improving LLM personalization and preference handling in applications."
+  },
   "8176e92ea4": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -9813,6 +10050,20 @@
    "ts": 1797037435.156578,
    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
    "why": "Important developer benchmark and cost-performance comparison for frontier models."
+  },
+  "817f3317d1": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Claude Opus 5.6 now enforces data retention by default, sparking user discussion on privacy implications.",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "why": "Important developer-facing policy update for a leading LLM provider."
   },
   "81e62a3cee": {
    "domain": "ai",
@@ -10271,6 +10522,21 @@
    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
    "why": "Provides practical developer tooling for querying data with AI assistance."
   },
+  "8623c0de10": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "An Indian nonprofit filed an antitrust challenge against Meta's Muse on WhatsApp, asking the regulator to block it unless rival AIs are permitted.",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "topics": [
+    "retail-ai",
+    "policy-safety"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "why": "Regulatory scrutiny on conversational AI assistant distribution in emerging markets."
+  },
   "8627cf47ea": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -10689,6 +10955,20 @@
    "ts": 1796734714.903192,
    "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
    "why": "Important architectural patterns for running reliable, long-running production AI agents."
+  },
+  "89ef39eb0c": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Mistral Discovery launches as a new frontier AI model offering geared toward scientific researchers.",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "why": "New frontier model release targeted at scientific vertical use cases."
   },
   "8a02740011": {
    "domain": "ai",
@@ -11513,6 +11793,21 @@
    "url": "https://www.retaildive.com/news/build-a-bear-just-getting-started-holiday-toy-retail/877178/",
    "why": "Traditional brick-and-mortar retail strategy."
   },
+  "95ae701c04": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers explore automating medical systematic reviews using multi-agent systems and models like Qwen3-8B and GPT-5.",
+   "title": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://arxiv.org/abs/2612.31549",
+   "why": "Evaluates multi-agent reliability in automated academic literature reviews."
+  },
   "95bf780375": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -11857,6 +12152,20 @@
    "ts": 1797877798.2459974,
    "url": "https://huggingface.co/papers/2612.25872",
    "why": "Explores direct model weight editing as an alternative to reinforcement learning."
+  },
+  "9b001f6d8a": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "An exploration of AI in science discusses the evolution of autonomous research robots from early pioneers to modern systems.",
+   "title": "AI in science: 5 existential questions, answered",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "why": "Historical and conceptual overview of autonomous scientific discovery."
   },
   "9b5140f983": {
    "domain": "ai",
@@ -12588,6 +12897,21 @@
    "url": "https://arxiv.org/abs/2612.13924",
    "why": "Assesses practical vulnerability detection capabilities of autonomous coding agents."
   },
+  "a69e19d160": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Cognition has brought its AI coding agent Devin to iPhone and iPad for mobile workflow management.",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "topics": [
+    "dev-tools",
+    "agents"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "why": "Extends autonomous developer coding agents to mobile form factors."
+  },
   "a6b295e618": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -13174,6 +13498,21 @@
    "ts": 1797147681.9671662,
    "url": "https://huggingface.co/papers/2612.16034",
    "why": "Focused on general software security patching rather than core LLM or ecommerce trends."
+  },
+  "aec8191d6f": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "LLScenes provides 2,000 high-fidelity editable 3D scenes reconstructed from real-world scans using coding agents.",
+   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://huggingface.co/papers/2612.34577",
+   "why": "Provides dataset and agentic tooling for physical simulation and 3D reconstruction."
   },
   "af1207ad24": {
    "domain": "ai",
@@ -15519,6 +15858,22 @@
    "url": "https://arxiv.org/abs/2612.06327",
    "why": "Evaluates complex multi-step reasoning boundaries in frontier models."
   },
+  "cea2abf95a": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Amazon partnered with AI agent platform Instinct, enabling customers to shop via the bot with checkout handled through Alexa for Shopping.",
+   "title": "Amazon finds an outside shopping bot it can live with",
+   "topics": [
+    "retail-ai",
+    "agents",
+    "marketplaces"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
+   "why": "Major marketplace integration of external shopping agent platforms."
+  },
   "ceda3742fa": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -15563,6 +15918,21 @@
    "ts": 1797921731.3311093,
    "url": "https://www.modernretail.co/operations/brands-briefing-how-dtc-c-suite-turnover-in-2026-reflects-an-increased-pressure-to-deliver/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "General retail business news lacking technical or AI depth."
+  },
+  "cf6d5288e3": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Cloudflare Blog",
+   "status": "pending",
+   "summary": "Cloudflare reports a 3,000% jump in incident response calls due to attackers deploying agentic frameworks against APIs and non-production sites.",
+   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+   "topics": [
+    "policy-safety",
+    "agents"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "why": "Crucial security data on emerging agentic cyber attack vectors."
   },
   "cf7e75c039": {
    "domain": "ecommerce",
@@ -16669,6 +17039,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
    "why": "Brings new frontier models directly to cloud developer infrastructure."
   },
+  "ddb05600e6": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "CoSiT is a real-to-sim-to-real framework where agent policies evolve through simulated trials using vision-language agents to construct 3D scenes.",
+   "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://huggingface.co/papers/2612.34071",
+   "why": "Demonstrates practical simulation pipelines for embodied agent training."
+  },
   "dde32f4c69": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -17609,6 +17994,22 @@
    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
    "why": "Handy local developer tooling for running open-weight models."
   },
+  "eb2809781a": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "HF Daily Papers",
+   "status": "sent",
+   "summary": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts open-weight model co-designed for long-running agentic work, trained via an asynchronous RL stack.",
+   "title": "Intellect-4",
+   "topics": [
+    "llm-models",
+    "open-source",
+    "agents"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://huggingface.co/papers/2612.35428",
+   "why": "Major open-weight frontier model release optimized for long-horizon agent execution."
+  },
   "eb3134d544": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -17891,6 +18292,21 @@
    "ts": 1797826947.3748887,
    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
    "why": "Major lab policy update affecting model training workflows and developer usage terms."
+  },
+  "ef7d4dbb02": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS introduced a migration skill to automatically convert custom evaluators into Amazon Bedrock AgentCore Evaluations.",
+   "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+   "topics": [
+    "dev-tools",
+    "agents"
+   ],
+   "ts": 1797964299.1631215,
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+   "why": "Useful developer tooling for migrating agent evaluation infrastructure on AWS."
   },
   "efa09eb4f9": {
    "domain": "ai",
