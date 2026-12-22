@@ -58,6 +58,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
    "why": "Community event recap lacking novel architectural insights or practical breakthroughs."
   },
+  "008137f474": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Evaluates AI agents playing balanced Civilization VI rule sets to study long-term empire development milestones.",
+   "title": "A Steel Torrent in the Renaissance: Learning Empire Development in Balanced Civilization VI",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30046",
+   "why": "Primarily academic gaming simulation research."
+  },
   "009ee34a54": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -206,6 +220,21 @@
    "ts": 1796755575.17012,
    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
    "why": "Brings conversational analytics and AI-driven reporting directly into standard retail analytics platforms."
+  },
+  "04d290c96b": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers test LLMs on locating injected faults at varying trace positions, finding varying success across models like Gemma and DeepSeek.",
+   "title": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30344",
+   "why": "Evaluates LLM reasoning limits and fault attribution in agent traces."
   },
   "04de41762b": {
    "domain": "ai",
@@ -2486,6 +2515,22 @@
    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
    "why": "New domain-specific model release from a major lab."
   },
+  "22aa1b5678": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "DuetHarness proposes bidirectional co-optimization for LLM agent policies and their execution harnesses to improve joint performance.",
+   "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30014",
+   "why": "Provides practical architectural framework patterns for building robust agent runtimes."
+  },
   "22cc66b773": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -2964,6 +3009,22 @@
    "ts": 1797704468.5755837,
    "url": "https://huggingface.co/papers/2612.27258",
    "why": "Practical safety and copyright compliance tool for generative image models."
+  },
+  "27b51df44b": {
+   "domain": "ecommerce",
+   "llm_score": 8.5,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "Amazon is opening its product catalogue to external AI agents starting with developer Instinct, allowing users to query products via iMessage.",
+   "title": "Amazon opens up AI agent access to Instinct",
+   "topics": [
+    "retail-ai",
+    "agents",
+    "marketplaces"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://www.digitalcommerce360.com/2026/12/21/amazon-instinct-ai-agent/",
+   "why": "Major marketplace shift allowing third-party AI shopping agents into its ecosystem."
   },
   "27e08b379d": {
    "domain": "ai",
@@ -4693,6 +4754,21 @@
    "url": "https://arxiv.org/abs/2612.06341",
    "why": "Demonstrates advanced autonomous agent coordination for complex multi-step tasks."
   },
+  "4184d55f65": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This paper examines OS-native mobile agents that manage dynamic task states and adapt to changing application environments.",
+   "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.29976",
+   "why": "Important insights into mobile autonomous agents and OS-level runtime control."
+  },
   "427c5cab29": {
    "domain": "ecommerce",
    "llm_score": 3.0,
@@ -5136,6 +5212,21 @@
    "ts": 1797015564.3344162,
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
    "why": "Major platform release for building secure, scalable enterprise AI agents."
+  },
+  "476c0409a1": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "BioVirtualCellBench tests whether LLM agents with code execution can accurately predict cellular responses to genetic perturbations.",
+   "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30162",
+   "why": "Domain-specific agent evaluation benchmark."
   },
   "477279be9c": {
    "domain": "ai",
@@ -6563,6 +6654,22 @@
    "url": "https://arxiv.org/abs/2612.16607",
    "why": "Important safety and oversight consideration for autonomous multi-agent systems."
   },
+  "5b032b2598": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "DiffAR introduces intra-block autoregressive decoding to improve efficient diffusion language models without multi-token emission penalties.",
+   "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
+   "topics": [
+    "llm-models",
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30417",
+   "why": "Advances inference efficiency and decoding mechanics for language models."
+  },
   "5b31b2f655": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -7461,6 +7568,21 @@
    "url": "https://arxiv.org/abs/2612.08466",
    "why": "Critical security vulnerability analysis for co-evolving agent systems."
   },
+  "6affd76190": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "AICC Bench evaluates full-duplex voice assistants on search timing, decision accuracy, and response deadlines.",
+   "title": "AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?",
+   "topics": [
+    "research",
+    "search-recsys"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30293",
+   "why": "New evaluation framework for real-time conversational search tools."
+  },
   "6b088646dc": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -7746,6 +7868,21 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "why": "New specialized security model variant announcement."
   },
+  "6d7f51d51a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "OpenAI introduced a cybersecurity-focused model designed to help defenders patch systems more quickly.",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "why": "Targeted model release easing restriction limits for specialized security use cases."
+  },
   "6d9e85c503": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -8009,6 +8146,20 @@
    "ts": 1796879691.4240804,
    "url": "https://huggingface.co/papers/2612.11844",
    "why": "Broader production paradigm for agentic code generation."
+  },
+  "73718ec6f8": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Congress passed three chip export control bills following an Nvidia security scandal.",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "why": "Regulatory shift impacting hardware supply chains for AI development."
   },
   "7379159793": {
    "domain": "ai",
@@ -8950,6 +9101,21 @@
    "url": "https://huggingface.co/papers/2612.06732",
    "why": "Explores architectural shifts in unified multimodal modeling."
   },
+  "7f261ffd79": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "Simon Willison",
+   "status": "sent",
+   "summary": "Anthropic dropped Claude 5.6 Sonnet and Opus with flat pricing, doubled usage limits, and accompanying use-case restrictions.",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "topics": [
+    "llm-models",
+    "policy-safety"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "why": "New flagship model launch from a frontier lab with policy updates."
+  },
   "7f286e52ee": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -9397,6 +9563,21 @@
    "ts": 1797382339.292077,
    "url": "https://arxiv.org/abs/2612.19276",
    "why": "Specialized bioinformatics research paper with narrow applicability."
+  },
+  "83d30b4ca2": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Amazon Bedrock added dataset generation features to calibrate LLM evaluation judges against human expert ratings.",
+   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "why": "Provides structured tooling for evaluating and versioning agent judge pipelines."
   },
   "83dbc436eb": {
    "domain": "ai",
@@ -10637,6 +10818,21 @@
    "url": "https://arxiv.org/abs/2612.25259",
    "why": "Enhances RAG reliability and accuracy by addressing post-selection inference challenges."
   },
+  "93420d08d6": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Leverages frontier model reasoning to generate expert demonstrations for closed-loop autonomous driving edge cases.",
+   "title": "Harnessing Frontier Models for Closed-Loop Driving",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30158",
+   "why": "Demonstrates practical use of frontier model reasoning in physical simulation loops."
+  },
   "9346221def": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -11024,6 +11220,21 @@
    "url": "https://arxiv.org/abs/2612.19414",
    "why": "Crucial empirical evaluation of multi-agent architectures and collaboration pipelines."
   },
+  "996a2b0ffa": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "OpenAI News",
+   "status": "sent",
+   "summary": "OpenAI introduces GPT-6.2 Cyber, a specialized cybersecurity model focused on vulnerability research and binary reverse engineering.",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "topics": [
+    "llm-models",
+    "policy-safety"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "why": "Major frontier security-focused model release with targeted vertical utility."
+  },
   "998a0877b3": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -11340,6 +11551,21 @@
    "ts": 1796777741.9137828,
    "url": "https://huggingface.co/papers/2612.02290",
    "why": "Showcases automated agentic program refinement for complex control tasks."
+  },
+  "9e3cd410b0": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SOLO is a new framework for training LLM agents via on-policy reinforcement learning using recorded offline interactions without simulations.",
+   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://huggingface.co/papers/2612.31328",
+   "why": "Novel training technique for improving agent reasoning from trajectory data."
   },
   "9e45772016": {
    "domain": "ai",
@@ -13802,6 +14028,22 @@
    "url": "https://arxiv.org/abs/2612.06756",
    "why": "Addresses coordination mismatches in long-horizon agent architectures."
   },
+  "c345b7ac82": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Adaptive Beam Search optimizes agentic search by dynamically branching only where necessary, reducing redundant tool-call paths during inference.",
+   "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+   "topics": [
+    "agents",
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30423",
+   "why": "Directly tackles inference cost and test-time scaling for complex agentic workflows."
+  },
   "c354fc29f6": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -14437,6 +14679,21 @@
    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
    "why": "Practical developer tool for securely running AI agents in isolated environments."
   },
+  "cc61d6e214": {
+   "domain": "ai",
+   "llm_score": 9.5,
+   "source": "Simon Willison",
+   "status": "sent",
+   "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 topping the Artificial Analysis Intelligence Index at half the cost per task.",
+   "title": "Quoting Artificial Analysis",
+   "topics": [
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "why": "Major frontier model release with significant capability and cost improvements."
+  },
   "cc87b25e86": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -14882,6 +15139,21 @@
    "ts": 1797640172.3054066,
    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
    "why": "Regulatory shift impacting how tech giants and AI startups structure talent and tech acquisitions."
+  },
+  "d2fceea450": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "This study evaluates clinical LLM agents on multi-turn history-taking instead of static multiple-choice questions.",
+   "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30413",
+   "why": "Relevant for understanding medical and multi-turn agent capabilities."
   },
   "d339d76c9e": {
    "domain": "ecommerce",
@@ -15661,6 +15933,21 @@
    "ts": 1797402882.4437401,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
    "why": "Minor product launch for multi-chat aggregation."
+  },
+  "dd8070af33": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and the Claude AWS platform.",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "topics": [
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "why": "Brings new frontier models directly to cloud developer infrastructure."
   },
   "dde32f4c69": {
    "domain": "ai",
@@ -16573,6 +16860,21 @@
    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
    "why": "Handy local developer tooling for running open-weight models."
   },
+  "eb3134d544": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "VQ-LLMTS combines vector quantization with large language models to handle continuous time series forecasting and textual context simultaneously.",
+   "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30433",
+   "why": "Expands LLM modalities into time-series forecasting."
+  },
   "ebacc5aff5": {
    "domain": "ai",
    "llm_score": 8.5,
@@ -17169,6 +17471,21 @@
    "url": "https://www.digitalcommerce360.com/2026/12/15/google-adds-new-gemini-options-for-price-monitoring-and-calls-to-merchants/",
    "why": "Major platform move introducing consumer-facing shopping agents directly impacting ecommerce merchants."
   },
+  "f3f3be545e": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "SnapLogic launched an AI-powered ETL migration tool built on Amazon Bedrock AgentCore, cutting legacy migration costs by 80%.",
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "why": "Demonstrates practical enterprise agentic workflow automation on managed infrastructure."
+  },
   "f4110be563": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -17392,6 +17709,22 @@
    "url": "https://arxiv.org/abs/2612.30044",
    "why": "Highlights critical failure modes of LLMs in safety-sensitive translation tasks."
   },
+  "f6a3d8eb24": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Argus is a framework-agnostic runtime control plane providing adaptive supervision for tool-using LLMs to prevent policy violations.",
+   "title": "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "dev-tools"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://arxiv.org/abs/2612.30197",
+   "why": "Crucial security and governance infrastructure for deploying autonomous tool-using agents safely."
+  },
   "f6b4b9b5d8": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -17566,6 +17899,21 @@
    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
    "why": "Introduces a novel delivery hardware concept designed to remove customer delivery fees."
   },
+  "f97b7b5a9e": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Jina AI released omni-modal embedding models supporting text, image, document, video, and audio across five benchmarks.",
+   "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+   "topics": [
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://huggingface.co/papers/2612.31221",
+   "why": "New multi-modal embedding options for advanced search and retrieval pipelines."
+  },
   "f9d7feb4f4": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -17727,6 +18075,20 @@
    "ts": 1797037435.156578,
    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
    "why": "Policy and regulatory challenges affecting top talent in national AI labs."
+  },
+  "fd5314a234": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS introduced EFAv5 on Nitro systems, delivering up to a 10x message rate improvement and 4x higher throughput.",
+   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1797899491.187414,
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "why": "Important infrastructure update for high-performance AI cluster networking."
   },
   "fdcb2aed70": {
    "domain": "ai",
