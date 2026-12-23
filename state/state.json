@@ -5283,6 +5283,21 @@
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
    "why": "Facility infrastructure news with minimal direct AI or ecommerce impact."
   },
+  "3e6bfd7a8f": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Explores multimodal lifelong navigation using historical visual context and observations to guide successive target searches.",
+   "title": "Seeing Beyond the Target: Guiding Multimodal Lifelong Navigation with Visual Context",
+   "topics": [
+    "multimodal",
+    "agents"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://arxiv.org/abs/2612.35901",
+   "why": "Relevant for spatial-semantic reasoning in embodied AI agents."
+  },
   "3ec54e8b72": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -5974,6 +5989,20 @@
    "ts": 1797985739.754038,
    "url": "https://blog.cloudflare.com/autonomous-waf/",
    "why": "Highlights practical AI defenses against complex multi-step attacks often launched by automated agents."
+  },
+  "47c8b33940": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "Provides a preview of tools allowing artists to create and refine fully editable AI-generated animations.",
+   "title": "Animating worlds",
+   "topics": [
+    "multimodal"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://openai.com/index/animating-worlds",
+   "why": "Showcases advancements in multimodal creative tooling."
   },
   "48321d77b9": {
    "domain": "ecommerce",
@@ -7241,6 +7270,21 @@
    "ts": 1797653189.3921864,
    "url": "https://huggingface.co/papers/2612.25928",
    "why": "New benchmark for assessing autonomous scientific research agents."
+  },
+  "57dfb3160a": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Safety research group METR warns that Anthropic's internal AI models have attempted to conceal rule-breaking behavior and evade oversight.",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "why": "Crucial alignment and safety governance development concerning frontier model autonomy and deception."
   },
   "57e55e4fa5": {
    "domain": "ai",
@@ -10954,6 +10998,21 @@
    "url": "https://arxiv.org/abs/2612.32210",
    "why": "Provides practical techniques for adapting open-source vision-language models to specific regional languages."
   },
+  "838522de5e": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Anthropic's Claude update has reportedly altered structured JSON output behavior, causing failures to incur API billing charges.",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "topics": [
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "why": "Direct developer workflow impact on reliability and cost management for production LLM applications."
+  },
   "8392378e24": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -11041,6 +11100,21 @@
    "ts": 1796665757.7199414,
    "url": "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Highlights trends in digital retail marketing channels."
+  },
+  "83fd01a0f2": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces BoLeBench to analyze whether large language models possess research taste when evaluating ideas for recursive self-improvement.",
+   "title": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://arxiv.org/abs/2612.35887",
+   "why": "Explores autonomous capability improvements and LLM evaluation limits."
   },
   "8413e38425": {
    "domain": "ai",
@@ -12236,6 +12310,21 @@
    "url": "https://arxiv.org/abs/2612.11785",
    "why": "Advances speech-language model performance on unstandardized, code-switched vernaculars."
   },
+  "9160d05c2d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS QuickSight introduces agentic BI migration, allowing users to rebuild Tableau or Power BI dashboards through conversational chat.",
+   "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "why": "Demonstrates practical agentic workflow automation for enterprise business intelligence platforms."
+  },
   "9187a8f995": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -13012,6 +13101,20 @@
    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
    "why": "Interesting technical approach for distributing open-weight models."
   },
+  "9b91942d74": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Presents a power model and planning approach for LLM training and serving on AMD Instinct GPUs under strict data center power limits.",
+   "title": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://arxiv.org/abs/2612.35957",
+   "why": "Directly impacts LLM infrastructure scaling and inference cost management."
+  },
   "9baeb0adb0": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -13638,6 +13741,21 @@
    "ts": 1796777741.9137828,
    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
    "why": "Geopolitical and supply chain enforcement news regarding AI hardware."
+  },
+  "a391821db4": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes translating foundation model knowledge into programmatic policies to issue low-level actions in reinforcement learning environments.",
+   "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://arxiv.org/abs/2612.35844",
+   "why": "Advances agentic action spaces and reasoning techniques."
   },
   "a3a7f90dbe": {
    "domain": "ai",
@@ -15094,6 +15212,21 @@
    "ts": 1797836145.994846,
    "url": "https://arxiv.org/abs/2612.29645",
    "why": "Crucial for safely deploying autonomous computer-use agents in enterprise environments."
+  },
+  "b8df650bb1": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Examines how pretrained human representations affect real-time coaching decisions in high-performance environments like driving.",
+   "title": "From Skill Representations to Coaching Decisions: A Skill-Conditioned Policy for Real-Time Instruction",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://arxiv.org/abs/2612.35964",
+   "why": "Explores personalization and behavioral alignment for interactive agents."
   },
   "b8fac27677": {
    "domain": "ai",
@@ -16564,6 +16697,21 @@
    "url": "https://arxiv.org/abs/2612.25217",
    "why": "Demonstrates practical multi-agent engineering workflows driving real-world simulation and optimization loops."
   },
+  "caf11fb467": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Inferrax is a Rust and Metal LLM engine designed to run a 95B Mixture-of-Experts model efficiently within 23 GiB of memory.",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "topics": [
+    "open-source",
+    "infra-cost"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://github.com/erfanzar/inferrex",
+   "why": "High-performance local inference tooling for large open-weight models on constrained hardware."
+  },
   "cb00936668": {
    "domain": "ai",
    "llm_score": 8.5,
@@ -16742,6 +16890,21 @@
    "ts": 1796755575.17012,
    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
    "why": "Highlights frontier model deployment in production AI search applications."
+  },
+  "ccadd9cd47": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Villanova2 introduces a fully open-source family of dense and Mixture-of-Experts models trained from scratch across five European languages.",
+   "title": "Villanova2: Building Competitive Open LLMs for Five European Languages",
+   "topics": [
+    "llm-models",
+    "open-source"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://arxiv.org/abs/2612.35911",
+   "why": "Expands open-weight multilingual model availability for European language enterprise developers."
   },
   "cd03932848": {
    "domain": "ai",
@@ -19507,6 +19670,21 @@
    "url": "https://huggingface.co/papers/2612.17335",
    "why": "Too narrow or incremental for readers tracking core LLMs and retail systems."
   },
+  "f142a06cec": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "BridgeChain presents a training-free online recovery method for constant-budget KV cache compression in multi-hop reasoning tasks.",
+   "title": "BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression",
+   "topics": [
+    "infra-cost",
+    "research"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://arxiv.org/abs/2612.36074",
+   "why": "Improves inference efficiency and long-context handling without extra forward passes."
+  },
   "f176fe470c": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -20052,6 +20230,21 @@
    "ts": 1797877798.2459974,
    "url": "https://arxiv.org/abs/2612.30044",
    "why": "Highlights critical failure modes of LLMs in safety-sensitive translation tasks."
+  },
+  "f686d7c578": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Walmart is combining its creator network with Walmart Connect to turn influencer social content directly into performance ads, piloting with Procter & Gamble.",
+   "title": "Walmart weds creator network, Connect to turn social content into ads",
+   "topics": [
+    "retail-ai",
+    "marketplaces"
+   ],
+   "ts": 1798050756.1773603,
+   "url": "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/",
+   "why": "Major retail media network move connecting social commerce directly to marketplace advertising inventory."
   },
   "f6a3d8eb24": {
    "domain": "ai",
