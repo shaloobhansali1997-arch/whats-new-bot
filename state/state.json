@@ -848,6 +848,21 @@
    "url": "https://arxiv.org/abs/2612.23512",
    "why": "Addresses long-horizon context and memory limitations in agentic applications."
   },
+  "0d2f125c72": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Using multiple independently constructed Semantic ID views improves generative recommendation accuracy and item relationship modeling.",
+   "title": "Exploiting Complementary Item Information for Generative Recommendation",
+   "topics": [
+    "search-recsys",
+    "retail-ai"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://huggingface.co/papers/2612.35385",
+   "why": "Enhances generative recommendation systems and personalization for e-commerce search."
+  },
   "0d39e04ed1": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -1692,6 +1707,20 @@
    "url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
    "why": "Academic grant announcement with little immediate technical substance for builders."
   },
+  "17308d4c21": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Mathematicians challenge AI labs to show their work properly when claiming breakthroughs.",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "why": "General commentary on lab transparency rather than technical innovation."
+  },
   "175c6ba537": {
    "domain": "ai",
    "llm_score": 1.0,
@@ -1994,6 +2023,20 @@
    "ts": 1796755575.17012,
    "url": "https://arxiv.org/abs/2612.08335",
    "why": "Practical evaluation framework for auditing LLM extraction reliability."
+  },
+  "1b396eebfe": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Brands are shifting their affiliate influencer sampling strategies to reduce waste and improve post rates.",
+   "title": "The PR package problem: How brands are rethinking influencer product sampling",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Tactical retail marketing shift for digital brands."
   },
   "1bc77b047c": {
    "domain": "ai",
@@ -2793,6 +2836,21 @@
    "ts": 1797899491.187414,
    "url": "https://arxiv.org/abs/2612.30014",
    "why": "Provides practical architectural framework patterns for building robust agent runtimes."
+  },
+  "22b0360663": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Research on function calling shows supervised fine-tuning significantly boosts direct tool selection accuracy for LLM agents.",
+   "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+   "topics": [
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://arxiv.org/abs/2612.35696",
+   "why": "Improves developer reliability when building tool-using AI systems."
   },
   "22cc66b773": {
    "domain": "ai",
@@ -4292,6 +4350,22 @@
    "ts": 1797296777.0330656,
    "url": "https://arxiv.org/abs/2612.18000",
    "why": "Improves reliability and confidence calibration for decision-making LLMs."
+  },
+  "343151c553": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "MiniSkydive introduces a training-free full-duplex agent approach for real-time computer use and desktop interaction.",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "topics": [
+    "agents",
+    "multimodal",
+    "dev-tools"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://arxiv.org/abs/2612.35593",
+   "why": "Advances real-time multimodal user-interface automation capabilities."
   },
   "347d71f1c4": {
    "domain": "other",
@@ -5961,6 +6035,20 @@
    "ts": 1796755575.17012,
    "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-8-2026",
    "why": "A useful roundup of practical AI and software tool launches for online retailers."
+  },
+  "4aa7adeafd": {
+   "domain": "ecommerce",
+   "llm_score": 2.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Canada Goose has hired Guillermo Del Nogal as its new chief commercial officer starting next year.",
+   "title": "Canada Goose hires chief commercial officer",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://www.retaildive.com/news/canada-goose-hires-chief-commercial-officer-guillermo-del-nogal/886197/",
+   "why": "Routine executive appointment."
   },
   "4aaa4a118c": {
    "domain": "ai",
@@ -9691,6 +9779,22 @@
    "url": "https://arxiv.org/abs/2612.19378",
    "why": "Highlights how agent disagreement serves as a signal for data ambiguity."
   },
+  "7a51c15e53": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "FinMAS evaluates indirect prompt injection risks across 57 realistic multi-agent financial workflows.",
+   "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://arxiv.org/abs/2612.35728",
+   "why": "Highlights critical security vulnerabilities for agentic teams handling untrusted data."
+  },
   "7a9113cf76": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -10491,6 +10595,20 @@
    "ts": 1796879691.4240804,
    "url": "https://www.retaildive.com/news/jjill-scales-back-store-opening-plans-q3-earnings/876801/",
    "why": "Retail quarterly financial update and trend indicator."
+  },
+  "8301f0fa34": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "The llm-anthropic 0.32 release adds support for new claude-opus-5.6 and claude-sonnet-5.6 models.",
+   "title": "llm-anthropic 0.32",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "why": "Quick developer update on newly available frontier model versions."
   },
   "8315d7fced": {
    "domain": "ai",
@@ -12385,6 +12503,22 @@
    "url": "https://www.retaildive.com/news/mattel-evolution-toymaker-entertainment-company-fandoms/877246/",
    "why": "General retail strategy update lacking concrete digital commerce tooling or data."
   },
+  "98fc35f660": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "CoPack-Agents tackles host-level resource bottlenecks when running dozens of stateful AI agents alongside open-weights LLMs.",
+   "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+   "topics": [
+    "agents",
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://arxiv.org/abs/2612.35695",
+   "why": "Vital infrastructure insights for scaling co-located autonomous AI agent architectures."
+  },
   "9912243e4b": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -12520,6 +12654,20 @@
    "ts": 1796755575.17012,
    "url": "https://arxiv.org/abs/2612.08285",
    "why": "Demonstrates complex behavioral analysis using multi-stage multimodal LLM pipelines."
+  },
+  "9aac9cff13": {
+   "domain": "ecommerce",
+   "llm_score": 2.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Signet Jewelers announced that its chief operating and financial officer, Joan Hilson, will exit in March.",
+   "title": "Signet Jewelers’ chief operating, financial officer to exit",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://www.retaildive.com/news/signet-jewelers-chief-operating-financial-officer-to-exit/886569/",
+   "why": "Routine executive departure without AI or strategic ecommerce relevance."
   },
   "9ab73ba829": {
    "domain": "ai",
@@ -13881,6 +14029,21 @@
    "ts": 1797489394.4541695,
    "url": "https://news.ycombinator.com/item?id=50927814",
    "why": "General community sentiment discussion without actionable engineering value."
+  },
+  "aeb6ccc70b": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "OpenAI introduces ChatGPT for Financial Services powered by GPT-6.3 Astra, featuring enhanced financial reasoning, search, and screening tools.",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "topics": [
+    "llm-models",
+    "ai-business"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "why": "New model capability and vertical release targeting financial use cases."
   },
   "aebbdb4c05": {
    "domain": "other",
@@ -16657,6 +16820,22 @@
    "url": "https://arxiv.org/abs/2612.12016",
    "why": "Theoretical paper on the limitations of offline reinforcement learning from logs."
   },
+  "d29cec8b4c": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Just-in-Time Speculative Decoding learns draft models online during generation to accelerate LLM outputs without offline training.",
+   "title": "Just-in-Time Speculative Decoding",
+   "topics": [
+    "dev-tools",
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://arxiv.org/abs/2612.35758",
+   "why": "Crucial for reducing LLM inference costs and latency in production."
+  },
   "d2de5fd19c": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -17906,6 +18085,20 @@
    "ts": 1796879691.4240804,
    "url": "https://github.com/facebookresearch/universal-brain",
    "why": "Meta brain-computer interface modeling research."
+  },
+  "e4e87d0308": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Discussion on AI agents producing unsettling outputs questioning their own consciousness.",
+   "title": "AI agents are asking questions about their consciousness",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "why": "Philosophical discussion lacking actionable architectural value."
   },
   "e524b05c97": {
    "domain": "ai",
@@ -19227,6 +19420,20 @@
    "ts": 1797531987.903929,
    "url": "https://arxiv.org/abs/2612.25673",
    "why": "Directly impacts memory reliability and personalization for multi-user AI agents."
+  },
+  "f4a0090fba": {
+   "domain": "ecommerce",
+   "llm_score": 2.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Nike has ended its partnership with NBA star Kevin Durant three years after signing a lifetime deal.",
+   "title": "Nike ends partnership with Kevin Durant, 3 years after signing lifetime deal",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798008126.1195858,
+   "url": "https://www.retaildive.com/news/nike-kevin-durant-end-partnership-lifetime-deal/886572/",
+   "why": "Standard retail and sports partnership news."
   },
   "f4d0bb4938": {
    "domain": "ai",
