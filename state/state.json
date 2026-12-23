@@ -72,6 +72,20 @@
    "url": "https://arxiv.org/abs/2612.30046",
    "why": "Primarily academic gaming simulation research."
   },
+  "008153d426": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers introduce the BIT-Corpus benchmark to evaluate LLM translation of Bangla idioms.",
+   "title": "Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.31653",
+   "why": "Niche evaluation paper focused on under-resourced language translation challenges."
+  },
   "009ee34a54": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -1562,6 +1576,20 @@
    "url": "https://openai.com/index/gpt-ada-physics",
    "why": "Demonstrates advanced frontier model capability on complex scientific research."
   },
+  "1649d17346": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Evaluates how small open language models perform on Spanish hate-speech detection across various data definitions.",
+   "title": "Can Small Language Models Detect Hate Speech? When Humans and Models Disagree",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.32045",
+   "why": "Narrow dataset evaluation study with limited general applicability."
+  },
   "164c1d5c01": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -1750,6 +1778,21 @@
    "ts": 1796777741.9137828,
    "url": "https://www.digitalcommerce360.com/2026/12/08/survey-shows-what-online-shoppers-value-in-personalization-and-customer-service/",
    "why": "Data-backed consumer preferences for retail AI applications."
+  },
+  "18ec4c3ba8": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers propose layer-asymmetric attention gating to edit LLM safety locally without full refusals.",
+   "title": "See but Don't Say: Layer-Asymmetric Attention Gating for LLM Safety Editing",
+   "topics": [
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.32019",
+   "why": "Practical alignment technique for controlling model behavior during generation."
   },
   "1938080b3b": {
    "domain": "other",
@@ -2604,6 +2647,20 @@
    "url": "https://arxiv.org/abs/2612.13894",
    "why": "Addresses human oversight challenges in software development workflows driven by coding agents."
   },
+  "21babb00ff": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Grammarly's parent company agreed to pay up to $3.5 million to settle a class-action lawsuit over an AI expert review feature using names without permission.",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "why": "Legal precedent regarding unauthorized use of expert identities in commercial AI writing features."
+  },
   "222c1f95b4": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -3172,6 +3229,20 @@
    "ts": 1796755575.17012,
    "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/",
    "why": "Highlights growing consumer adoption of conversational and agentic shopping tools."
+  },
+  "276844cee9": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study explores instruction leakage and evaluation metrics for AI text editing systems.",
+   "title": "Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.31887",
+   "why": "Incremental research on text editing evaluation methodologies."
   },
   "27a9cbe634": {
    "domain": "ai",
@@ -4045,6 +4116,21 @@
    "url": "https://openai.com/index/vulnerability-response-with-ai",
    "why": "Practical enterprise use of code models for security operations."
   },
+  "32d42c96a8": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Examines recovery-aware prompt injection where attackers strategically place exploits to survive agent cleanups.",
+   "title": "Prompt Injection That Survives Recovery in LLM Agents",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.31782",
+   "why": "Critical security insight for robust agent deployment and self-repair harnesses."
+  },
   "331b436307": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -4669,6 +4755,21 @@
    "url": "https://openai.com/index/introducing-gpt-live-1-2",
    "why": "Brings low-latency real-time multimodal capabilities to developer APIs."
   },
+  "3b00b0b12b": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes a privacy-first multi-agent virtual counselor using zero-retention architectures.",
+   "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.31537",
+   "why": "Demonstrates practical privacy patterns for sensitive agentic deployments."
+  },
   "3b16193d10": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -5228,6 +5329,20 @@
    "url": "https://arxiv.org/abs/2612.17474",
    "why": "Practical technique for managing large tool pools efficiently in agent deployments."
   },
+  "44a6b20459": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Investigates multi-LLM disagreement and selective prediction for biomedical ontology mapping reviews.",
+   "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.31608",
+   "why": "Domain-specific medical data mapping study with limited broader appeal."
+  },
   "44da750797": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -5553,6 +5668,21 @@
    "ts": 1796929350.1485882,
    "url": "https://www.modernretail.co/operations/best-buy-wants-to-lure-you-in-with-experiences/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Notable omnichannel retail experiment incorporating conversational AI touchpoints."
+  },
+  "4797b5d605": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "Cloudflare Blog",
+   "status": "pending",
+   "summary": "Cloudflare introduced Autonomous WAF, an AI-driven security tool that observes traffic behavior over time to detect multi-request attack campaigns.",
+   "title": "Introducing Autonomous WAF: The attack is in the pattern",
+   "topics": [
+    "policy-safety",
+    "infra-cost"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://blog.cloudflare.com/autonomous-waf/",
+   "why": "Highlights practical AI defenses against complex multi-step attacks often launched by automated agents."
   },
   "48321d77b9": {
    "domain": "ecommerce",
@@ -7205,6 +7335,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
    "why": "Useful MLOps tooling for catching regressions and optimizing inference costs in production."
   },
+  "5e752b8854": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers explore post-training open-weight vision-language models into native robot-use agents using online reinforcement learning.",
+   "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://huggingface.co/papers/2612.35146",
+   "why": "Explores reinforcement learning strategies to adapt small vision-language models for physical robot control."
+  },
   "5eea0b7192": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -7304,6 +7449,20 @@
    "ts": 1797618576.2876556,
    "url": "https://arxiv.org/abs/2612.27764",
    "why": "Demonstrates specialized causal reasoning agents for sensor data."
+  },
+  "60a578882f": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Diana calibrates per-token nulls to reduce false positives in membership inference attacks on fine-tuned LLMs.",
+   "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
+   "topics": [
+    "research"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.31696",
+   "why": "Useful security and privacy analysis for fine-tuned models."
   },
   "60c0e7ed2f": {
    "domain": "ai",
@@ -10230,6 +10389,21 @@
    "url": "https://arxiv.org/abs/2612.06759",
    "why": "Practical technique for improving inference-time LLM alignment without sacrificing model performance."
   },
+  "8369ef80bd": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "UniMixer-V2 introduces co-scaling of feature interaction and sequence modeling modules to improve recommender systems ranking models.",
+   "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+   "topics": [
+    "search-recsys",
+    "research"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://huggingface.co/papers/2612.34300",
+   "why": "Addresses a long-standing architectural separation bottleneck in recommendation system design."
+  },
   "8392378e24": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -10346,6 +10520,22 @@
    "ts": 1797311392.7139225,
    "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
    "why": "Important context regarding copyright practices and data acquisition for frontier AI labs."
+  },
+  "8426a1b67f": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "Zuora transitioned its incident-triage agent from proprietary models to the open-weight Qwen3.6-27B using production traces and Amazon SageMaker, significantly raising P2 incident recall.",
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "topics": [
+    "agents",
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "why": "Demonstrates practical production-grade agent optimization using open-weight models and RL traces."
   },
   "8467528618": {
    "domain": "ai",
@@ -11675,6 +11865,21 @@
    "url": "https://arxiv.org/abs/2612.19294",
    "why": "Uncovers critical safety and correctness risks when using LLMs inside automated build tools."
   },
+  "93c4d2c5cd": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "DeskEval-Slides provides a fine-grained evaluation benchmark for AI-generated presentation artifacts.",
+   "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.31455",
+   "why": "Useful evaluation benchmark for office workflow and artifact-generating agents."
+  },
   "940236a6ee": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -12317,6 +12522,21 @@
    "ts": 1796755575.17012,
    "url": "https://arxiv.org/abs/2612.08013",
    "why": "Practical look at privacy-compliant edge agent architectures for recruitment."
+  },
+  "9d03b11196": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "RealQ-Bench is a new evaluation benchmark designed to assess AI agents across 20 quantum laboratory workflows.",
+   "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://huggingface.co/papers/2612.34082",
+   "why": "Useful benchmark for measuring advanced agent capabilities in complex autonomous science tasks."
   },
   "9d1961df0a": {
    "domain": "ai",
@@ -14368,6 +14588,21 @@
    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
    "why": "Purely cultural commentary with no technical or ecommerce substance."
   },
+  "bb723fee12": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "WitnessPlay uses autonomous counterfactual discovery to outperform frontier judges in reasoning RLVR.",
+   "title": "WitnessPlay: Autonomous Counterfactual Discovery Outperforms Frontier Judges in Reasoning RLVR",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.32032",
+   "why": "Advances post-training methodologies for reasoning models using verifiable rewards."
+  },
   "bb7c53c0d7": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -14532,6 +14767,21 @@
    "ts": 1797234715.3391435,
    "url": "https://arxiv.org/abs/2612.17823",
    "why": "Novel developer technique allowing LLM agents to directly modify neural network weights."
+  },
+  "be1cb98f2a": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Digital Commerce 360",
+   "status": "pending",
+   "summary": "A review of online retail trends points to artificial intelligence and major marketplace dominance as key themes shaping the sector.",
+   "title": "2026’s biggest stories in online retail",
+   "topics": [
+    "ecommerce-trends",
+    "retail-ai"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://www.digitalcommerce360.com/2026/12/22/2026s-biggest-stories-in-online-retail/",
+   "why": "High-level retrospective on how AI dominated online retail discussions over the past year."
   },
   "be3cd8a122": {
    "domain": "ai",
@@ -14804,6 +15054,21 @@
    "ts": 1796777741.9137828,
    "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
    "why": "Retail brand performance update."
+  },
+  "c0efd3bb69": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "OpenAI details how safety cases are used to evaluate alignment, containment, and monitor training pauses.",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "why": "Important governance and safety methodology update from a frontier AI lab."
   },
   "c15b09212f": {
    "domain": "ai",
@@ -15279,6 +15544,20 @@
    "ts": 1797140118.0689414,
    "url": "https://huggingface.co/papers/2612.16893",
    "why": "Aims to better evaluate real-world image editing capabilities of multimodal models."
+  },
+  "c6aa4bbdcb": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "A retail strategy consultant discusses broader corporate purpose and long-term thinking.",
+   "title": "The Backroom: Looking at retail’s big picture in 2027 with Doug Stephens",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://www.retaildive.com/news/podcast-the-backroom-doug-stephens-2026-consumers-retailers-reflection/886341/",
+   "why": "Too high-level and lacks actionable AI or retail tech insights."
   },
   "c6af3db0a2": {
    "domain": "ecommerce",
@@ -16110,6 +16389,22 @@
    "ts": 1797813559.3974464,
    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
    "why": "Niche developer tooling, not directly relevant to LLM or ecommerce core topics."
+  },
+  "d1de6f71c3": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "A new coding agent skill translates natural language policy documents into validated Dogwood policies for Amazon Bedrock AgentCore.",
+   "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "why": "Shows how coding assistants can automate compliance and policy guardrails for agent runtimes."
   },
   "d1ea4ce071": {
    "domain": "ecommerce",
@@ -17934,6 +18229,22 @@
    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
    "why": "Insufficient text content provided."
   },
+  "ea938a8a6c": {
+   "domain": "ecommerce",
+   "llm_score": 8.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Beauty ecommerce platform Nice One replaced keyword search with intent-aware semantic search using Amazon Bedrock and OpenSearch for Arabic customers.",
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "topics": [
+    "retail-ai",
+    "search-recsys",
+    "ai-business"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "why": "Concrete ecommerce case study on migrating legacy search to modern LLM-based semantic search."
+  },
   "ea9c4bd2f1": {
    "domain": "ecommerce",
    "llm_score": 9.0,
@@ -18292,6 +18603,21 @@
    "ts": 1797826947.3748887,
    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
    "why": "Major lab policy update affecting model training workflows and developer usage terms."
+  },
+  "ef059b55ee": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS released a self-correcting Text-to-SQL agent template using semantic caching and the Strands Agents SDK on Amazon Bedrock.",
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "why": "Provides ready-to-deploy developer architecture for robust database querying via LLM agents."
   },
   "ef7d4dbb02": {
    "domain": "ai",
@@ -18709,6 +19035,18 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
    "why": "Notable legal challenge regarding LLM training data and copyright."
   },
+  "f50daf8f25": {
+   "domain": "ecommerce",
+   "llm_score": 2.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Target highlights its holiday marketing campaign featuring comedic actor Pat Regan.",
+   "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
+   "topics": [],
+   "ts": 1797985739.754038,
+   "url": "https://www.retaildive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886328/",
+   "why": "Pure marketing content without technical or strategic substance for builders."
+  },
   "f51b08f381": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -18978,6 +19316,22 @@
    "ts": 1796879691.4240804,
    "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
    "why": "Public tech debate unrelated to core AI builders or ecommerce."
+  },
+  "f82986db2b": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "D2-Omni introduces an open-source, low-latency multimodal full-duplex model with streaming visual representations.",
+   "title": "Can Your Large Language Model Play Rock Paper Scissors with You?",
+   "topics": [
+    "multimodal",
+    "open-source",
+    "llm-models"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.31981",
+   "why": "Relevant open-source release combining real-time speech and vision capabilities."
   },
   "f82d6d6775": {
    "domain": "ecommerce",
@@ -19359,6 +19713,21 @@
    "ts": 1797394076.1895406,
    "url": "https://huggingface.co/papers/2612.19433",
    "why": "Relevant open-source multimodal tooling updates for builders handling document perception."
+  },
+  "ffade32209": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Pirates of America is an open-source simulation environment for testing agentic systems in adversarial conflict scenarios.",
+   "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1797985739.754038,
+   "url": "https://arxiv.org/abs/2612.31562",
+   "why": "Interesting environment for stress-testing agent harnesses under imperfect information."
   },
   "ffbf30d93d": {
    "domain": "ecommerce",
