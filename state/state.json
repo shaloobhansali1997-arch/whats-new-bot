@@ -2518,6 +2518,22 @@
    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
    "why": "Legislative move targeting AI data center infrastructure growth."
   },
+  "1ece060bb9": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers demonstrate that a small 8B language model can successfully handle the planning role in a production incident-response pipeline using domain pretraining and reinforcement learning.",
+   "title": "Small Language Models as Autonomous Operational Agents",
+   "topics": [
+    "llm-models",
+    "agents",
+    "open-source"
+   ],
+   "ts": 1798115848.1068318,
+   "url": "https://arxiv.org/abs/2612.38017",
+   "why": "Proves small open-weight models can handle complex planning roles traditionally reserved for frontier models."
+  },
   "1ece27b2ab": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -5976,6 +5992,21 @@
    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
    "why": "Handy browser-level automation for developers and power users."
   },
+  "465312680f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A study on pseudonymized entity resolution using large language models to accurately match records across privacy-constrained datasets without leaving local environments.",
+   "title": "Pseudonymized entity resolution with large language models",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1798115848.1068318,
+   "url": "https://arxiv.org/abs/2612.38044",
+   "why": "Practical LLM approach for privacy-sensitive data matching in secure enterprise environments."
+  },
   "46743ac54e": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -6285,6 +6316,20 @@
    "ts": 1797361401.348604,
    "url": "https://www.retaildive.com/news/amazon-expands-rapid-thirty-minute-delivery-hundreds-markets/877359/",
    "why": "Major logistics and fulfillment capability expansion by the dominant retail marketplace."
+  },
+  "4a015eadab": {
+   "domain": "ecommerce",
+   "llm_score": 2.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Neighborhood Intelligence, the parent company of Bed Bath & Beyond, appointed Kenneth Walker as its new CFO.",
+   "title": "Bed Bath & Beyond parent company names CFO",
+   "topics": [
+    "marketplaces"
+   ],
+   "ts": 1798115848.1068318,
+   "url": "https://www.retaildive.com/news/bed-bath-beyond-neighborhood-intelligence-names-cfo/886713/",
+   "why": "Standard executive hiring news without strategic ecommerce or AI insights."
   },
   "4a027f04ee": {
    "domain": "ai",
@@ -15941,6 +15986,22 @@
    "url": "https://arxiv.org/abs/2612.06945",
    "why": "Explores security and data disclosure risks essential for multi-agent commercial ecosystems."
   },
+  "bafb9f6747": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers introduce WebsiteBench, a benchmark where AI agents spend up to 16 hours exploring and rebuilding full-stack websites via browser interaction without source code access.",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1798115848.1068318,
+   "url": "https://huggingface.co/papers/2612.39766",
+   "why": "Rigorous new benchmark for evaluating autonomous web-building and browser-exploration agent capabilities."
+  },
   "bb18d9852e": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -19632,6 +19693,21 @@
    "url": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
    "why": "Retail marketplace sales performance metrics."
   },
+  "e8a10b4eea": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A proposal for robot-use agents that continuously grow and maintain their own internal world model during task execution rather than relying solely on trial and error.",
+   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "topics": [
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1798115848.1068318,
+   "url": "https://huggingface.co/papers/2612.38306",
+   "why": "Advances agent architecture for environments where trial and error carries high risk."
+  },
   "e8a3a402c6": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -20535,6 +20611,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
    "why": "Direct infrastructure tooling improvement for optimizing production AI inference costs and performance."
   },
+  "f2b65fbecf": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers introduce MAS-Babel, an open-source library comparing multi-agent architectures against single reasoning models on theoretical physics and math benchmarks.",
+   "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798115848.1068318,
+   "url": "https://arxiv.org/abs/2612.38051",
+   "why": "Provides empirical data on whether multi-agent systems actually outperform single reasoning models."
+  },
   "f30c569d12": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -20979,6 +21070,20 @@
    "ts": 1797899491.187414,
    "url": "https://arxiv.org/abs/2612.30197",
    "why": "Crucial security and governance infrastructure for deploying autonomous tool-using agents safely."
+  },
+  "f6ac4f9c56": {
+   "domain": "other",
+   "llm_score": 3.0,
+   "source": "MIT Tech Review AI",
+   "status": "pending",
+   "summary": "An investigation examines how local investigators handle federal surveillance video concerning border deaths.",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798115848.1068318,
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "why": "Off-topic investigative journalism unrelated to AI or ecommerce."
   },
   "f6b4b9b5d8": {
    "domain": "ai",
