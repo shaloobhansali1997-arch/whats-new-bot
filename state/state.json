@@ -1409,6 +1409,21 @@
    "url": "https://arxiv.org/abs/2612.17673",
    "why": "Demonstrates advanced agentic search and structured memory patterns."
   },
+  "129fd909f8": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "SHARP is a multi-agent LLM pipeline that dynamically prices corporate bonds based on liquidity and market volatility.",
+   "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://arxiv.org/abs/2612.37911",
+   "why": "Practical application of agentic workflows in financial pricing and market uncertainty."
+  },
   "12ad480e3b": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -3818,6 +3833,20 @@
    "url": "https://arxiv.org/abs/2612.30583",
    "why": "Highlights benchmark saturation challenges and solutions for software engineering agents."
   },
+  "2a58bbae4c": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "Holiday shopping surveys show that over half of consumers delay finishing their purchases until December.",
+   "title": "Week of Christmas playing ‘outsized role’ this holiday season",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
+   "why": "Generic holiday shopping survey data with no direct relevance to AI or major ecommerce strategy."
+  },
   "2a6aa98b1d": {
    "domain": "ecommerce",
    "llm_score": 3.5,
@@ -4716,6 +4745,22 @@
    "ts": 1797913006.955046,
    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
    "why": "New frontier model releases with enhanced capabilities directly impact builder choices and workflows."
+  },
+  "354f1418ab": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Agent-Venus introduces intrinsically safe Mixture-of-Experts agents to balance capability and safety without heavy refusal taxes.",
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://huggingface.co/papers/2612.39625",
+   "why": "Relevant to builders scaling agentic tasks while managing safety alignment."
   },
   "35717aeeb7": {
    "domain": "ai",
@@ -6138,6 +6183,21 @@
    "url": "https://www.retaildive.com/news/stitch-fix-gains-sales-glp-1-weight-loss-boom/877077/",
    "why": "Retail strategy shift responding to broader consumer health and demographic trends."
   },
+  "488755306d": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Contrix outperforms frontier models on Brazilian Portuguese contract extraction while cutting inference costs by up to 95%.",
+   "title": "Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments",
+   "topics": [
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://arxiv.org/abs/2612.38005",
+   "why": "Demonstrates massive cost advantages of specialized extraction systems over general frontier models."
+  },
   "48c544a94b": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -6999,6 +7059,20 @@
    "url": "https://huggingface.co/papers/2612.18102",
    "why": "New evaluation benchmarks help assess the practical reliability of security auditing agents."
   },
+  "52e902b33b": {
+   "domain": "ai",
+   "llm_score": 2.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "The startup behind the Friend AI companionship pendant has repositioned its device as a premium experience costing $999 per month.",
+   "title": "Friend’s AI pendant is now $999 per month",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "why": "Niche consumer hardware pricing news with no relevance to technical AI or ecommerce infrastructure."
+  },
   "5325968aae": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -7271,6 +7345,21 @@
    "ts": 1797836145.994846,
    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
    "why": "Speculative community discussion lacking primary technical details."
+  },
+  "56e310d5ea": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Glass-Box Compaction represents agent working memory as graphs to explain and control compaction via edits.",
+   "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://arxiv.org/abs/2612.37982",
+   "why": "Offers better developer visibility and control over agent memory management."
   },
   "57107b47d8": {
    "domain": "ai",
@@ -8207,6 +8296,20 @@
    "url": "https://arxiv.org/abs/2612.31619",
    "why": "Enables cost-effective scaling of agentic workflows using open-source models."
   },
+  "62a5f10a4a": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "E-commerce brands utilized targeted SMS flash sales and personalized perks to drive holiday conversions.",
+   "title": "Brands leverage SMS for targeted holiday flash sales",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://www.modernretail.co/marketing/brands-holiday-revenue-sms-flash-sales/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Standard seasonal tactical update on retention and conversion strategies."
+  },
   "62ac0a4ffa": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -8221,6 +8324,21 @@
    "ts": 1797726049.6435144,
    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
    "why": "General year-end review of AI capability shifts."
+  },
+  "62e1938a51": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "See2Work benchmarks agents across 120 visual working tasks spanning nine occupational domains.",
+   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://huggingface.co/papers/2612.39200",
+   "why": "Useful evaluation standard for multi-step professional working agents."
   },
   "63ac3dcd48": {
    "domain": "ai",
@@ -12125,6 +12243,21 @@
    "url": "https://arxiv.org/abs/2612.19047",
    "why": "Critical methodological caution for evaluating frontier LLM capabilities accurately."
   },
+  "8ba0af6b29": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A three-level framework uses operational resolution records as free ground truth to evaluate multi-agent workflows.",
+   "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://arxiv.org/abs/2612.38007",
+   "why": "Solves production evaluation challenges using natural operational data."
+  },
   "8bb0ed783e": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -15880,6 +16013,21 @@
    "url": "https://huggingface.co/papers/2612.07271",
    "why": "Provides crucial evaluation frameworks for agents handling sensitive device operations and payments."
   },
+  "bb9c75c3b0": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Production Engineering Benchmark (PEB) grades AI agents on live production systems handling real-time user traffic.",
+   "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://arxiv.org/abs/2612.37838",
+   "why": "Addresses the critical gap between frozen benchmarks and real-world agent deployment."
+  },
   "bbd0e49b6e": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -17310,6 +17458,21 @@
    "url": "https://arxiv.org/abs/2612.35911",
    "why": "Expands open-weight multilingual model availability for European language enterprise developers."
   },
+  "ccfebf2767": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Lowe's has launched a venture capital program to invest in retail areas like e-commerce, loyalty, and supply chain.",
+   "title": "Lowe’s breaks into venture capital investing (again)",
+   "topics": [
+    "ecommerce-trends",
+    "ai-business"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Highlights ongoing retail tech investments from major big-box platforms."
+  },
   "cd03932848": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -18169,6 +18332,21 @@
    "ts": 1797877798.2459974,
    "url": "https://huggingface.co/papers/2612.30758",
    "why": "Improves scaling efficiency for 3D computer vision and reconstruction models."
+  },
+  "d776b157e8": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Memory as Program (MemAP) treats agent memories as executable code rather than advisory context.",
+   "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798094590.73902,
+   "url": "https://huggingface.co/papers/2612.38570",
+   "why": "Practical architectural improvement for LLM agent memory management."
   },
   "d7e1ba763c": {
    "domain": "ai",
