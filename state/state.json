@@ -573,6 +573,21 @@
    "url": "https://arxiv.org/abs/2612.17924",
    "why": "Helps catch errors mid-execution in complex multi-agent workflows."
   },
+  "09578c83a1": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "MedPreceptor is an external supervisor designed to monitor multi-turn medical consultations and prevent LLMs from repeating questions or reaching premature diagnoses. It decouples process supervision from the underlying model to ease reuse.",
+   "title": "MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://arxiv.org/abs/2612.36143",
+   "why": "Demonstrates advanced process supervision frameworks for multi-turn agentic workflows."
+  },
   "099f8dfab7": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2953,6 +2968,21 @@
    "url": "https://huggingface.co/papers/2612.21677",
    "why": "Addresses generalization challenges in embodied AI policy training."
   },
+  "2301db2839": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "VE-Coder places a general-purpose coding agent at the center of a video-editing workflow, combining video generation models with task-specific programs for grounded edits.",
+   "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://arxiv.org/abs/2612.36125",
+   "why": "Showcases practical agentic tool orchestration for complex multimodal generation tasks."
+  },
   "232351092e": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -5015,6 +5045,21 @@
    "ts": 1797234715.3391435,
    "url": "https://huggingface.co/papers/2612.18226",
    "why": "Improves how LLM agents leverage world models for better task decision-making."
+  },
+  "3ac06279d1": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Hacker News discussion compares Firecracker and GVisor for securing AI agent sandboxes.",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "topics": [
+    "dev-tools",
+    "agents"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "why": "Relevant infrastructure debate for safely executing code and tools within AI agent architectures."
   },
   "3aeade938f": {
    "domain": "ai",
@@ -8101,6 +8146,22 @@
    "ts": 1796879691.4240804,
    "url": "https://huggingface.co/papers/2612.06285",
    "why": "Tackles resource efficiency for device-controlling autonomous agents."
+  },
+  "6430fd4646": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers test twelve commercial voice agents against multi-turn spoken prompt injection attacks in customer service scenarios. The study highlights security vulnerabilities when voice bots handle sensitive tasks like cancellations and refunds.",
+   "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "retail-ai"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://arxiv.org/abs/2612.36128",
+   "why": "Crucial security insights for builders deploying customer-facing voice agents in retail and commerce."
   },
   "64509c1fae": {
    "domain": "ecommerce",
@@ -12131,6 +12192,21 @@
    "url": "https://arxiv.org/abs/2612.16747",
    "why": "Explores dynamic user preference updating, echoing previous reader interests in agent personalization."
   },
+  "8f0c787b04": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes a template-based framework using social deduction games to improve LLM social skills, negotiation, and strategic cooperation without large-scale annotated data.",
+   "title": "Social Deduction Games for LLM Social Skills Improvement",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://arxiv.org/abs/2612.36107",
+   "why": "Useful for advancing agentic negotiation and collaborative interaction capabilities."
+  },
   "8f1c82b2bf": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -14656,6 +14732,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
    "why": "Practical LLM implementation for conversational shopping and catalog retrieval."
   },
+  "b0b2b282de": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "The paper introduces BRIDGE, a brain regional identity-guided expert routing method for graph learning using LLMs to study psychiatric disorders.",
+   "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://arxiv.org/abs/2612.35823",
+   "why": "Too niche and lacks practical application to AI/LLMs or ecommerce systems."
+  },
   "b0d6f245ce": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -14945,6 +15035,21 @@
    "ts": 1797147681.9671662,
    "url": "https://huggingface.co/papers/2612.14114",
    "why": "Addresses reliability and alignment challenges in iterative self-play training."
+  },
+  "b50b032981": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Examines how internal neurons behave when a language model is repurposed as a retriever, analyzing interpretability for search and recommendation systems.",
+   "title": "Do Neurons Stay Clean When a Language Model Becomes a Retriever?",
+   "topics": [
+    "search-recsys",
+    "research"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://arxiv.org/abs/2612.36120",
+   "why": "Helps builders understand and debug LLM-based vector encoders used in semantic search and recsys."
   },
   "b58f395e0b": {
    "domain": "ai",
@@ -16287,6 +16392,21 @@
    "url": "https://huggingface.co/papers/2612.12272",
    "why": "Provides mechanistic insight into multimodal reasoning techniques."
   },
+  "c413be6f0e": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This study diagnoses Large Decision Models (LDMs) like Jev as zero-shot recommenders, evaluating how decision interfaces and input contexts affect ranking reliability and inference efficiency.",
+   "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+   "topics": [
+    "search-recsys",
+    "agents"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://arxiv.org/abs/2612.36042",
+   "why": "Directly impacts practitioners evaluating alternative LLM architectures for recommendation engines."
+  },
   "c42d354102": {
    "domain": "ai",
    "llm_score": 9.0,
@@ -17499,6 +17619,21 @@
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
    "why": "Broad commentary on AI's impact on cognitive problem-solving methods."
   },
+  "d47bd3e4e4": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Research explores whether an independent second model's agreement adds more reliable confidence scores than an LLM's self-assessed confidence.",
+   "title": "Peer Check: When a Second Model Beats Self-Assessed Confidence in Binary LLM Classifiers",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://arxiv.org/abs/2612.35918",
+   "why": "Useful research on improving classifier confidence scoring and reliability in LLM pipelines."
+  },
   "d4a931f13f": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -18678,6 +18813,21 @@
    "url": "https://arxiv.org/abs/2612.15956",
    "why": "Educational assessment focus is somewhat peripheral to core engineering workflows."
   },
+  "e5c5d5b1d4": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "New licensing and contractor rules for last-mile facilities under an NYC act could impact delivery speed, costs, and carrier options.",
+   "title": "NYC Act Could Change Ecommerce Delivery",
+   "topics": [
+    "payments-logistics",
+    "ecommerce-trends"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://www.practicalecommerce.com/nyc-act-could-change-ecommerce-delivery",
+   "why": "Important regulatory and logistics update affecting merchant fulfillment costs in major markets."
+  },
   "e5cad6e6a3": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -18748,6 +18898,22 @@
    "ts": 1797726049.6435144,
    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
    "why": "Off-topic gaming culture piece."
+  },
+  "e705705596": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A systematic study of decentralized agent swarms explores how communication and workspace mechanisms affect multi-agent collaboration across coding tasks.",
+   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+   "topics": [
+    "agents",
+    "research",
+    "open-source"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://huggingface.co/papers/2612.31265",
+   "why": "Helps builders understand design choices for multi-agent coordination and parallel inference."
   },
   "e72694ce5a": {
    "domain": "ai",
@@ -19743,6 +19909,21 @@
    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "why": "Domain-specific AI benchmark testing frontier capabilities."
   },
+  "f22071e5a2": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A neuro-symbolic framework for LLM agents playing social deduction games, focusing on belief tracking and planning under deception and uncertainty.",
+   "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://arxiv.org/abs/2612.36094",
+   "why": "Relevant research on multi-agent reasoning and belief tracking under uncertainty."
+  },
   "f237027e26": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -20438,6 +20619,21 @@
    "ts": 1797275384.5373504,
    "url": "https://arxiv.org/abs/2612.18038",
    "why": "Niche case study on managing chatbot user engagement and churn."
+  },
+  "f893644184": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "HPE built an AI-powered semantic layer on AWS Quick to let engineers query multicloud costs using natural language.",
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "topics": [
+    "retail-ai",
+    "infra-cost"
+   ],
+   "ts": 1798072283.0589087,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "why": "Demonstrates practical enterprise use of natural language interfaces for cloud financial management."
   },
   "f8dd5a9766": {
    "domain": "ai",
