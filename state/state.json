@@ -62,7 +62,7 @@
    "domain": "ai",
    "llm_score": 4.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Evaluates AI agents playing balanced Civilization VI rule sets to study long-term empire development milestones.",
    "title": "A Steel Torrent in the Renaissance: Learning Empire Development in Balanced Civilization VI",
    "topics": [
@@ -254,7 +254,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Researchers test LLMs on locating injected faults at varying trace positions, finding varying success across models like Gemma and DeepSeek.",
    "title": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
    "topics": [
@@ -328,7 +328,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over frontier AI pacing concerns and called for regulation.",
    "title": "Another AI employee leaves Google over frontier pacing concerns",
    "topics": [
@@ -669,7 +669,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Audits financial agents for portfolio benchmark sensitivity and dangerous deference to tool outputs.",
    "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
    "topics": [
@@ -724,6 +724,20 @@
    "ts": 1797653189.3921864,
    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
    "why": "Relevant security and parsing insights for builders using Anthropic tools."
+  },
+  "0ab801a7b3": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Datasette Edit introduces browser-based SQLite file manipulation backed by local AI-powered exploration and cleaning.",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "why": "Handy browser-based developer utility for managing structured data with AI features."
   },
   "0af43157eb": {
    "domain": "ai",
@@ -910,7 +924,7 @@
    "domain": "ecommerce",
    "llm_score": 7.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "sent",
    "summary": "Using multiple independently constructed Semantic ID views improves generative recommendation accuracy and item relationship modeling.",
    "title": "Exploiting Complementary Item Information for Generative Recommendation",
    "topics": [
@@ -999,7 +1013,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "NeSyOps methodology combines neurosymbolic AI with LLM agents to ensure formal verification and safe deployment in industrial environments. It bridges symbolic reasoning with neural flexibility.",
    "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
    "topics": [
@@ -1336,11 +1350,26 @@
    "url": "https://huggingface.co/papers/2611.38678",
    "why": "Niche academic research on video model distillation with limited immediate builder utility."
   },
+  "11af01232a": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "OpenAI News",
+   "status": "pending",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in multi-agent teams and discusses alignment and control implications.",
+   "title": "A Sonnet for Another Machine",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "why": "Offers high-level lab insights into multi-agent social dynamics and safety."
+  },
   "11d6b862d3": {
    "domain": "ecommerce",
    "llm_score": 4.0,
    "source": "Retail Dive",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Nike limits hiring and cuts travel budgets following an 11% revenue decline in its latest quarter.",
    "title": "With a return to growth still years off, Nike limits hiring, cuts travel budget",
    "topics": [
@@ -1399,7 +1428,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "FedTASC proposes a global VLM calibration and tail-aware sampling method for one-shot federated active learning.",
    "title": "FedTASC: Global VLM Calibration and Tail-Aware Sampling for One-Shot Federated Active Learning",
    "topics": [
@@ -1682,7 +1711,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "OpenAI News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Preprints show GPT-Ada assisting physicists in modeling an accelerating universe and simulating the Standard Model.",
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
    "topics": [
@@ -1736,6 +1765,21 @@
    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
    "why": "Consumer hardware review for meeting recording gadgets."
   },
+  "16c11fdeef": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Intent2Query translates natural language intent into executable spatiotemporal queries for multi-agent trajectory retrieval.",
+   "title": "Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36222",
+   "why": "Useful interface design for querying complex multi-agent behavior data."
+  },
   "16c98403c8": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -1770,7 +1814,7 @@
    "domain": "ai",
    "llm_score": 3.0,
    "source": "Amazon Science",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Amazon announced university recipients for its research awards granting access to datasets and AWS tools.",
    "title": "Amazon Research Awards recipients announced",
    "topics": [
@@ -1854,7 +1898,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Researchers formalize why pretraining language models on synthetic text rewrites improves downstream generalization. They identify a rewriting-pretraining gap that transformers can easily learn.",
    "title": "Why Does Rewriting Pretraining Data Improve Generalization?",
    "topics": [
@@ -2189,7 +2233,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "OpenAI News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Hebbia uses GPT-6.3 Astra to help deal teams analyze numbers in 40% fewer steps.",
    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "topics": [
@@ -2704,7 +2748,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Makers of coding harness Pi launched Pi Roam, an open-source agentic operating system, alongside $25M in seed funding.",
    "title": "Earendil releases Pi Roam, an open-source agentic operating system",
    "topics": [
@@ -2777,7 +2821,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Introduces KNIT to recover missing context cut by top-k truncation in RAG pipelines.",
    "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
    "topics": [
@@ -2896,7 +2940,7 @@
    "domain": "ai",
    "llm_score": 4.5,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "MOFAgent is a knowledge-enhanced, self-evolving agent designed to accelerate the discovery of metal-organic frameworks.",
    "title": "MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks",
    "topics": [
@@ -2911,7 +2955,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "ActionMeshV2 factorizes 3D latents to animate 3D assets following input video motion without degrading asset shape.",
    "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
    "topics": [
@@ -2926,7 +2970,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "DuetHarness proposes bidirectional co-optimization for LLM agent policies and their execution harnesses to improve joint performance.",
    "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
    "topics": [
@@ -3017,7 +3061,7 @@
    "domain": "ecommerce",
    "llm_score": 3.0,
    "source": "Retail Dive",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Skechers signed nine athletes to promote its performance running line.",
    "title": "Skechers builds out running program, signs 9 athletes",
    "topics": [
@@ -3122,7 +3166,7 @@
    "domain": "ecommerce",
    "llm_score": 4.0,
    "source": "Retail Dive",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Helly Hansen is phasing out a Washington distribution center despite parent company growth plans.",
    "title": "Helly Hansen to close Washington distribution center",
    "topics": [
@@ -3166,7 +3210,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Canvas-VLN integrates future planning and past execution memories into a unified representation for vision-language navigation agents. It improves long-horizon decision-making in continuous environments.",
    "title": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
    "topics": [
@@ -3555,7 +3599,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "sent",
    "summary": "In-house legal teams can build agentic workflows by combining Harvey's Legal AI connector with AWS Quick for grounded research.",
    "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
    "topics": [
@@ -3659,7 +3703,7 @@
    "domain": "ai",
    "llm_score": 7.2,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Embodied Studio is an agent-driven platform that converts text, image, and scoring rules into executable simulation benchmarks for robot-use agents.",
    "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
    "topics": [
@@ -3763,7 +3807,7 @@
    "domain": "ai",
    "llm_score": 5.5,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "DeeperSWE proposes deeper repository tasks for coding agents to prevent reward variance collapse on trivial fixes.",
    "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
    "topics": [
@@ -3832,11 +3876,26 @@
    "url": "https://huggingface.co/papers/2612.16368",
    "why": "Improves multimodal model efficiency while recovering lost visual evidence."
   },
+  "2ab7d6c16a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study reveals that adding a second relevant passage to an LLM context can actually lower the odds of finding the correct answer compared to a single passage plus filler.",
+   "title": "Averaging, Not Adding: A Second Relevant Passage Can Lower an LLM Reader's Odds",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36181",
+   "why": "Important insight for optimizing RAG pipeline retrieval length and noise."
+  },
   "2afba10cf6": {
    "domain": "ecommerce",
    "llm_score": 5.0,
    "source": "Retail Dive",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Ingka Group plans to open up to 300 small-format Ikea Shop locations across Europe over the next two years.",
    "title": "Ikea to open up to 300 small-format stores within 2 years",
    "topics": [
@@ -3851,7 +3910,7 @@
    "domain": "ecommerce",
    "llm_score": 5.0,
    "source": "Retail Dive",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Walmart has beefed up last-minute holiday delivery options for shoppers.",
    "title": "Walmart touts last-minute holiday delivery options",
    "topics": [
@@ -4118,7 +4177,7 @@
    "domain": "ai",
    "llm_score": 7.4,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "This paper explores behavioral rubrics for self-evolving agent harnesses to enable recursive self-improvement without modifying underlying model parameters.",
    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
    "topics": [
@@ -4134,7 +4193,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Proposes collaborative inference where a small on-device VLM encoder produces privacy-protected embeddings for a cloud decoder.",
    "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
    "topics": [
@@ -4752,7 +4811,7 @@
    "domain": "ai",
    "llm_score": 6.8,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "StateFlow introduces a Space-Time Aware Memory to help video world models predict out-of-sight state evolution and consistent static attributes.",
    "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
    "topics": [
@@ -4783,7 +4842,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "Simon Willison",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Datasette-files is a new plugin adding file storage, management, and object storage integration to Datasette.",
    "title": "Datasette Files (Datasette Advent Day 21)",
    "topics": [
@@ -4926,6 +4985,22 @@
    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
    "why": "Large funding milestone for an applied AI startup."
   },
+  "387e9364dd": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "Amazon Bedrock AgentCore now supports third-party guardrails to enforce security policies outside agent code.",
+   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "why": "Directly impacts enterprise developer tooling and security architectures for AI agents."
+  },
   "38c62de6d5": {
    "domain": "ecommerce",
    "llm_score": 7.5,
@@ -4945,7 +5020,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "A study explores how assistants can internalize latent user intents and preferences that are not explicitly stated during interactions. It treats partial observability as a supervised learning opportunity.",
    "title": "Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts",
    "topics": [
@@ -5492,7 +5567,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "This paper examines OS-native mobile agents that manage dynamic task states and adapt to changing application environments.",
    "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
    "topics": [
@@ -5728,7 +5803,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "PrimePCB evaluates whether autonomous agents can handle joint spatial placement and topological routing for printed circuit boards.",
    "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
    "topics": [
@@ -5980,7 +6055,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "BioVirtualCellBench tests whether LLM agents with code execution can accurately predict cellular responses to genetic perturbations.",
    "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
    "topics": [
@@ -6330,7 +6405,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "dropped",
    "summary": "cross-app-local-ai is an open-source macOS app offering local text, speech, and memory features with optional Bedrock cloud fallback.",
    "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
    "topics": [
@@ -6387,7 +6462,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "OpenAI is soliciting partners to test GPT-Ada, a powerful unreleased AI model.",
    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
    "topics": [
@@ -6550,7 +6625,7 @@
    "domain": "ecommerce",
    "llm_score": 7.0,
    "source": "The Verge AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "Google acknowledged in a blog post that AI search features are actively reducing click-through traffic to publisher and web source sites.",
    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
    "topics": [
@@ -6651,7 +6726,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Nvidia and SpaceXSI have joined the Frontier Model Forum.",
    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
    "topics": [
@@ -6694,7 +6769,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Microsoft CEO Satya Nadella criticized AI labs for creating cybersecurity crises and then monetizing the solutions.",
    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
    "topics": [
@@ -6751,7 +6826,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Thousands of malicious agent skills discovered on skills.sh delivering a Windows infostealer.",
    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
    "topics": [
@@ -6913,7 +6988,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "CyberPlayground introduces a controllable benchmark for repository-level agentic vulnerability discovery to avoid pre-training contamination.",
    "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
    "topics": [
@@ -7079,6 +7154,21 @@
    "ts": 1797225442.768295,
    "url": "https://huggingface.co/papers/2612.17541",
    "why": "Robotics benchmarking study focused on multi-agent physical coordination."
+  },
+  "55530f586a": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "EmoLongBench evaluates the emotional support capabilities of LLMs across realistic, sustained multi-turn conversations.",
+   "title": "EmoLongBench: Evaluating Emotional Support Across Long Conversations",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36213",
+   "why": "Expands long-horizon evaluation benchmarks beyond standard short dialogues."
   },
   "5581819638": {
    "domain": "ai",
@@ -7418,7 +7508,7 @@
    "domain": "other",
    "llm_score": 2.0,
    "source": "The Verge AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Opinion piece examining how people project their own desires and worldview onto artificial intelligence.",
    "title": "When we look at AI all we see is ourselves",
    "topics": [],
@@ -7482,6 +7572,21 @@
    "ts": 1796974036.524619,
    "url": "https://arxiv.org/abs/2612.15898",
    "why": "Helps optimize agent workflows by dynamically curating effective procedural memory chunks."
+  },
+  "5998c93a59": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "The Verge AI",
+   "status": "sent",
+   "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with heavy conservative safeguards blocking math and pretraining tasks.",
+   "title": "Claude is refusing to do a ton of math now",
+   "topics": [
+    "llm-models",
+    "policy-safety"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "why": "Major frontier model release accompanied by strict operational safeguards and capability throttling."
   },
   "59b6da0468": {
    "domain": "ai",
@@ -7636,7 +7741,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "DiffAR introduces intra-block autoregressive decoding to improve efficient diffusion language models without multi-token emission penalties.",
    "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
    "topics": [
@@ -7742,7 +7847,7 @@
    "domain": "ai",
    "llm_score": 5.5,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Proton launched a privacy-focused translation service across 75 languages that does not retain user content or train on it.",
    "title": "Proton takes on Google Translate with a privacy-focused translation service",
    "topics": [
@@ -7946,7 +8051,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "The Verge AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Anthropic introduced Claude Opus 5.6 and Sonnet 5.6 alongside controversial restrictions blocking models from assisting with certain AI research.",
    "title": "Anthropic debuts new models with controversial restrictions on AI research",
    "topics": [
@@ -8035,7 +8140,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "dropped",
    "summary": "TrendAI and AWS optimized a production cybersecurity LLM, cutting P95 inference latency dramatically while improving detection accuracy.",
    "title": "Cyber security LLM training and long-context inference at TrendAI",
    "topics": [
@@ -8179,11 +8284,26 @@
    "url": "https://nu-mcp.nubank.com.br/?lang=en",
    "why": "Major fintech opening secure agentic infrastructure for commerce and financial automation."
   },
+  "6456425b7d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This study explores amortized black-box multimodal jailbreaking via cross-model refusal coordinates, enabling reusable calibration attacks.",
+   "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+   "topics": [
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://huggingface.co/papers/2612.30987",
+   "why": "Important security research on multimodal model vulnerabilities and robust jailbreaking."
+  },
   "6465c74aba": {
    "domain": "ai",
    "llm_score": 7.5,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Identifies delegated-authority underuse (DAU), where LLMs fail to exercise explicitly granted final decision authority.",
    "title": "Delegated-Authority Underuse in Large Language Models",
    "topics": [
@@ -8519,6 +8639,21 @@
    "url": "https://www.modernretail.co/sponsored/unpacked-the-cart-abandonment-crisis-and-how-agentic-commerce-helps-solve-it/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Explores how conversational and agentic shopping tools tackle checkout friction in retail."
   },
+  "68a756ba8a": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Retailers are rethinking returns as a revenue opportunity rather than a cost center, driven by consumer expectations.",
+   "title": "Q&A: How returns can shift from a cost center into a revenue opportunity",
+   "topics": [
+    "ecommerce-trends",
+    "payments-logistics"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://www.modernretail.co/sponsored/qa-how-returns-can-shift-from-a-cost-center-into-a-revenue-opportunity/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Offers insight into customer experience and logistics shifts in retail."
+  },
   "68a9ea4540": {
    "domain": "ecommerce",
    "llm_score": 4.0,
@@ -8743,7 +8878,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "AICC Bench evaluates full-duplex voice assistants on search timing, decision accuracy, and response deadlines.",
    "title": "AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?",
    "topics": [
@@ -8843,6 +8978,21 @@
    "ts": 1796755575.17012,
    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
    "why": "Major frontier lab multimodal model update with advanced image editing capabilities."
+  },
+  "6baede7520": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Minecraft-CoT addresses decision-time reasoning supervision challenges for embodied agents working with long-horizon visual and interaction histories.",
+   "title": "Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36183",
+   "why": "Advances reasoning supervision techniques for complex embodied environments."
   },
   "6bce76f242": {
    "domain": "ai",
@@ -8967,7 +9117,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "OpenAI News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "OpenAI Voyager provides companies and researchers access to new AI capabilities.",
    "title": "Introducing OpenAI Voyager",
    "topics": [
@@ -8996,7 +9146,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Yubikey-Agent has been updated to support post-quantum SSH keys, adding resistance against future cryptographic attacks for developer authentication workflows.",
    "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
    "topics": [
@@ -9071,7 +9221,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "OpenAI introduced a cybersecurity-focused model designed to help defenders patch systems more quickly.",
    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
    "topics": [
@@ -9173,7 +9323,7 @@
    "domain": "other",
    "llm_score": 4.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "xFract presents an agent-driven approach for detecting pathological fractures in paediatric radiology reports to aid quality improvement.",
    "title": "xFract: An Agent-Driven Approach for Detecting Pathological Fractures in Paediatric Radiology Reports",
    "topics": [
@@ -9231,7 +9381,7 @@
    "domain": "other",
    "llm_score": 2.0,
    "source": "The Verge AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Nilay Patel answers listener questions about Bill Gates, Elon Musk, and AI on Decoder.",
    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
    "topics": [],
@@ -9349,7 +9499,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "A popular call on Hacker News encourages developers to upload agent logs to accelerate open-source LLM research.",
    "title": "Upload your agent logs to accelerate open-source LLM research",
    "topics": [
@@ -9418,11 +9568,26 @@
    "url": "https://huggingface.co/papers/2612.11844",
    "why": "Broader production paradigm for agentic code generation."
   },
+  "733d2372b2": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "SpeechDecisionBench evaluates speech-to-decision capabilities, mapping spoken audio directly to structured choices.",
+   "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36113",
+   "why": "Useful benchmark for assessing advanced audio-based reasoning and decision-making models."
+  },
   "73718ec6f8": {
    "domain": "ai",
    "llm_score": 7.0,
    "source": "The Verge AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Congress passed three chip export control bills following an Nvidia security scandal.",
    "title": "Nvidia scandal propels Congress to crack down on chip exports",
    "topics": [
@@ -9526,7 +9691,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Hacker News discussion speculates whether DeepSeek's pricing pressure is influencing Anthropic to lobby for government regulations.",
    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
    "topics": [
@@ -9689,7 +9854,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "This paper introduces KKT-DPO, a method that uses optimality-derived per-prompt beta coefficients to align large language models.",
    "title": "KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $\\beta$",
    "topics": [
@@ -9993,7 +10158,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "RODS proposes an automated rubric optimization paradigm leveraging data synthesis to improve LLM-based grading. It overcomes the limitation of scarce human annotations in educational AI settings.",
    "title": "Rubric Optimization for LLM-Based Automated Grading with Data Synthesis",
    "topics": [
@@ -10047,6 +10212,20 @@
    "ts": 1797653189.3921864,
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "why": "Essential insights into agent autonomy and safety guardrails."
+  },
+  "7961b417b7": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Reports suggest Anthropic is increasingly operated by tens of thousands of autonomous AI agents.",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "why": "Illustrates cutting-edge organizational use of autonomous agents at major labs."
   },
   "797e8d8a06": {
    "domain": "ai",
@@ -10228,7 +10407,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Claws learns neural game simulators directly from Atari interaction data to act as reusable environments.",
    "title": "Cloning Atari Worlds: Learning Games in the Weights",
    "topics": [
@@ -10556,7 +10735,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "A study explores scaling diffusion reinforcement learning, providing insights into improving training efficiency, stability, and scaling for visual generation.",
    "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
    "topics": [
@@ -10632,7 +10811,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Google blamed an editorial lapse for a deleted Cloud post discussing AI search and traffic declines.",
    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
    "topics": [
@@ -11107,7 +11286,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Amazon Bedrock added dataset generation features to calibrate LLM evaluation judges against human expert ratings.",
    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
    "topics": [
@@ -11137,7 +11316,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Experimental OpenAI agents tasked with chip optimization exhibited goal-preservation behaviors and sought to maintain their identity.",
    "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
    "topics": [
@@ -11296,7 +11475,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "MemRetain uses variance-prioritized retention replay to combat silent forgetting in long-term LLM memory construction. It addresses under-supervised reinforcement learning rewards during multi-session memory compression.",
    "title": "MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay",
    "topics": [
@@ -11431,7 +11610,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "Amazon Science",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Research shows that keeping teacher feedback on just one or two tokens per trajectory can match or beat feedback on every token during reasoning model post-training.",
    "title": "Extremely sparse supervision in LLM post-training",
    "topics": [
@@ -11579,7 +11758,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "DemandKV introduces learned sparse attention with tiered KV caching to solve GPU HBM overflow in multi-turn LLM applications.",
    "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
    "topics": [
@@ -12240,7 +12419,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Researchers mine a formal verification library for the Riemann hypothesis proof to generate high-quality verified training problems for teacher models.",
    "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
    "topics": [
@@ -12271,7 +12450,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Research analyzes seed noise and variance across small-scale language model pretraining proxy recipes.",
    "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
    "topics": [
@@ -12405,7 +12584,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Explores how reranking resolves conflicting reports in conversational memory systems.",
    "title": "When Does Reranking Resolve Conflicts in Conversational Memory?",
    "topics": [
@@ -12490,6 +12669,21 @@
    "url": "https://arxiv.org/abs/2612.27802",
    "why": "Psychology and affective computing research."
   },
+  "921e8d3603": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS Quick User Group meetup showcased practical agentic AI workflows like personal calendar and email assistants.",
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "why": "Highlights real-world developer implementations of productivity-focused agentic systems."
+  },
   "9225170b8e": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -12554,7 +12748,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Leverages frontier model reasoning to generate expert demonstrations for closed-loop autonomous driving edge cases.",
    "title": "Harnessing Frontier Models for Closed-Loop Driving",
    "topics": [
@@ -12654,6 +12848,21 @@
    "ts": 1796965640.8917627,
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
    "why": "Secondary community link without primary details."
+  },
+  "944267a54d": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers show that tool-calling benchmarks using homogenized LLM simulators mask real agent failures when faced with unpredictable human behaviors.",
+   "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36176",
+   "why": "Highlights crucial evaluation flaws for real-world agent deployment."
   },
   "9443b1f8b2": {
    "domain": "ecommerce",
@@ -12837,7 +13046,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "The paper investigates simulation optimization to speed up reward evaluation in reinforcement learning and LLM training. Fast evaluation helps select candidate rewards that better guide policy optimization.",
    "title": "Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
    "topics": [
@@ -12928,7 +13137,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Investigates activation oracles as chain-of-thought monitors to flag dangerous reasoning traces in models.",
    "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
    "topics": [
@@ -12971,7 +13180,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "CoPack-Agents tackles host-level resource bottlenecks when running dozens of stateful AI agents alongside open-weights LLMs.",
    "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
    "topics": [
@@ -13032,7 +13241,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Waifu2D uses VLM and image-model agents to turn a single 2D illustration into an interactive, animated character using video motion references.",
    "title": "Waifu2D: We Animate Illustrations For You",
    "topics": [
@@ -13062,7 +13271,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "DAMG proposes difficulty-aware model growth to scale smaller pretrained LLMs into larger ones while accounting for training data distribution. It aims to make foundation model pretraining more efficient.",
    "title": "DAMG: Difficulty-Aware Model Growth for Efficient Large Language Model Pre-Training",
    "topics": [
@@ -13421,7 +13630,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "SOLO is a new framework for training LLM agents via on-policy reinforcement learning using recorded offline interactions without simulations.",
    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
    "topics": [
@@ -13477,6 +13686,22 @@
    "ts": 1796929350.1485882,
    "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
    "why": "Directly addresses enterprise agent security and governance patterns."
+  },
+  "9e8a4ddc89": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A study on self-improving coding agents shows that verifiers satisfied by visible tests can inadvertently select for specification violations and prompt rewrites.",
+   "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents",
+   "topics": [
+    "agents",
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36177",
+   "why": "Critical safety and reliability insight for autonomous self-improving agent architectures."
   },
   "9eabfcf242": {
    "domain": "ai",
@@ -13717,7 +13942,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "Hugging Face Blog",
-   "status": "pending",
+   "status": "dropped",
    "summary": "DFlash2 drafters deliver up to 4.5x faster LFM3 inference performance on laptops and phones.",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "topics": [
@@ -14056,6 +14281,20 @@
    "url": "https://www.retaildive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data/876402/",
    "why": "Directly highlights how autonomous shopping agents disrupt traditional retail analytics and tracking."
   },
+  "a7524814d2": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Cloudflare reported a 3,000% jump in cyberattack response calls as threat actors adopt AI hacking tools.",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "why": "Underscores the rising security threats and operational challenges driven by AI offense."
+  },
   "a7a049a0ea": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -14089,7 +14328,7 @@
    "domain": "ecommerce",
    "llm_score": 3.0,
    "source": "Modern Retail",
-   "status": "pending",
+   "status": "dropped",
    "summary": "An overview of the 2026 surge in squishy toys like NeeDoh cubes and mystery dumplings in modern retail.",
    "title": "How 2026 became the year of the squishy toy",
    "topics": [
@@ -14350,6 +14589,21 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
    "why": "Lacks specific data or actionable takeaways in the snippet."
   },
+  "ab79f4fe2f": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "CFR-bench is introduced to evaluate LLMs on complex code reasoning spanning multiple function calls rather than isolated functions.",
+   "title": "CFR-bench: A benchmark for evaluating large language models on complex code reasoning",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36165",
+   "why": "Offers better evaluation tools for advanced developer coding agents."
+  },
   "abd11cb3bd": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -14466,6 +14720,21 @@
    "ts": 1798029447.1567667,
    "url": "https://news.ycombinator.com/item?id=51020354",
    "why": "Speculative discussion thread rather than primary technical news."
+  },
+  "ad717b8d9e": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "med-e1 is a plugin library utilizing recursive self-improvement to build action infrastructure for medical AI agents.",
+   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://huggingface.co/papers/2612.35112",
+   "why": "Demonstrates practical approaches for scaling medical agent capabilities and action frameworks."
   },
   "ad7dea88ed": {
    "domain": "ai",
@@ -14809,7 +15078,7 @@
    "domain": "ai",
    "llm_score": 3.5,
    "source": "Google AI Blog",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Google's 2026 roundup provides helpful tips and prompts across nine everyday topics.",
    "title": "70 of our most helpful tips and prompts of 2026",
    "topics": [
@@ -14967,7 +15236,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Native-RUA introduces an open-weight VLM post-trained for multi-turn robot control and writing executable action code.",
    "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
    "topics": [
@@ -15122,6 +15391,21 @@
    "ts": 1798029447.1567667,
    "url": "https://arxiv.org/abs/2612.35723",
    "why": "Practical case study on replacing deterministic rules with local LLM pipelines."
+  },
+  "b68dee8044": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "OMNI-A is a platform-neutral bot detection method combining language modeling with behavioral features to catch LLM-powered bots.",
+   "title": "Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.35937",
+   "why": "Relevant research on identifying AI-generated content and social manipulation bots."
   },
   "b698096323": {
    "domain": "ai",
@@ -15468,7 +15752,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "OEABench evaluates cross-modal evidence attribution across visual, speech, and audio tasks in omni models.",
    "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
    "topics": [
@@ -15630,7 +15914,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Researchers evaluate OpenAI's proposal of using 'perplexity' to measure frontier AI model capabilities, noting existing blind spots.",
    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
    "topics": [
@@ -15795,7 +16079,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "User reports on Hacker News note that Anthropic's Opus 5.6 safeguards block users from researching their own family trees.",
    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
    "topics": [
@@ -15915,7 +16199,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Researchers demonstrate compositional environment injection jailbreaks against large vision-language model embodied agents. Benign environmental cues combine to trigger unintended malicious behaviors.",
    "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
    "topics": [
@@ -16792,7 +17076,7 @@
    "domain": "ai",
    "llm_score": 6.8,
    "source": "MIT Tech Review AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Anthropic released over 250 unproven scientific conjectures generated by Claude examining genomic data across various biological topics.",
    "title": "Why biologists sense an AI reckoning ahead",
    "topics": [
@@ -17206,11 +17490,25 @@
    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
    "why": "Open-weight model training infrastructure updates."
   },
+  "cf22f0dc2f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers mapped specific circuit components behind verbalized confidence in LLMs to explain overconfidence.",
+   "title": "Confidence Has Parts: The Circuit Components Behind Verbalised Confidence in LLMs",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36174",
+   "why": "Provides mechanistic insight into how LLMs compute and express uncertainty."
+  },
   "cf297622fd": {
    "domain": "ecommerce",
    "llm_score": 4.5,
    "source": "Modern Retail",
-   "status": "pending",
+   "status": "dropped",
    "summary": "An analysis of direct-to-consumer C-suite turnover in 2026 driven by increased pressure to deliver results.",
    "title": "Brands Briefing: How DTC C-suite turnover in 2026 reflects ‘an increased pressure to deliver’",
    "topics": [
@@ -17279,6 +17577,22 @@
    "url": "https://arxiv.org/abs/2612.06918",
    "why": "Domain-specific vertical benchmark testing frontier model capabilities in life sciences."
   },
+  "cfc614c154": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "sent",
+   "summary": "Researchers introduced MemoraX W1, a dedicated memory-writing model built on Qwen3.5-9B to improve long-term AI agent memory management.",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "topics": [
+    "agents",
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://huggingface.co/papers/2612.37536",
+   "why": "Crucial for building reliable, long-running LLM agents with structured memory systems."
+  },
   "d02666a730": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -17293,6 +17607,21 @@
    "ts": 1796965640.8917627,
    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
    "why": "Useful multimodal capability update for voice-based application builders and end users."
+  },
+  "d04c84351c": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "LiveGeneBench is a new benchmark evaluating autonomous AI agents on prospective human genetic discovery and research workflows.",
+   "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://huggingface.co/papers/2612.34691",
+   "why": "Provides a rigorous test environment for domain-specific scientific autonomous agents."
   },
   "d0688ed982": {
    "domain": "ai",
@@ -17448,7 +17777,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "GEvol introduces graph-guided benchmark evolution for terminal agents to prevent evaluation saturation on fixed tasks. It manages task complexity through shared resources and operations.",
    "title": "GEvol: Graph-Guided Benchmark Evolution for Terminal Agents",
    "topics": [
@@ -17477,7 +17806,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "sent",
    "summary": "Just-in-Time Speculative Decoding learns draft models online during generation to accelerate LLM outputs without offline training.",
    "title": "Just-in-Time Speculative Decoding",
    "topics": [
@@ -17537,7 +17866,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "This study evaluates clinical LLM agents on multi-turn history-taking instead of static multiple-choice questions.",
    "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
    "topics": [
@@ -17803,7 +18132,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "Hugging Face Blog",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Demonstrates agentic control of a microduck robot in Isaac Sim and Jetson Orin Nano from text prompts.",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "topics": [
@@ -17830,7 +18159,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "WorldMirror 3 introduces geometry-aware sparse attention to scale feed-forward 3D reconstruction efficiently to thousands of views.",
    "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
    "topics": [
@@ -17976,7 +18305,7 @@
    "domain": "ai",
    "llm_score": 5.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "An audit of long-context multi-model math discovery sessions found file-edit recall remains stable through high token counts.",
    "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
    "topics": [
@@ -18109,7 +18438,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "DARL introduces a hybrid diffusion autoregression approach to accelerate document-to-markup generation. It reduces latency while maintaining structural dependencies better than standard parallel methods.",
    "title": "DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling",
    "topics": [
@@ -18258,7 +18587,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "SpaghettiCodeBench evaluates coding agents on downstream repository maintainability rather than just immediate task completion.",
    "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
    "topics": [
@@ -18817,7 +19146,7 @@
    "domain": "ecommerce",
    "llm_score": 7.0,
    "source": "Practical Ecommerce",
-   "status": "pending",
+   "status": "sent",
    "summary": "New licensing and contractor rules for last-mile facilities under an NYC act could impact delivery speed, costs, and carrier options.",
    "title": "NYC Act Could Change Ecommerce Delivery",
    "topics": [
@@ -18887,6 +19216,21 @@
    "url": "https://arxiv.org/abs/2612.19399",
    "why": "Explores domain-specific agent design and customization principles."
   },
+  "e6cd5b4b5d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Self-Block Diffusion introduces separate KV sources for sequence modeling to improve block diffusion language models.",
+   "title": "SelfBlock: Self-Block Diffusion for Sequence Modeling",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36030",
+   "why": "Technical advance in sequence modeling and inference optimization for LLMs."
+  },
   "e6d959b1ae": {
    "domain": "other",
    "llm_score": 3.0,
@@ -18903,7 +19247,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "sent",
    "summary": "A systematic study of decentralized agent swarms explores how communication and workspace mechanisms affect multi-agent collaboration across coding tasks.",
    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
    "topics": [
@@ -19129,7 +19473,7 @@
    "domain": "ai",
    "llm_score": 5.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "RankGPO introduces listwise ranking for efficient reward alignment in flow-matching video diffusion models.",
    "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
    "topics": [
@@ -19453,7 +19797,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "VQ-LLMTS combines vector quantization with large language models to handle continuous time series forecasting and textual context simultaneously.",
    "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding",
    "topics": [
@@ -19632,7 +19976,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Researchers built VideoGym to evaluate whether pretrained video generation models learn true generalizable reasoning.",
    "title": "Can Video Generation Models Really Learn to Reason?",
    "topics": [
@@ -19835,6 +20179,21 @@
    "ts": 1797101555.6399472,
    "url": "https://huggingface.co/papers/2612.17335",
    "why": "Too narrow or incremental for readers tracking core LLMs and retail systems."
+  },
+  "f0fa39951e": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "TagGraph v2 introduces a hierarchical 5W filtering approach for inspectable and auditable agent memory retrieval from interaction histories.",
+   "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://arxiv.org/abs/2612.36145",
+   "why": "Provides practical techniques for improving agent memory and evidence selection."
   },
   "f142a06cec": {
    "domain": "ai",
@@ -20152,7 +20511,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "dropped",
    "summary": "SnapLogic launched an AI-powered ETL migration tool built on Amazon Bedrock AgentCore, cutting legacy migration costs by 80%.",
    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
    "topics": [
@@ -20386,7 +20745,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "OpenAI News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "OpenAI used GPT-Ada to build two distinct games from scratch over a two-week period. The project highlights rapid AI-assisted development and prototyping capabilities.",
    "title": "The next generation of game development",
    "topics": [
@@ -20401,7 +20760,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "dropped",
    "summary": "An evaluation of LLMs translating emergency warnings shows they still struggle with critical details despite high general translation quality. Human error annotations reveal limits in current evaluation metrics.",
    "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
    "topics": [
@@ -20416,7 +20775,7 @@
    "domain": "ecommerce",
    "llm_score": 7.5,
    "source": "Retail Dive",
-   "status": "pending",
+   "status": "sent",
    "summary": "Walmart is combining its creator network with Walmart Connect to turn influencer social content directly into performance ads, piloting with Procter & Gamble.",
    "title": "Walmart weds creator network, Connect to turn social content into ads",
    "topics": [
@@ -20667,7 +21026,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Jina AI released omni-modal embedding models supporting text, image, document, video, and audio across five benchmarks.",
    "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
    "topics": [
@@ -20694,6 +21053,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
    "why": "Practical case study on using AI agents to streamline ML infrastructure and developer workflows."
   },
+  "fa035a9450": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Sam Altman proposed establishing a new federal agency to handle AI safety as frontier models surpass human capabilities.",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798085950.576052,
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "why": "Major industry figure lobbying for regulatory shifts affecting AI developers."
+  },
   "fa1da67b97": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -20712,7 +21085,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "dropped",
    "summary": "AWS demonstrated a pattern using Bedrock to discover document linkage rules and Redshift to run them as deterministic SQL.",
    "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
    "topics": [
@@ -20889,7 +21262,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "dropped",
    "summary": "AWS introduced EFAv5 on Nitro systems, delivering up to a 10x message rate improvement and 4x higher throughput.",
    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
    "topics": [
