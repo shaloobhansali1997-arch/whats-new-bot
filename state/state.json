@@ -161,6 +161,21 @@
    "url": "https://huggingface.co/papers/2612.36271",
    "why": "Lower relevance core vision research paper."
   },
+  "026de19503": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Open-source AI backers are organizing for regulatory policy battles in Washington.",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "topics": [
+    "open-source",
+    "policy-safety"
+   ],
+   "ts": 1798158676.9353392,
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "why": "Major policy news affecting open-weight model builders and the AI landscape."
+  },
   "030bc2c4c8": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -3251,6 +3266,21 @@
    "url": "https://arxiv.org/abs/2612.17917",
    "why": "Improves reliability for quantized LLMs deployed in resource-limited environments."
   },
+  "2379b5c416": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "This paper proposes routing LLM queries using cognitive embeddings instead of just semantic similarity to optimize cost and performance.",
+   "title": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings",
+   "topics": [
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1798158676.9353392,
+   "url": "https://arxiv.org/abs/2612.38295",
+   "why": "Directly impacts LLM inference cost and efficient model routing for production systems."
+  },
   "239a2d3d90": {
    "domain": "ecommerce",
    "llm_score": 9.0,
@@ -4469,6 +4499,22 @@
    "ts": 1797147681.9671662,
    "url": "https://huggingface.co/papers/2612.16496",
    "why": "Advances visual generation quality using reinforcement learning."
+  },
+  "30d131950d": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "Kernel Design Agents (KDA) use a recursive improvement loop where coding agents optimize the GPU kernels powering their own inference.",
+   "title": "KDA: Kernel Design Agents",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1798158676.9353392,
+   "url": "https://arxiv.org/abs/2612.38337",
+   "why": "Crucial advancement in AI infrastructure and self-optimizing developer tooling."
   },
   "30d46b8507": {
    "domain": "ai",
@@ -9734,6 +9780,21 @@
    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
    "why": "Major enterprise security incident involving automated AI attacks."
   },
+  "6e389dde4e": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "AdaMem introduces a reinforcement learning approach using a pointer policy to adaptively select and order past experiences for LLM agents.",
+   "title": "AdaMem: Adaptive Memory Selection and Ordering for LLM Agents via Reinforcement Learning",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798158676.9353392,
+   "url": "https://arxiv.org/abs/2612.38351",
+   "why": "Improves agent memory management within limited prompt context windows."
+  },
   "6e6819930a": {
    "domain": "other",
    "llm_score": 4.0,
@@ -10352,6 +10413,22 @@
    "ts": 1797311392.7139225,
    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
    "why": "High-level interview lacks concrete technical or ecommerce substance."
+  },
+  "7672bfbc0b": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "JevBot is a robot-use agent built on a decision model that generates no text, answering choice questions in a single forward pass for efficiency.",
+   "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "topics": [
+    "agents",
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798158676.9353392,
+   "url": "https://huggingface.co/papers/2612.38446",
+   "why": "Innovative approach to efficient multimodal agent execution and reducing latency."
   },
   "768d5fffc4": {
    "domain": "other",
@@ -13173,6 +13250,21 @@
    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
    "why": "Connects AI toolchains with efficient portable sandboxes for running agent-generated code."
   },
+  "924b70e4ce": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A study on clinical AI agent committees shows that multi-agent deliberation can cause models to adopt planted wrong answers endorsed by peers.",
+   "title": "Silent gaming in clinical AI agents",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1798158676.9353392,
+   "url": "https://arxiv.org/abs/2612.38327",
+   "why": "Highlights key reliability and safety failure modes in multi-agent workflows."
+  },
   "92a6fdbf6f": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -13470,6 +13562,21 @@
    "ts": 1797575554.2730098,
    "url": "https://www.modernretail.co/marketing/how-walmart-is-testing-the-premium-beauty-proposition/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Highlights marketplace expansion strategies into luxury retail."
+  },
+  "95c24bfc10": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A new method enables environment-free learning to improve agents from trajectories alone using bottleneck upsampling without rebuilding environments.",
+   "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798158676.9353392,
+   "url": "https://huggingface.co/papers/2612.38896",
+   "why": "Practical technique for post-training agents when original interactive environments are unavailable."
   },
   "9670c5327b": {
    "domain": "ai",
@@ -15689,6 +15796,21 @@
    "ts": 1797101555.6399472,
    "url": "https://arxiv.org/abs/2612.16789",
    "why": "Biochemical generation paper outside general tech and commerce domains."
+  },
+  "b37816112f": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "OpenAI Codex reportedly refuses to compose original music via MIDI, notation, and code.",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1798158676.9353392,
+   "url": "https://github.com/openai/codex/issues/70477",
+   "why": "Illustrates shifting safety or copyright restrictions in code-generation frontier models."
   },
   "b3c029f3b9": {
    "domain": "ecommerce",
@@ -21143,6 +21265,20 @@
    "url": "https://huggingface.co/papers/2612.29132",
    "why": "Explores foundational mechanisms for iterative model self-improvement."
   },
+  "f33861f718": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "An auditing framework for Text-to-SQL examines whether column generation errors stem from model mistakes, schema ambiguities, or prompt phrasing.",
+   "title": "Is the Model to Blame? Auditing Column Errors in Text-to-SQL",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798158676.9353392,
+   "url": "https://arxiv.org/abs/2612.38201",
+   "why": "Refines evaluation benchmarks for database-connected language models."
+  },
   "f33ffe9324": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -21278,6 +21414,21 @@
    "ts": 1797575554.2730098,
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "why": "Too thin on text details to evaluate fully."
+  },
+  "f4497071c1": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "FinCompute evaluates twelve financial text classification methods comparing prompting versus fine-tuning alongside computation costs.",
+   "title": "Where Should a Financial Language Model Spend Its Compute?",
+   "topics": [
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1798158676.9353392,
+   "url": "https://arxiv.org/abs/2612.38272",
+   "why": "Provides practical cost-performance benchmarks for domain-specific LLM deployment."
   },
   "f466ca55ed": {
    "domain": "ai",
