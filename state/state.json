@@ -251,6 +251,21 @@
    "url": "https://huggingface.co/papers/2612.12662",
    "why": "Narrow evaluation utility for video generation tooling."
   },
+  "049b85d443": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Omni-Agent is an open-source framework allowing LLMs to perceive and reason over arbitrary modalities like 3D scans and seismic data without training.",
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1798201836.5145295,
+   "url": "https://huggingface.co/papers/2612.35524",
+   "why": "Extends agent multimodal perception to unconventional data formats without retraining models."
+  },
   "04b1c17c4f": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -4428,6 +4443,21 @@
    "url": "https://arxiv.org/abs/2612.27947",
    "why": "Brings rigorous clarity to ML research reporting standards."
   },
+  "2e74ed178a": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers show that GraphRAG-style triplets can be indexed and retrieved inside standard text search engines without graph databases.",
+   "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
+   "topics": [
+    "dev-tools",
+    "search-recsys"
+   ],
+   "ts": 1798201836.5145295,
+   "url": "https://arxiv.org/abs/2612.40121",
+   "why": "Simplifies production RAG architecture by avoiding the need for dedicated graph databases."
+  },
   "2e75e39e5d": {
    "domain": "other",
    "llm_score": 3.0,
@@ -6574,6 +6604,21 @@
    "url": "https://www.modernretail.co/operations/best-buy-wants-to-lure-you-in-with-experiences/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Notable omnichannel retail experiment incorporating conversational AI touchpoints."
   },
+  "478721b0ed": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "RSI-Galaxy introduces a recursive self-improvement framework that unifies and optimizes agent harnesses, prompts, and memory structures.",
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798201836.5145295,
+   "url": "https://huggingface.co/papers/2612.41368",
+   "why": "Advances autonomous agent architectures and self-improving tool-use loops."
+  },
   "4797b5d605": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -8076,6 +8121,21 @@
    "ts": 1797467432.3359706,
    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
    "why": "Notable regulatory and legal maneuverings targeting AI labs."
+  },
+  "57ea0589c8": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "An empirical study on conversational memory finds that cross-encoder reranking significantly improves answer accuracy under tight token budgets.",
+   "title": "What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval",
+   "topics": [
+    "agents",
+    "search-recsys"
+   ],
+   "ts": 1798201836.5145295,
+   "url": "https://arxiv.org/abs/2612.40094",
+   "why": "Provides practical optimization tactics for conversational assistant memory and retrieval."
   },
   "57f715b733": {
    "domain": "other",
@@ -13876,6 +13936,21 @@
    "ts": 1797480443.538903,
    "url": "https://arxiv.org/abs/2612.23587",
    "why": "Practical case study on local, privacy-compliant document translation workflows."
+  },
+  "95301c1b13": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A new method compresses all KV cache layers 64-72x into a shared 2 KB int4 code, dramatically reducing memory overhead.",
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+   "topics": [
+    "infra-cost",
+    "llm-models"
+   ],
+   "ts": 1798201836.5145295,
+   "url": "https://huggingface.co/papers/2612.40502",
+   "why": "Massively cuts long-context inference memory bottlenecks and hardware costs for builders."
   },
   "95555c4fae": {
    "domain": "ecommerce",
@@ -21768,6 +21843,21 @@
    "ts": 1798029447.1567667,
    "url": "https://arxiv.org/abs/2612.35709",
    "why": "Domain-specific foundation model demonstrating practical deployment in quantitative finance."
+  },
+  "f23f87c396": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Analysis reveals that search agents often output part of the correct answer in their initial queries before receiving search results.",
+   "title": "A Good Hunch: Search Agents Write Part of the Answer Before They See a Result",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798201836.5145295,
+   "url": "https://arxiv.org/abs/2612.40000",
+   "why": "Sheds light on internal search reasoning patterns in language models."
   },
   "f24469fce2": {
    "domain": "ai",
