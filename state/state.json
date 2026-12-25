@@ -486,6 +486,21 @@
    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
    "why": "Political scrutiny of chipmakers with limited technical or builder relevance."
   },
+  "06d65145c2": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "PixRenderer proposes a VAE-free streaming generative reference renderer to improve video generation speed and controllability.",
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://huggingface.co/papers/2612.41443",
+   "why": "Improves real-time visual rendering efficiency for interactive environments."
+  },
   "073b68dd7f": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -2012,6 +2027,21 @@
    "url": "https://www.retaildive.com/news/kohls-last-minute-holiday-shoppers-deals-extended-hours/886054/",
    "why": "Standard seasonal retail promotional news."
   },
+  "17eb4b7ccf": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "GeoTENET introduces a plan-execute-review framework to separate workflow planning errors from execution errors in geospatial agents.",
+   "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.39907",
+   "why": "Improves debugging and reliability for complex, multi-step agentic workflows."
+  },
   "180239027b": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -2116,6 +2146,21 @@
    "url": "https://huggingface.co/papers/2612.38500",
    "why": "Improves training methods for real-time conversational voice and video AI assistants."
   },
+  "19ae94870f": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "MoRA-World is a hybrid neural simulator combining video generation with explicit 3D guidance to help robots practice and learn safely.",
+   "title": "MoRA-World: A World Robots Can Practice In",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://huggingface.co/papers/2612.40964",
+   "why": "Offers simulated training environments for embodied AI and physical agents."
+  },
   "19c6a327d7": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -2212,6 +2257,21 @@
    "ts": 1797640172.3054066,
    "url": "https://hamel.dev/blog/posts/benchmarks/",
    "why": "Community critique on evaluating LLM capabilities reliably."
+  },
+  "1ac5fc03ce": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "PeerEval is an open toolkit and leaderboard that ranks large language models using peer review aggregated with PRD Peer Rank.",
+   "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.39779",
+   "why": "Offers an alternative evaluation method to reduce single-judge bias in LLM benchmarks."
   },
   "1ad955abc8": {
    "domain": "ai",
@@ -2422,6 +2482,21 @@
    "ts": 1797445660.7785382,
    "url": "https://arxiv.org/abs/2612.23433",
    "why": "Improves real-world RL critic learning using frontier VLM guidance."
+  },
+  "1cf455f981": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Multivac-RSI introduces a platform for general recursive self-improvement using a unified loop and gate for evolutionary algorithms.",
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://huggingface.co/papers/2612.39353",
+   "why": "Advances self-improving agent architectures for autonomous task execution."
   },
   "1d334f1fc6": {
    "domain": "other",
@@ -2743,6 +2818,21 @@
    "url": "https://huggingface.co/papers/2612.29253",
    "why": "Relevant developer tooling and RL approach for automated coding assistants."
   },
+  "1f025b68f6": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "ALET evaluates tool-calling capabilities in Turkish conversations across multiple language model configurations.",
+   "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.39880",
+   "why": "Provides localized benchmarks for functional tool use in non-English contexts."
+  },
   "1f0daf73b1": {
    "domain": "ecommerce",
    "llm_score": 5.0,
@@ -2878,6 +2968,21 @@
    "ts": 1797913006.955046,
    "url": "https://arxiv.org/abs/2612.30546",
    "why": "Advances training techniques and reinforcement learning for coding and terminal agents."
+  },
+  "209c14c97a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "LLaVA-OneVision-2.5 presents 4B and 9B multimodal models that unify offline and streaming video understanding with full frame rates.",
+   "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://huggingface.co/papers/2612.38897",
+   "why": "Provides efficient vision models suitable for real-time computer-use and embodied agents."
   },
   "20b5bffd8c": {
    "domain": "ai",
@@ -4560,6 +4665,21 @@
    "ts": 1797567251.1060216,
    "url": "https://arxiv.org/abs/2612.25630",
    "why": "Shows practical agent tooling for complex optimization and programming tasks."
+  },
+  "30eead0b8b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "QuickGameBench evaluates real-time AI systems against humans across 20 browser games without pausing the environment.",
+   "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.40075",
+   "why": "Benchmarks low-latency reactive capabilities crucial for real-time agent execution."
   },
   "31333bd81b": {
    "domain": "ai",
@@ -7632,6 +7752,21 @@
    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
    "why": "Reflects venture capital scaling trends in enterprise AI software modernization."
   },
+  "558a6cc2c7": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "The paper explores planning algorithms for autonomous agents acting in finite-state systems with non-deterministic actions and no state observability.",
+   "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.40123",
+   "why": "Advances foundational decision-making theory for autonomous agents under uncertainty."
+  },
   "55b36af04b": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -7822,6 +7957,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06578",
    "why": "Useful infrastructure optimization for reducing large language model training costs."
+  },
+  "576328b8c7": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers show that extracting a static token table from a router recovers most of a routed FFN's performance gains.",
+   "title": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain",
+   "topics": [
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.39962",
+   "why": "Suggests ways to simplify and optimize model routing architectures for lower inference latency."
   },
   "57752613ef": {
    "domain": "ai",
@@ -8317,6 +8467,21 @@
    "ts": 1798029447.1567667,
    "url": "https://arxiv.org/abs/2612.35812",
    "why": "Practical approach for addressing data scarcity in multilingual LLM training."
+  },
+  "5b8895fbfc": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Spatial Coding First Exam evaluates the metric-space spatial coding capabilities of vision-language models across various environments.",
+   "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://huggingface.co/papers/2612.39846",
+   "why": "Benchmarks spatial reasoning and 3D scene reconstruction capabilities in frontier models."
   },
   "5b88d023a8": {
    "domain": "ai",
@@ -10193,6 +10358,21 @@
    "url": "https://huggingface.co/papers/2612.11568",
    "why": "Addresses communication friction and collaborative costs in conversational AI workflows."
   },
+  "723b4c3043": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study evaluates local LLMs on consumer Macs, finding they approach cloud accuracy but struggle with long contexts.",
+   "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
+   "topics": [
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.39960",
+   "why": "Highlights local deployment trade-offs for privacy-sensitive development."
+  },
   "72b587d96c": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -11177,6 +11357,20 @@
    "ts": 1796713052.9609683,
    "url": "https://huggingface.co/papers/2612.05429",
    "why": "Shows significant latency and capability improvements for real-time generative video models."
+  },
+  "7cb98c2562": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This study tests whether language model agents can infer training data properties directly from the weights of biological sequence models.",
+   "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.39780",
+   "why": "Explores advanced weight-inspection capabilities for specialized domain models."
   },
   "7cd4eaa9f5": {
    "domain": "ai",
@@ -12910,6 +13104,21 @@
    "url": "https://arxiv.org/abs/2612.16233",
    "why": "Relevant to managing state and long-horizon agent workflows over weeks or months."
   },
+  "8cedc7ed0d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A controlled comparison shows that world action models (WAMs) outperform vision-language-action models (VLAs) on most robotic tasks.",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://huggingface.co/papers/2612.41454",
+   "why": "Informs architectural choices for building effective robotic action policies."
+  },
   "8cf416be3e": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -13756,6 +13965,21 @@
    "ts": 1798172517.715593,
    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
    "why": "Light commentary on agent behavior quirks rather than technical or market-moving news."
+  },
+  "95dc4fce68": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Human-Venus introduces a framework for identity-aware human understanding in images and videos, focusing on individual actions.",
+   "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://huggingface.co/papers/2612.32047",
+   "why": "Enhances detailed multi-person behavior tracking for complex video analysis."
   },
   "9670c5327b": {
    "domain": "ai",
@@ -17774,6 +17998,21 @@
    "url": "https://arxiv.org/abs/2612.19303",
    "why": "Relevant for builders simulating human behavior and agents in societal scenarios."
   },
+  "c6f08e8446": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper analyzes camera redirection limitations in video models and highlights current evaluation gaps in dynamic scenes.",
+   "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://huggingface.co/papers/2612.41441",
+   "why": "Assesses the reliability of video generation models under trajectory changes."
+  },
   "c787554bca": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -18486,6 +18725,21 @@
    "ts": 1797964299.1631215,
    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
    "why": "Crucial security data on emerging agentic cyber attack vectors."
+  },
+  "cf6e610fc6": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "The paper proposes combining knowledge distillation and noise contrastive estimation loss to build robust, fast multi-domain language models.",
+   "title": "Domain Robust, Fast, And Compact Neural Language Models",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.39947",
+   "why": "Aids in efficient multi-domain model training for resource-constrained environments."
   },
   "cf7e75c039": {
    "domain": "ecommerce",
@@ -20892,6 +21146,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
    "why": "Major enterprise production case study for multi-agent support automation."
   },
+  "eabb06de47": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "HandyMem is an on-device conversational memory system for edge devices that avoids costly LLM calls on its write path.",
+   "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.39825",
+   "why": "Reduces inference costs and latency for edge-based AI assistants."
+  },
   "eac6358bcb": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -21574,6 +21843,21 @@
    "ts": 1798115848.1068318,
    "url": "https://arxiv.org/abs/2612.38051",
    "why": "Provides empirical data on whether multi-agent systems actually outperform single reasoning models."
+  },
+  "f2e7e6b231": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "BV-SALA is an open-core SDK and gateway for the verifiable measurement of cost savings in LLM applications.",
+   "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.39856",
+   "why": "Provides engineering tooling to accurately track and verify LLM optimization ROI."
   },
   "f30c569d12": {
    "domain": "ai",
@@ -22577,6 +22861,21 @@
    "ts": 1796801323.7856557,
    "url": "https://arxiv.org/abs/2612.11856",
    "why": "Addresses critical degradation issues in self-modifying agent architectures."
+  },
+  "ff03cc8345": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "MateriAl is a virtual characterization engineer agent designed for short fiber-reinforced composites using physics-based simulations.",
+   "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798181157.8889508,
+   "url": "https://arxiv.org/abs/2612.39837",
+   "why": "Demonstrates domain-specific agentic simulations relying on physics rules over cloud scale."
   },
   "ff4c7873c4": {
    "domain": "ecommerce",
