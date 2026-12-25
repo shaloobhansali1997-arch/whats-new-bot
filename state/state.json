@@ -950,6 +950,21 @@
    "url": "https://huggingface.co/papers/2612.10884",
    "why": "Crucial study on scaling agent memory and experience transfer well beyond standard context windows."
   },
+  "0c8ca8f19c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Presents Archive Porting, using logged prompts and scores to maintain activation-based safety monitors across model updates.",
+   "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+   "topics": [
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1798223368.0827603,
+   "url": "https://arxiv.org/abs/2612.40172",
+   "why": "Solves safety monitor degradation caused by model fine-tuning and editing."
+  },
   "0ccd895e96": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -2363,6 +2378,21 @@
    "url": "https://arxiv.org/abs/2612.37883",
    "why": "Expands open preference datasets for underrepresented African languages."
   },
+  "1b8169900b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces LiveDraft, a training-free speculative revision method for streaming vision-language inference.",
+   "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798223368.0827603,
+   "url": "https://arxiv.org/abs/2612.40183",
+   "why": "Improves efficiency for real-time video and UI-based vision-language model deployments."
+  },
   "1bc77b047c": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -3326,6 +3356,21 @@
    "ts": 1796842180.2313273,
    "url": "https://arxiv.org/abs/2612.11792",
    "why": "Evaluates the actual utility of coordinate-based visual reasoning in multimodal models."
+  },
+  "23389019f2": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces SlopBench to stress test recursive revisions in open-ended domains where evaluators share blind spots.",
+   "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1798223368.0827603,
+   "url": "https://arxiv.org/abs/2612.40127",
+   "why": "Highlights failure modes when frontier models act as both optimizer and evaluator."
   },
   "2343c14ddc": {
    "domain": "ecommerce",
@@ -4382,6 +4427,21 @@
    "ts": 1797489394.4541695,
    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
    "why": "Regulatory and policy shifts affecting AI deployment in education."
+  },
+  "2dd9556936": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces a closed-loop simulator for real-time omni agents handling simultaneous audio, video, and action streams.",
+   "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1798223368.0827603,
+   "url": "https://arxiv.org/abs/2612.40251",
+   "why": "Essential for evaluating real-time, interactive multimodal agents in complex environments."
   },
   "2dea53f276": {
    "domain": "ecommerce",
@@ -5646,6 +5706,21 @@
    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
    "why": "Relevant to regulatory compliance and safety reporting for AI models."
   },
+  "3b68e81b3f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces AAC-Bench to evaluate whether voice agents can use surrounding environmental audio as behavioral context.",
+   "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1798223368.0827603,
+   "url": "https://arxiv.org/abs/2612.40235",
+   "why": "Advances proactive voice agent design by testing acoustic context integration."
+  },
   "3b71120326": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -5751,6 +5826,21 @@
    "ts": 1796704435.7626834,
    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
    "why": "Provides administrative control over LLM usage within Datasette deployments."
+  },
+  "3cbd52fb1c": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Examines how natural language shapes working state across LLM agent handoffs and multi-stage collaborations.",
+   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798223368.0827603,
+   "url": "https://arxiv.org/abs/2612.40097",
+   "why": "Directly impacts how developers design reliable multi-agent system state management."
   },
   "3ce54a81c8": {
    "domain": "ecommerce",
@@ -15263,6 +15353,21 @@
    "url": "https://huggingface.co/papers/2612.39608",
    "why": "Offers insight into architectural inductive biases for improving LLM reasoning performance."
   },
+  "a606fa3835": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Presents RSIBench, a benchmark testing whether AI agents can improve their own harnesses and generalize the gains.",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798223368.0827603,
+   "url": "https://huggingface.co/papers/2612.41450",
+   "why": "Explores recursive self-improvement loops for agent development harnesses."
+  },
   "a60ac911e7": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -17855,6 +17960,21 @@
    "url": "https://arxiv.org/abs/2612.19228",
    "why": "Novel architectural exploration for sub-billion parameter language model reasoning."
   },
+  "c4096ca692": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Shows that chain-of-thought reasoning helps multimodal LLMs maintain accuracy across degraded images.",
+   "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798223368.0827603,
+   "url": "https://arxiv.org/abs/2612.40152",
+   "why": "Provides practical insights into improving visual spatial reasoning under poor image conditions."
+  },
   "c409d3906c": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -17984,6 +18104,21 @@
    "ts": 1797015564.3344162,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
    "why": "Highlights consumer privacy friction and user pushback against default AI data harvesting."
+  },
+  "c5749e815f": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Explores how natural language is used to carry working state across stages during LLM agent handoffs.",
+   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798223368.0827603,
+   "url": "https://huggingface.co/papers/2612.40097",
+   "why": "Crucial for understanding context management and multi-agent coordination architectures."
   },
   "c58dc2e61b": {
    "domain": "other",
@@ -22540,6 +22675,21 @@
    "ts": 1796879691.4240804,
    "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
    "why": "Public tech debate unrelated to core AI builders or ecommerce."
+  },
+  "f7e09e7eff": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Presents a benchmark for evaluating coding agents on 3D game creation under changing user requirements.",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798223368.0827603,
+   "url": "https://huggingface.co/papers/2612.41291",
+   "why": "Measures multi-turn coding agent robustness and requirement tracking."
   },
   "f81a521d2e": {
    "domain": "ai",
