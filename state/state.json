@@ -4416,6 +4416,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
    "why": "Demonstrates major efficiency and accuracy gains for multi-agent architectures using reinforcement learning."
   },
+  "2b4425a3c1": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "The paper introduces R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression using geometric anchors.",
+   "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798309439.6074445,
+   "url": "https://huggingface.co/papers/2612.37025",
+   "why": "Niche 3D computer vision research with limited direct application to current LLM or ecommerce workflows."
+  },
   "2b54b79156": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -4518,6 +4532,21 @@
    "ts": 1797489394.4541695,
    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
    "why": "Regulatory and policy shifts affecting AI deployment in education."
+  },
+  "2dd5cb59a3": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on Superintelligence 1, a state-of-the-art frontier reasoning language model with 72.9M parameters.",
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798309439.6074445,
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "why": "Details new developments in state-of-the-art reasoning language models."
   },
   "2dd9556936": {
    "domain": "ai",
@@ -6296,6 +6325,21 @@
    "ts": 1797999484.1458943,
    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
    "why": "Example of consumer hardware shifting toward agentic commerce and high-tier pricing."
+  },
+  "41c9732105": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "OmniSpeak is a unified framework that jointly localizes visible speakers and predicts speaking activity directly from full-frame video using audio-visual synchronization.",
+   "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798309439.6074445,
+   "url": "https://huggingface.co/papers/2612.35372",
+   "why": "Specialized audio-visual research with little direct impact on text/multimodal commerce applications."
   },
   "427c5cab29": {
    "domain": "ecommerce",
@@ -9071,6 +9115,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
    "why": "Enables end-to-end agentic commerce with built-in buyer approval and multi-provider support."
   },
+  "5f9ddc63f2": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "PhysBarrier-WM presents a three-layer control and safety-shield architecture addressing failure modes in GPU-parallel controllers for contact-rich manipulation.",
+   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798309439.6074445,
+   "url": "https://huggingface.co/papers/2612.41052",
+   "why": "Robotics and control systems focus, off-target for standard AI and ecommerce priorities."
+  },
   "5fbbe50d14": {
    "domain": "other",
    "llm_score": 2.0,
@@ -10086,6 +10144,21 @@
    "url": "https://openai.com/index/is-insurance-the-answer",
    "why": "Thought-provoking governance concept for frontier agent safety."
   },
+  "6b4cd57652": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper reformulates knowledge distillation as a conditional generative problem called CondKD, offering a flexible framework for student-teacher representation.",
+   "title": "Knowledge Distillation as Conditional Generation",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798309439.6074445,
+   "url": "https://huggingface.co/papers/2507.14503",
+   "why": "Advances model distillation techniques useful for building smaller, efficient LLMs."
+  },
   "6b5d008a1d": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -10367,6 +10440,21 @@
    "ts": 1797489394.4541695,
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "why": "New specialized security model variant announcement."
+  },
+  "6d5a2d29f3": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper introduces B2B-Parts-Rec, a novel dataset designed to study B2B recommendation problems, addressing the shortage of non-B2C benchmarks.",
+   "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+   "topics": [
+    "search-recsys",
+    "ecommerce-trends"
+   ],
+   "ts": 1798309439.6074445,
+   "url": "https://huggingface.co/papers/2612.36801",
+   "why": "Valuable benchmark for recommendation systems in business-to-business ecommerce."
   },
   "6d7f51d51a": {
    "domain": "ai",
@@ -16071,6 +16159,21 @@
    "url": "https://www.digitalcommerce360.com/2026/12/11/edible-brands-plan-to-scale-last-mile-fulfillment/",
    "why": "Outlines last-mile delivery scaling tactics for time-sensitive retail orders."
   },
+  "a9af9ae659": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussion on how frontier AI capabilities arrive in laptop-sized open models roughly 11 months after initial release.",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "topics": [
+    "open-source",
+    "llm-models"
+   ],
+   "ts": 1798309439.6074445,
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "why": "Highlights the rapid democratization and timeline of open-weight frontier models."
+  },
   "a9e5f10c06": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -21104,6 +21207,20 @@
    "ts": 1797382339.292077,
    "url": "https://huggingface.co/papers/2612.21487",
    "why": "Infers insights on test-time compute scaling primitives for model inference."
+  },
+  "e1d75e375d": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Release of datasette-sparklines 0.1, a plugin built for Datasette data exploration.",
+   "title": "datasette-sparklines 0.1",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1798309439.6074445,
+   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "why": "Minor developer tooling release unrelated to core LLM or ecommerce trends."
   },
   "e1e483354d": {
    "domain": "ai",
