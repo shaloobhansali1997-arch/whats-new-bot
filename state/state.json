@@ -3253,6 +3253,22 @@
    "url": "https://arxiv.org/abs/2612.40338",
    "why": "Illustrates domain-specific multi-agent auditing workflows."
   },
+  "21978f3af2": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "DESA addresses model merging for reinforcement learning with verifiable rewards (RLVR) updates, which exhibit unique sparsity properties. It enables combining expert models without retraining or added inference costs.",
+   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+   "topics": [
+    "research",
+    "llm-models",
+    "open-source"
+   ],
+   "ts": 1798266604.3537085,
+   "url": "https://huggingface.co/papers/2612.39741",
+   "why": "Advances open-source model optimization and merging techniques for RL-trained experts."
+  },
   "21babb00ff": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -5871,6 +5887,21 @@
    "ts": 1797510618.3818831,
    "url": "https://openai.com/business/customer-stories/perfectted",
    "why": "Real-world example of an ecommerce brand leveraging OpenAI tools for operational scaling."
+  },
+  "3c2fa4cedd": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Testing multiple open-weights models, researchers find that language models lack a first-person advantage in self-diagnosing their stereotype bias. They report no privileged access to behavioral tendencies before answering.",
+   "title": "Language Models as Observers of Their Own Bias",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798266604.3537085,
+   "url": "https://huggingface.co/papers/2612.34280",
+   "why": "Highlights current limitations in model self-critique and bias auditing reliability."
   },
   "3c635c6b1a": {
    "domain": "ai",
@@ -8662,6 +8693,22 @@
    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
    "why": "Too high-level and lacks actionable technical or ecommerce details."
   },
+  "5a53b84fc4": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers examine prompt infection in multi-agent LLM systems, where injected payloads propagate via inter-agent messages. They highlight that existing single-agent information-flow controls fail to stop this cross-agent threat.",
+   "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1798266604.3537085,
+   "url": "https://huggingface.co/papers/2612.37946",
+   "why": "Crucial security insights for multi-agent architectures and agentic workflows."
+  },
   "5a77f8cdd4": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -11216,6 +11263,20 @@
    "url": "https://arxiv.org/abs/2612.17771",
    "why": "Highlights model stability and cultural alignment shifts across updates."
   },
+  "77c2399013": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "The AIRBench benchmark investigates whether LLM reviewers favor LLM-rewritten scientific papers over human-written versions. It explores potential bias and response persistence in automated review processes.",
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798266604.3537085,
+   "url": "https://huggingface.co/papers/2612.41229",
+   "why": "Explores evaluation biases relevant to AI-assisted academic workflows."
+  },
   "77e51cc4a0": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -13638,6 +13699,21 @@
    "ts": 1796704435.7626834,
    "url": "https://arxiv.org/abs/2612.07244",
    "why": "Niche regional dataset for culinary reasoning with limited direct retail or tech application."
+  },
+  "8e5ef20b60": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SpaceNeXt tackles the inconsistency between VLM predictions and object geometry in spatial understanding tasks. It emphasizes language-geometry consistency as key to spatial reasoning performance.",
+   "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1798266604.3537085,
+   "url": "https://huggingface.co/papers/2612.30876",
+   "why": "Relevant research for advancing multimodal spatial understanding and vision models."
   },
   "8e9429aaad": {
    "domain": "ai",
@@ -18752,6 +18828,21 @@
    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
    "why": "Crucial practical guide on enterprise agent security, sandboxing, and governance architecture."
   },
+  "c98b5b128d": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "EmbodiedPerf characterizes embodied AI execution costs, highlighting how high computational demands strain onboard compute and energy budgets. It addresses limitations in current co-execution and efficiency measurements.",
+   "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+   "topics": [
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1798266604.3537085,
+   "url": "https://huggingface.co/papers/2612.40954",
+   "why": "Provides efficiency metrics for hardware-constrained embodied AI deployments."
+  },
   "c98b6d0aad": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -20589,6 +20680,22 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
    "why": "Updates on consumer AI hardware pivots toward agentic operating systems."
   },
+  "dd8a7e0f91": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Anthropic's Sholto Douglas notes that model 5.6 is exceptionally smart but overly paranoid about guardrails and rules, hindering productivity. Users must actively clear out self-imposed rules to prevent over-compliance.",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "topics": [
+    "llm-models",
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1798266604.3537085,
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "why": "Valuable developer insights on handling frontier model guardrails and productivity bottlenecks."
+  },
   "ddb05600e6": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -21423,6 +21530,22 @@
    "url": "https://arxiv.org/abs/2612.07120",
    "why": "Relevant to evaluating smaller open-source models for complex text evaluation tasks."
   },
+  "e840e3153a": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "CalibFlow introduces an alignment-adaptive mixing approach for training-free merging of specialist models that share pretrained checkpoints. It uses a weight-based proxy combined with prompt activations to handle overlapping updates.",
+   "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+   "topics": [
+    "research",
+    "llm-models",
+    "open-source"
+   ],
+   "ts": 1798266604.3537085,
+   "url": "https://huggingface.co/papers/2612.38977",
+   "why": "Useful technique for combining open-source specialist models without retraining."
+  },
   "e86c773126": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -21541,6 +21664,20 @@
    "ts": 1797382339.292077,
    "url": "https://arxiv.org/abs/2612.19345",
    "why": "Explores agentic workflows for AI alignment and safety auditing."
+  },
+  "e92dc47035": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers evaluate action-conditioned world models and find that changing sampling seeds under identical conditions frequently alters predicted outcomes. This reveals reliability issues in using world models for planning.",
+   "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798266604.3537085,
+   "url": "https://huggingface.co/papers/2612.39173",
+   "why": "Identifies robustness challenges in action-conditioned world models for agent planning."
   },
   "e92df6d024": {
    "domain": "other",
