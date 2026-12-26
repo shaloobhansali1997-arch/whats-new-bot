@@ -3851,6 +3851,21 @@
    "url": "https://huggingface.co/papers/2612.17172",
    "why": "Innovative use of code representations for robot agents."
   },
+  "2752bb168c": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers evaluate multimodal LLM agents on professional CAD workflows to test their visual-spatial reasoning and tool use.",
+   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1798245016.3841512,
+   "url": "https://huggingface.co/papers/2612.41332",
+   "why": "Useful benchmark for multimodal agents performing complex professional tasks."
+  },
   "275ba46d5c": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -12446,6 +12461,21 @@
    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
    "why": "Early-stage AI developer and product funding news."
   },
+  "847516f57d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Anchored Co-Evolution (ACE) grounds self-evolving reasoning loops in code execution to avoid relying on majority vote pseudo-labels.",
+   "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798245016.3841512,
+   "url": "https://arxiv.org/abs/2612.40227",
+   "why": "Relevant research on improving automated reasoning without ground truth reference answers."
+  },
   "84aecce51d": {
    "domain": "ecommerce",
    "llm_score": 3.0,
@@ -16223,6 +16253,21 @@
    "ts": 1796929350.1485882,
    "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
    "why": "Practical LLM implementation for conversational shopping and catalog retrieval."
+  },
+  "b086787b2f": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "SQCAD formalizes persistent authorization for long-term agent memory systems as a sequential decision problem.",
+   "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1798245016.3841512,
+   "url": "https://arxiv.org/abs/2612.40302",
+   "why": "Addresses agent memory persistence and security controls relevant to builders."
   },
   "b0b2b282de": {
    "domain": "ai",
