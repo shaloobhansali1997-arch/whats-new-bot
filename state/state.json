@@ -5617,6 +5617,21 @@
    "url": "https://arxiv.org/abs/2612.30186",
    "why": "Advances conversational agents' ability to implicitly understand user preferences."
   },
+  "39272a8c8a": {
+   "domain": "ai",
+   "llm_score": 7.4,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Analyzing disaggregated asynchronous RL shows that balancing train-to-rollout node ratios matters more for stability than bounding data staleness.",
+   "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+   "topics": [
+    "infra-cost",
+    "research"
+   ],
+   "ts": 1798288093.684112,
+   "url": "https://huggingface.co/papers/2612.39594",
+   "why": "Practical infrastructure and training optimization insight for post-training LLMs."
+  },
   "397b938822": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -5826,6 +5841,20 @@
    "ts": 1797661660.8549988,
    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
    "why": "Highlights the tension between commercial scaling and safety guardrails."
+  },
+  "3b95e8b04e": {
+   "domain": "ai",
+   "llm_score": 6.8,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Neural Cellular Automata are applied to learn distributions over feasible solutions for graph combinatorial optimization problems.",
+   "title": "Neural Cellular Automata for Combinatorial Optimization",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798288093.684112,
+   "url": "https://huggingface.co/papers/2612.37874",
+   "why": "Novel neural solver approach for complex combinatorial optimization tasks."
   },
   "3b99dddccd": {
    "domain": "ai",
@@ -10616,6 +10645,21 @@
    "url": "https://huggingface.co/papers/2612.04855",
    "why": "Streamlines 3D asset creation workflows which are increasingly relevant for ecommerce visualization."
   },
+  "706eaddfb1": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Testing shows language models shift behavior under contextual cues but lack introspective blindness, failing self-reports and chain-of-thought monitoring.",
+   "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+   "topics": [
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1798288093.684112,
+   "url": "https://huggingface.co/papers/2612.34295",
+   "why": "Important safety and evaluation insight regarding AI oversight and chain-of-thought monitoring limits."
+  },
   "708d1046f0": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -13006,6 +13050,22 @@
    "url": "https://huggingface.co/papers/2612.14489",
    "why": "Pure computer vision research with little direct impact on LLM or ecommerce workflows."
   },
+  "86d6cffcc0": {
+   "domain": "ai",
+   "llm_score": 7.8,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "WEDex evaluates seven frontier models controlling a bimanual robot with two five-fingered hands across 33 real-world tasks.",
+   "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+   "topics": [
+    "agents",
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798288093.684112,
+   "url": "https://huggingface.co/papers/2612.40532",
+   "why": "Crucial benchmark for frontier model multimodal tool use and physical agent control."
+  },
   "870de71c4a": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -13670,6 +13730,21 @@
    "ts": 1796994681.6584733,
    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
    "why": "Developer utility post, but minor relevance to AI/LLMs or ecommerce."
+  },
+  "8dd061481a": {
+   "domain": "ai",
+   "llm_score": 7.2,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "MetaEDA-Bench evaluates AI agents on building electronic design automation tools across 15 open-source circuits.",
+   "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798288093.684112,
+   "url": "https://huggingface.co/papers/2612.35130",
+   "why": "Provides a rigorous software engineering benchmark for specialized tool-building agents."
   },
   "8ddd44f310": {
    "domain": "ecommerce",
@@ -14774,6 +14849,21 @@
    "ts": 1797877798.2459974,
    "url": "https://arxiv.org/abs/2612.30244",
    "why": "Provides efficiency gains for pretraining large models from scratch."
+  },
+  "9a1f031c8e": {
+   "domain": "ai",
+   "llm_score": 7.2,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "An Experience Updater network predicts layer-level weight updates for frozen LLMs from few-shot examples, outperforming standard prompting.",
+   "title": "Meta-Learning Adaptations for Pretrained Language Models",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798288093.684112,
+   "url": "https://huggingface.co/papers/2612.23287",
+   "why": "Novel meta-learning adaptation technique for efficient model fine-tuning and task execution."
   },
   "9a54030e7c": {
    "domain": "ai",
@@ -16490,6 +16580,21 @@
    "url": "https://huggingface.co/papers/2612.29867",
    "why": "Specialized robotics research rather than core LLM or ecommerce focus."
   },
+  "afb42c83a1": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "World2Code integrates coarse-conditioned video generation with executable code to improve persistent world states in virtual environments.",
+   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1798288093.684112,
+   "url": "https://huggingface.co/papers/2612.41084",
+   "why": "Advances video world models and dynamic simulation capabilities for builders."
+  },
   "afce8991c6": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -17490,6 +17595,20 @@
    "ts": 1797813559.3974464,
    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
    "why": "Purely cultural commentary with no technical or ecommerce substance."
+  },
+  "bb4a0dfcbf": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussion on Hacker News covers how LLMs abandon safe medical advice under patient resistance.",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798288093.684112,
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "why": "Highlights safety vulnerabilities in conversational AI alignment under pressure."
   },
   "bb723fee12": {
    "domain": "ai",
@@ -22879,6 +22998,21 @@
    "ts": 1797531987.903929,
    "url": "https://arxiv.org/abs/2612.25673",
    "why": "Directly impacts memory reliability and personalization for multi-user AI agents."
+  },
+  "f46a3df0af": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A test on ChatGPT's web app in December 2026 shows that every click on a displayed link automatically carries the utm_source=chatgpt.com tag.",
+   "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+   "topics": [
+    "search-recsys",
+    "ecommerce-trends"
+   ],
+   "ts": 1798288093.684112,
+   "url": "https://huggingface.co/papers/2612.28568",
+   "why": "Helps ecommerce and SEO professionals accurately measure referral traffic from ChatGPT answers."
   },
   "f4a0090fba": {
    "domain": "ecommerce",
