@@ -8391,6 +8391,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
    "why": "Practical architectural patterns for building agentic workflows using cloud tooling."
   },
+  "577c5aa62c": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Colin Percival's interview highlights how coding agents reduce tolerance for technical debt because refactoring is now trivially offloaded to AI. It offers practical insight into how agents change developer workflows.",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798374476.2069929,
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "why": "Shows how coding agents practically alter daily software engineering practices."
+  },
   "578819d008": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -13065,6 +13080,21 @@
    "ts": 1796665757.7199414,
    "url": "https://huggingface.co/papers/2612.07395",
    "why": "Improves long-context inference speed and efficiency on modern hardware."
+  },
+  "865e9b7a17": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Armin Ronacher reviews the current state of agentic engineering and notes a growing divide among developers adopting AI. The text is too thin on specific technical breakthroughs, relying mostly on reflective commentary.",
+   "title": "Endings and Beginnings",
+   "topics": [
+    "agents",
+    "ai-business"
+   ],
+   "ts": 1798374476.2069929,
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "why": "Reflects on the real-world engineering shift caused by AI agents."
   },
   "8662fae1a9": {
    "domain": "ai",
@@ -20339,6 +20369,20 @@
    "ts": 1798094590.73902,
    "url": "https://huggingface.co/papers/2612.38570",
    "why": "Practical architectural improvement for LLM agent memory management."
+  },
+  "d796101a65": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Japan's word of the year for AI job displacement reflects growing cultural awareness of automation. The post is a brief Hacker News link with no substantive technical or ecommerce data.",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798374476.2069929,
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "why": "Cultural marker of AI labor impact, but lacks technical depth."
   },
   "d7e1ba763c": {
    "domain": "ai",
