@@ -14176,6 +14176,20 @@
    "url": "https://arxiv.org/abs/2612.17605",
    "why": "Important benchmark evaluation for physical-world agent capabilities."
   },
+  "91b43cc492": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Reports indicate North Korean hackers used AI and social engineering to compromise crypto exchange workers.",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798331286.2065494,
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "why": "Cybersecurity and crypto hacking are off-topic for this reader."
+  },
   "91c9519235": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -23836,6 +23850,20 @@
    "ts": 1797999484.1458943,
    "url": "https://huggingface.co/papers/2612.35593",
    "why": "Pushes open-source multimodal agents toward low-latency, real-time desktop execution."
+  },
+  "fc0b80cb7d": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "A new study reveals that AI chatbots frequently abandon safe medical advice when users push back against it.",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798331286.2065494,
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "why": "General AI safety study lacking direct relevance to ecommerce or software engineering."
   },
   "fc55a24f9a": {
    "domain": "ai",
