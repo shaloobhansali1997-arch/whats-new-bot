@@ -1203,6 +1203,21 @@
    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
    "why": "Major infrastructure supply chain shift impacting global AI chip availability."
   },
+  "0f1ee0be94": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Google DeepMind",
+   "status": "pending",
+   "summary": "Google DeepMind introduces dedicated cryptanalysis safeguards for Gemini, though text details are missing.",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1798395886.777935,
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "why": "Too thin on details to evaluate practical impact for builders."
+  },
   "0f479f3146": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -1277,6 +1292,21 @@
    "ts": 1797059329.8956573,
    "url": "https://huggingface.co/papers/2612.13730",
    "why": "Crucial infrastructure advancement for running and fine-tuning massive open-source models locally."
+  },
+  "1048b41701": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Asia faces high cyber alerts following a suspected AI-assisted attack on China's payment sector and massive data breaches.",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "topics": [
+    "policy-safety",
+    "payments-logistics"
+   ],
+   "ts": 1798395886.777935,
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "why": "Highlights security vulnerabilities in payments and AI systems."
   },
   "104d90dd83": {
    "domain": "ai",
@@ -3582,6 +3612,20 @@
    "ts": 1796965640.8917627,
    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
    "why": "Major compliance policy shift affecting global AI infrastructure deployment and cloud procurement."
+  },
+  "2439b5d511": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Nvidia's AI chips now consume 6-9% of the world's EUV lithography capacity, surging from 1% in 2023.",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1798395886.777935,
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "why": "Illustrates ongoing hardware manufacturing bottlenecks for AI infrastructure."
   },
   "24423806eb": {
    "domain": "ai",
@@ -10838,6 +10882,20 @@
    "url": "https://arxiv.org/abs/2612.14773",
    "why": "Critical for builders developing reliable, production-grade agentic tools with robust state execution."
   },
+  "71aef398eb": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Alex Chan migrated public Git repositories to static hosting using Git's dumb protocol over HTTP.",
+   "title": "Publishing Git repos with a static site generator",
+   "topics": [
+    "open-source"
+   ],
+   "ts": 1798395886.777935,
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "why": "Off-topic development tutorial unrelated to LLMs or ecommerce."
+  },
   "71c858f37b": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -16508,6 +16566,21 @@
    "ts": 1798029447.1567667,
    "url": "https://news.ycombinator.com/item?id=51020354",
    "why": "Speculative discussion thread rather than primary technical news."
+  },
+  "acd902f271": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Intel announces software readiness for evolving AI models on its GPU D270 hardware.",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1798395886.777935,
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "why": "Minor hardware and tooling update for alternative AI accelerators."
   },
   "ad717b8d9e": {
    "domain": "ai",
