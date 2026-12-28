@@ -2349,6 +2349,18 @@
    "url": "https://arxiv.org/abs/2612.08372",
    "why": "Diagnostic research into LLM inference execution stability and robustness."
   },
+  "1aaf3cbed4": {
+   "domain": "other",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "The cost of AI debt insurance has surged to record levels according to recent discussions.",
+   "title": "AI debt insurance cost surges to record level",
+   "topics": [],
+   "ts": 1798417912.9799945,
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "why": "Too thin and lacks direct technical or ecommerce relevance."
+  },
   "1ac17e5a29": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -20648,6 +20660,20 @@
    "url": "https://huggingface.co/papers/2612.33738",
    "why": "Addresses the challenge of integrating multi-domain specialist skills into a single vision-language model."
   },
+  "d8e8d9067c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Political debate has emerged regarding proposed chip export controls and their potential geopolitical impacts.",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798417912.9799945,
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "why": "Relevant to hardware infrastructure supply chains."
+  },
   "d8ffd718ba": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -22636,6 +22662,21 @@
    "ts": 1797101555.6399472,
    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
    "why": "Market intelligence regarding major lab financial performance."
+  },
+  "ee7dbe5863": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Google is implementing new safety guardrails in Gemini to prevent the weakening of cryptography.",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1798417912.9799945,
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "why": "Highlights ongoing model safety and capability restriction challenges."
   },
   "ee80c8b267": {
    "domain": "ai",
