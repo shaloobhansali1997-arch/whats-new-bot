@@ -3101,6 +3101,22 @@
    "url": "https://arxiv.org/abs/2612.30546",
    "why": "Advances training techniques and reinforcement learning for coding and terminal agents."
   },
+  "209768ef48": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "NumericBridge is an open-source framework designed to diagnose and fix numerical discrepancies when moving LLMs between GPU and NPU stacks. It helps engineers tackle software version variations and cross-hardware inference inconsistencies.",
+   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+   "topics": [
+    "infra-cost",
+    "dev-tools",
+    "llm-models"
+   ],
+   "ts": 1798440941.3221345,
+   "url": "https://huggingface.co/papers/2612.41334",
+   "why": "Crucial infrastructure tool for engineers managing multi-hardware LLM deployments."
+  },
   "209c14c97a": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -5822,6 +5838,20 @@
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "why": "Relevant infrastructure debate for safely executing code and tools within AI agent architectures."
   },
+  "3ad82c17e8": {
+   "domain": "ai",
+   "llm_score": 2.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News discussion thread pondering long-term AI trajectories out to the year 2050.",
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798440941.3221345,
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "why": "Speculative discussion lacking immediate engineering or market relevance."
+  },
   "3aeade938f": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -8108,6 +8138,20 @@
    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
    "why": "Major new frontier model release focused on decision-making capabilities."
   },
+  "54e48d592a": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "A satirical dictionary looking back at overused retail industry buzzwords from 2026.",
+   "title": "The Modern Retail Dictionary, 2026 edition: The real meaning behind the industry’s most overused buzzwords",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798440941.3221345,
+   "url": "https://www.modernretail.co/marketing/the-modern-retail-dictionary-2026-edition-the-real-meaning-behind-the-industrys-most-overused-buzzwords/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Lightweight editorial fluff rather than substantive retail or tech news."
+  },
   "550e879ddd": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -8675,6 +8719,20 @@
    "ts": 1796965640.8917627,
    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
    "why": "Notable open-weight model release tailored for specialized systems monitoring domains."
+  },
+  "594b78570a": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News discussion on an Anthropic engineer's provocative remark about AI safety and hypothetical scenarios.",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798440941.3221345,
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "why": "Mostly speculative internet discourse rather than official policy news."
   },
   "596894ac2d": {
    "domain": "other",
@@ -10258,6 +10316,21 @@
    "url": "https://arxiv.org/abs/2612.17472",
    "why": "Theoretical perspective on language models as a new computational paradigm."
   },
+  "6b82e13ee1": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "JunctionAgent addresses fine-grained geometric errors in CAD-generating coding agents by providing training-free junction evidence for detailed model review.",
+   "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798440941.3221345,
+   "url": "https://huggingface.co/papers/2612.40423",
+   "why": "Improves precision for specialized coding and design AI agents."
+  },
   "6ba31eae9e": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -10729,6 +10802,21 @@
    "ts": 1797382339.292077,
    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
    "why": "Important security vulnerability impacting autonomous developer agents and build environments."
+  },
+  "6f62714914": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "HOI-World bridges 2D video generation models and 3D interaction states to improve joint video and 4D geometry generation for hand-object interactions.",
+   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798440941.3221345,
+   "url": "https://huggingface.co/papers/2612.40471",
+   "why": "Advances multimodal spatial reasoning and geometry generation capabilities."
   },
   "6f66ab28bc": {
    "domain": "other",
@@ -13875,6 +13963,20 @@
    "url": "https://arxiv.org/abs/2612.16233",
    "why": "Relevant to managing state and long-horizon agent workflows over weeks or months."
   },
+  "8cdc121593": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Research analysis on how different content formats shape creator campaign performance in retail partnerships.",
+   "title": "Modern Retail+ Research: How content formats shape creator campaign performance",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798440941.3221345,
+   "url": "https://www.modernretail.co/marketing/modern-retail-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "General marketing content with limited relevance to core tech readers."
+  },
   "8cedc7ed0d": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -16537,6 +16639,20 @@
    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
    "why": "Major software vendor response to user demand for transparency and control over creative AI."
   },
+  "ac2cfd6a2c": {
+   "domain": "ecommerce",
+   "llm_score": 2.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "An executive interview detailing the founder's plans following a brand acquisition.",
+   "title": "Inside Grüns founder Chad Janis’ transformative year",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798440941.3221345,
+   "url": "https://www.modernretail.co/operations/inside-gruns-founder-chad-janis-transformative-year/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Low-substance leadership profile lacking technical or market-moving insights."
+  },
   "ac3f270541": {
    "domain": "ai",
    "llm_score": 3.0,
@@ -18798,6 +18914,22 @@
    "ts": 1797661660.8549988,
    "url": "https://huggingface.co/papers/2612.29130",
    "why": "Novel technique for efficient video generation without retraining."
+  },
+  "c37c2358a8": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Skydive Duo introduces a differentiable latent bridging method to handle continuous sensory streams and full-duplex speech without degrading model reasoning or dropping paralinguistic cues.",
+   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+   "topics": [
+    "multimodal",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798440941.3221345,
+   "url": "https://huggingface.co/papers/2612.27098",
+   "why": "Advances multimodal LLM architecture for continuous sensory and speech processing."
   },
   "c385a9732a": {
    "domain": "ai",
@@ -22335,6 +22467,21 @@
    "ts": 1797942998.6132545,
    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
    "why": "Represents a shift toward agent-to-agent interoperability in consumer AI ecosystems."
+  },
+  "ea4160aade": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "UniVA-Skill is an open-source full-stack agent harness that packages commercial video production knowledge into specific skills and pipelines for automated video generation.",
+   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798440941.3221345,
+   "url": "https://huggingface.co/papers/2612.37753",
+   "why": "Practical agent harness extending LLM capabilities into complex creative workflows."
   },
   "ea42761fd1": {
    "domain": "ai",
