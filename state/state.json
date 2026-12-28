@@ -1856,6 +1856,20 @@
    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
    "why": "Hardware infrastructure innovation tackling thermal bottlenecks for AI chips."
   },
+  "15b7a4e9af": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "President Trump allowed a tough AI export control bill targeting advanced chips to become law without his signature.",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798482780.8988864,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "why": "Major regulatory shift affecting AI hardware availability and geopolitics."
+  },
   "15beb7c6a1": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -2421,6 +2435,21 @@
    "ts": 1797653189.3921864,
    "url": "https://arxiv.org/abs/2612.27996",
    "why": "Directly impacts developer workflows and resource scaling for fleets of AI coding agents."
+  },
+  "1af043f839": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "Year-end 2026 trends indicate optimizing for generative AI search platforms closely mirrors traditional SEO practices.",
+   "title": "GenAI Search Trends at Year-End 2026",
+   "topics": [
+    "retail-ai",
+    "search-recsys"
+   ],
+   "ts": 1798482780.8988864,
+   "url": "https://www.practicalecommerce.com/genai-search-trends-at-year-end-2026",
+   "why": "Practical insights on generative AI search optimization for retail."
   },
   "1b0aa99c5d": {
    "domain": "ai",
@@ -4103,6 +4132,22 @@
    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
    "why": "Directly applies cutting-edge generative recommendation methods to solve core ecommerce and personalization challenges."
   },
+  "27e5dd0797": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "WEX and AWS built an identity-aware Model Context Protocol gateway using Amazon Bedrock AgentCore for humans and AI agents.",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1798482780.8988864,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "why": "Directly relevant architectural pattern for enterprise agent security and governance."
+  },
   "280831a616": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -5507,6 +5552,22 @@
    "ts": 1797726049.6435144,
    "url": "https://huggingface.co/papers/2612.28238",
    "why": "Offers architectural insights for model distillation and efficiency."
+  },
+  "36660849f3": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "MinervaE is a 20B parameter open-source multilingual Mixture-of-Experts language model trained using two pivot languages.",
+   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+   "topics": [
+    "llm-models",
+    "open-source",
+    "multimodal"
+   ],
+   "ts": 1798482780.8988864,
+   "url": "https://huggingface.co/papers/2612.27322",
+   "why": "Notable open-weight multilingual MoE release for developers."
   },
   "36743026a7": {
    "domain": "ai",
@@ -15724,6 +15785,21 @@
    "url": "https://huggingface.co/papers/2612.07500",
    "why": "Practical insights for managing production LLM inference costs via dynamic routing."
   },
+  "9eac3d45a5": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "AF-JEV introduces Audio-Faithful JEV models trained with Prosody-Contrast Replay to prevent catastrophic forgetting during skill updates.",
+   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798482780.8988864,
+   "url": "https://huggingface.co/papers/2612.38166",
+   "why": "Addresses continuous learning and catastrophic forgetting in audio models."
+  },
   "9eb48f9693": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -17315,6 +17391,21 @@
    "ts": 1797999484.1458943,
    "url": "https://arxiv.org/abs/2612.31799",
    "why": "Mostly behavioral analysis with limited practical developer or business application."
+  },
+  "b312e68e8a": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Netflix Tech Blog",
+   "status": "pending",
+   "summary": "Netflix rearchitected its machine learning catalog pipeline, slashing asset generation times from nine hours to one.",
+   "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1798482780.8988864,
+   "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+   "why": "Valuable engineering case study on large-scale ML pipeline optimization."
   },
   "b34e890b7d": {
    "domain": "ai",
@@ -22710,6 +22801,22 @@
    "url": "https://huggingface.co/papers/2612.35428",
    "why": "Major open-weight frontier model release optimized for long-horizon agent execution."
   },
+  "eb2ba05f71": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Amazon Bedrock Managed Agents for OpenAI enables stateful, long-running agent loops using OpenAI's Codex.",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "llm-models"
+   ],
+   "ts": 1798482780.8988864,
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "why": "Important managed infrastructure update for building production AI agents."
+  },
   "eb3134d544": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -23969,6 +24076,21 @@
    "ts": 1797402882.4437401,
    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
    "why": "Interesting anecdote on AI coding tools hitting physical hardware risks."
+  },
+  "f775a36449": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "AWS outlines strategies for managing foundation model end-of-lifecycle transitions on Amazon Bedrock at design time.",
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1798482780.8988864,
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "why": "Practical guidance for managing model lifecycle and fallback architectures."
   },
   "f789244ec6": {
    "domain": "ecommerce",
