@@ -3714,6 +3714,20 @@
    "url": "https://arxiv.org/abs/2612.15506",
    "why": "Highlights real-world linguistic complexity for LLMs in specific regional markets."
   },
+  "24aa254149": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "An opinion piece discusses the current pace and motivations behind the broader AI industry race.",
+   "title": "The AI race to where?",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798461626.0552535,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "why": "High-level commentary lacking technical or ecommerce substance."
+  },
   "24b5bb2cf3": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -6648,6 +6662,22 @@
    "url": "https://arxiv.org/abs/2612.31608",
    "why": "Domain-specific medical data mapping study with limited broader appeal."
   },
+  "44baa2468e": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Motion World Models combine video generation and visual conditioning for language-conditioned robot control.",
+   "title": "Motion World Models for Robot Control",
+   "topics": [
+    "multimodal",
+    "research",
+    "agents"
+   ],
+   "ts": 1798461626.0552535,
+   "url": "https://huggingface.co/papers/2612.41448",
+   "why": "Advances multimodal agent capabilities and visual predictive modeling."
+  },
   "44da750797": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -6793,6 +6823,21 @@
    "ts": 1797340600.8850498,
    "url": "https://www.digitalcommerce360.com/2026/12/14/a-limassol-based-technology-holding-marks-five-years-by-moving-product-development-to-a-multi-agent-ai-system/",
    "why": "Sponsored content lacking technical depth or practical architecture details."
+  },
+  "4607e2b2d5": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "UniLatent provides a canonical latent hub for pixel-free interoperability across various image and video VAEs.",
+   "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798461626.0552535,
+   "url": "https://huggingface.co/papers/2612.40750",
+   "why": "Improves technical infrastructure and efficiency for visual generative models."
   },
   "460b149b75": {
    "domain": "ai",
@@ -15407,6 +15452,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
    "why": "New developer tooling for secure, sandboxed AI agent execution."
   },
+  "9c08bd1337": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "BenchSage is an autonomous pipeline that turns plain-language requests into verified AI agent benchmarks.",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798461626.0552535,
+   "url": "https://huggingface.co/papers/2612.40707",
+   "why": "Addresses the critical bottleneck of evaluating AI agents effectively and reliably."
+  },
   "9c6dcac455": {
    "domain": "ai",
    "llm_score": 4.5,
@@ -15678,6 +15738,22 @@
    "ts": 1797340600.8850498,
    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
    "why": "Innovative developer workflow enabling rapid deployment of LLM-powered mobile mini-apps."
+  },
+  "9f230c8fe7": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers introduced Basil 1B, a one-billion-parameter reasoning diffusion language model trained efficiently using about 1,500 H200 GPU-hours.",
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "topics": [
+    "llm-models",
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1798461626.0552535,
+   "url": "https://huggingface.co/papers/2612.37545",
+   "why": "Demonstrates resource-efficient training for reasoning models, appealing to builders tracking inference and cost."
   },
   "9f4d02c551": {
    "domain": "ai",
