@@ -948,6 +948,22 @@
    "url": "https://arxiv.org/abs/2612.31742",
    "why": "Advances self-improving agent architectures for complex, multi-step environments."
   },
+  "0ba5f2cd0d": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers introduced LLaDA3.0-Live, a full-duplex speech-to-speech model featuring a mixture-of-experts language backbone for real-time interaction and agent delegation.",
+   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+   "topics": [
+    "llm-models",
+    "multimodal",
+    "agents"
+   ],
+   "ts": 1798548012.8317623,
+   "url": "https://huggingface.co/papers/2612.44721",
+   "why": "Crucial advancement in real-time, low-latency conversational agent infrastructure."
+  },
   "0bce0caa71": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -7675,6 +7691,21 @@
    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
    "why": "Early partner testing signals an impending frontier model release."
   },
+  "4c6b7965a9": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SpeedCUA introduces an asymmetric executor-supervisor architecture for computer-use agents, pairing a fast 4B model with a supervisor to cut latency.",
+   "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798548012.8317623,
+   "url": "https://huggingface.co/papers/2612.41976",
+   "why": "Directly addresses latency bottlenecks for interactive computer-use AI agents."
+  },
   "4c8e7aa07b": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -7967,6 +7998,21 @@
    "ts": 1797913006.955046,
    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
    "why": "Major industry alignment moves shape the governance and safety landscape for frontier models."
+  },
+  "509cf7353f": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "The Solo or Spawn benchmark evaluates whether coding agents effectively delegate work to subagents during CI repair tasks.",
+   "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798548012.8317623,
+   "url": "https://arxiv.org/abs/2612.41716",
+   "why": "Provides insights into cost-efficiency and delegation strategies for coding agents."
   },
   "50a4dae2f9": {
    "domain": "ai",
@@ -9445,6 +9491,21 @@
    "ts": 1797985739.754038,
    "url": "https://huggingface.co/papers/2612.35146",
    "why": "Explores reinforcement learning strategies to adapt small vision-language models for physical robot control."
+  },
+  "5ea308d740": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Kanon proposes infrastructure-level recursive self-improvement for LLM accelerator kernels to optimize irregular operations on AI accelerators.",
+   "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+   "topics": [
+    "infra-cost",
+    "llm-models"
+   ],
+   "ts": 1798548012.8317623,
+   "url": "https://arxiv.org/abs/2612.41831",
+   "why": "Addresses critical hardware efficiency and inference cost bottlenecks for large models."
   },
   "5eea0b7192": {
    "domain": "ai",
@@ -11213,6 +11274,20 @@
    "ts": 1798521811.4866738,
    "url": "https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Explores consumer reactions to AI visuals in fashion marketing."
+  },
+  "711573dcb6": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Anthropic removed an undisclosed device-scanning module from the Claude Desktop app following privacy backlash.",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798548012.8317623,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "why": "Major safety and compliance news regarding enterprise and consumer AI software deployment."
   },
   "71505c1afc": {
    "domain": "ecommerce",
@@ -21479,6 +21554,21 @@
    "ts": 1797836145.994846,
    "url": "https://arxiv.org/abs/2612.29698",
    "why": "Game theory exercise with minimal practical AI engineering relevance."
+  },
+  "d9de6819c0": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "AutoResearch-SQL evaluates LLM agents on automating text-to-SQL model improvements from literature review through evaluation under fixed GPU budgets.",
+   "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798548012.8317623,
+   "url": "https://arxiv.org/abs/2612.41495",
+   "why": "Practical evaluation of agents automating machine learning engineering tasks."
   },
   "d9f159d8e1": {
    "domain": "ai",
