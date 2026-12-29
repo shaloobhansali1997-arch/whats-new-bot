@@ -2321,6 +2321,21 @@
    "url": "https://arxiv.org/abs/2612.32019",
    "why": "Practical alignment technique for controlling model behavior during generation."
   },
+  "1917646d70": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "StePO introduces a step-controlled structural evolution and causal attribution method for optimizing massive system prompts in text-to-image planners.",
+   "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://arxiv.org/abs/2612.41747",
+   "why": "Advanced prompt optimization technique for complex, multi-metric generative workflows."
+  },
   "1938080b3b": {
    "domain": "other",
    "llm_score": 3.0,
@@ -2668,6 +2683,22 @@
    "ts": 1797037435.156578,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
    "why": "Enhances AI media attribution and watermarking detection capabilities."
+  },
+  "1c94f3bb5a": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "AWS ML Blog",
+   "status": "sent",
+   "summary": "Amazon Bedrock AgentCore now supports short-lived machine identities and OAuth 2.0 client credentials, allowing unattended coding agents to securely access models without human browser sign-ins.",
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "why": "Directly matches reader interest in secure agentic infrastructure and authentication."
   },
   "1c9692f315": {
    "domain": "ai",
@@ -6793,6 +6824,21 @@
    "ts": 1796690961.1897337,
    "url": "https://arxiv.org/abs/2612.06816",
    "why": "Valuable critique of current coding agent evaluation and benchmarking methodologies."
+  },
+  "446d1f25f9": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers introduce decision assistants powered by language models trained to predict action consequences in natural language, helping users evaluate choices.",
+   "title": "Decision Assistants",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://huggingface.co/papers/2612.37771",
+   "why": "Advances practical decision-making frameworks for agent-driven workflows."
   },
   "4474ad40f1": {
    "domain": "ai",
@@ -11127,6 +11173,21 @@
    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
    "why": "Important security vulnerability impacting autonomous developer agents and build environments."
   },
+  "6f4bac6309": {
+   "domain": "ecommerce",
+   "llm_score": 5.5,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "Practical Ecommerce analyzes how children's subscription box provider KiwiCo elevates the online gift-buying experience.",
+   "title": "Ecommerce Gifting Lessons from KiwiCo",
+   "topics": [
+    "ecommerce-trends",
+    "retail-ai"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://www.practicalecommerce.com/ecommerce-gifting-lessons-from-kiwico",
+   "why": "Provides tactical ecommerce growth insights from a recognizable direct-to-consumer brand."
+  },
   "6f62714914": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -11168,6 +11229,20 @@
    "ts": 1798172517.715593,
    "url": "https://huggingface.co/papers/2612.39800",
    "why": "Relevant for generating interactive 3D assets for virtual commerce and simulation environments."
+  },
+  "6f8d34156f": {
+   "domain": "ai",
+   "llm_score": 4.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This paper presents a meta-learning and bagging-enhanced LLM ensemble framework for systematic literature screening in medical research.",
+   "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://arxiv.org/abs/2612.41563",
+   "why": "Academic methodology for automating literature reviews using model ensembles."
   },
   "6f92e125de": {
    "domain": "ai",
@@ -14892,6 +14967,20 @@
    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
    "why": "Examines real-world retail AI adoption friction and commercial potential."
   },
+  "91e4d69ff7": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Sony updated its PlayStation privacy policy to automatically use account data for AI training, with users unable to opt out.",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "why": "Highlights ongoing data privacy and regulatory tensions surrounding corporate AI training practices."
+  },
   "91f25bb736": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -16298,6 +16387,21 @@
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "why": "Primary source release announcement for OpenAI's latest flagship frontier model."
   },
+  "a0df70cdcc": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "The paper proposes process-level rubric rewards to mitigate reward hacking and verbosity in reinforcement learning on unverified tasks.",
+   "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://arxiv.org/abs/2612.41847",
+   "why": "Improves post-training alignment and process supervision for LLMs."
+  },
   "a0e914825c": {
    "domain": "ai",
    "llm_score": 3.0,
@@ -17124,6 +17228,21 @@
    "url": "https://arxiv.org/abs/2612.38370",
    "why": "Useful detection tool for platforms dealing with generated text spam or abuse."
   },
+  "abb70e268a": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "TAMD introduces a training-free token-level adaptive max-min decoding method to balance multiple human preferences like helpfulness and safety at inference time.",
+   "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://arxiv.org/abs/2612.41622",
+   "why": "Offers a practical decoding-time approach for multi-objective model alignment without retraining."
+  },
   "abd11cb3bd": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -17269,6 +17388,21 @@
    "ts": 1798395886.777935,
    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
    "why": "Minor hardware and tooling update for alternative AI accelerators."
+  },
+  "ad6be1836c": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "OmniStream combines a new data pipeline and post-training strategy to bridge the gap between static multimodal understanding and interactive multi-turn speech communication in Omni-LLMs.",
+   "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+   "topics": [
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://huggingface.co/papers/2612.31986",
+   "why": "Important capability upgrade for real-time conversational multimodal agent interfaces."
   },
   "ad717b8d9e": {
    "domain": "ai",
@@ -17711,6 +17845,22 @@
    "url": "https://arxiv.org/abs/2612.06712",
    "why": "Advances long-term memory management for autonomous agents operating in dynamic environments."
   },
+  "b24021b6f9": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "The Reuse Layer architecture proposes a governed catalog for prompts, pipelines, and reviews so both human engineers and AI agents can reuse validated building blocks.",
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "topics": [
+    "dev-tools",
+    "agents",
+    "infra-cost"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "why": "Crucial engineering pattern for maintaining institutional knowledge when deploying AI agents."
+  },
   "b2524fad41": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -18044,6 +18194,21 @@
    "ts": 1798505847.2114975,
    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
    "why": "Community controversy discussion without primary technical insights."
+  },
+  "b5ec51aa91": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "S2SHazardAgent combines service orchestration and autonomous self-improvement to translate climate forecasts into sectoral preparedness in Brazil.",
+   "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://arxiv.org/abs/2612.41673",
+   "why": "Domain-specific autonomous agent application for climate risk."
   },
   "b65616f0f7": {
    "domain": "ai",
@@ -18447,6 +18612,22 @@
    "ts": 1797275384.5373504,
    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
    "why": "Major consumer and enterprise agent deployment from a frontier lab."
+  },
+  "ba1488b8e8": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Marlin-4B is a compact 2.6 GB open model that achieves 115 tokens per second while outperforming larger models like Mistral 24B and Gemma 12B.",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "topics": [
+    "llm-models",
+    "open-source",
+    "infra-cost"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://github.com/simeronAI/marlin",
+   "why": "High inference speed and low footprint make open-weight models exceptionally practical for builders."
   },
   "ba2aeecae3": {
    "domain": "ai",
@@ -20076,6 +20257,22 @@
    "url": "https://arxiv.org/abs/2612.25217",
    "why": "Demonstrates practical multi-agent engineering workflows driving real-world simulation and optimization loops."
   },
+  "caafdaab22": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers present AfterSWE, a benchmark measuring how coding agents unintentionally alter CLI behaviors, options, and defaults beyond explicit user requests.",
+   "title": "AfterSWE: What Coding Agents Leave Behind",
+   "topics": [
+    "research",
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://arxiv.org/abs/2612.41689",
+   "why": "Important evaluation insight into coding agent side effects and unintended modifications."
+  },
   "cac43a54dd": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -21190,6 +21387,20 @@
    "ts": 1797166552.7054613,
    "url": "https://huggingface.co/papers/2612.16508",
    "why": "Interesting foundational model optimization research, but lacks immediate practical application to ecommerce or agents."
+  },
+  "d67f36dfc8": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Google reported that an attacker successfully copied code related to its Gemini 4 Hydrogen and Carbon models.",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "why": "Major security breach affecting frontier lab infrastructure and proprietary model assets."
   },
   "d6ee4c6787": {
    "domain": "ai",
@@ -22523,6 +22734,21 @@
    "url": "https://www.retaildive.com/news/ll-bean-exits-japan-and-vera-bradley-raises-outlook/877020/",
    "why": "Retail market exit and performance updates for legacy apparel brands."
   },
+  "e691137e31": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "SOLAR-MA is a plan-centric multi-agent framework designed to improve reliability on long-horizon tasks by combining planning-time determinism with bounded repair.",
+   "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://arxiv.org/abs/2612.41797",
+   "why": "Addresses brittleness in long-horizon AI agent execution and tool use."
+  },
   "e6a78c58a5": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -23488,6 +23714,21 @@
    "ts": 1796669684.2523828,
    "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
    "why": "Practical gateway-level security tooling for production AI agents."
+  },
+  "ede2ad898b": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "FileMem is a memory system designed to solve the level-of-detail gap by storing personal file observations at multiple fidelities for accurate multi-modal retrieval.",
+   "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+   "topics": [
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://huggingface.co/papers/2612.42665",
+   "why": "Improves long-context and retrieval-augmented generation architectures for personal AI assistants."
   },
   "edf8337a96": {
    "domain": "ai",
@@ -24731,6 +24972,21 @@
    "ts": 1797899491.187414,
    "url": "https://huggingface.co/papers/2612.31221",
    "why": "New multi-modal embedding options for advanced search and retrieval pipelines."
+  },
+  "f988f48228": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers introduced MindLoom, a language model trained to handle depression counselling by deciding when to ask for clarification, pause, or reflect.",
+   "title": "A language model for eliciting evidence and identifying core concerns in depression counselling",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798569329.3654041,
+   "url": "https://arxiv.org/abs/2612.41898",
+   "why": "Niche healthcare LLM application with specific dialogue control strategies."
   },
   "f9d7feb4f4": {
    "domain": "ai",
