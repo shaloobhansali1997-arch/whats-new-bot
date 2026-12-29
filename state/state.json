@@ -829,6 +829,20 @@
    "url": "https://arxiv.org/abs/2612.06575",
    "why": "Explores precise behavioral control in interactive agent applications."
   },
+  "0b23b08d87": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Examines how word-guessing games can be utilized to measure the capabilities of frontier AI models.",
+   "title": "Can a word-guessing game keep AI under control?",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "why": "Too high-level and speculative regarding frontier model evaluation."
+  },
   "0b2eba8cf0": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -1172,6 +1186,20 @@
    "ts": 1797683163.317492,
    "url": "https://huggingface.co/papers/2612.28044",
    "why": "Provides necessary tooling infrastructure for reliably testing and building extended agent workflows."
+  },
+  "0ee1ce9f93": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on Hacker News regarding an Anthropic wall of shame for alleged fraud.",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "why": "Community forum thread without primary details or technical substance."
   },
   "0eed3d618a": {
    "domain": "ai",
@@ -2017,6 +2045,18 @@
    "ts": 1798258301.1258337,
    "url": "https://ytimesy.com/blog/bash-only",
    "why": "Highlights developer sentiment and workflow preferences regarding agent tool use."
+  },
+  "1710eb37c6": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google blog post promoting search features for sticking to personal New Year resolutions.",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "topics": [],
+   "ts": 1798505847.2114975,
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "why": "Pure consumer marketing content with no AI or ecommerce relevance."
   },
   "1715c39d24": {
    "domain": "ai",
@@ -10705,6 +10745,20 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "why": "New specialized security model variant announcement."
   },
+  "6d30b833ec": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A trending Hacker News topic discussing whether a Claude trojan ran on user devices.",
+   "title": "Check if Claude's trojan ran on your device",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "why": "Speculative security discussion lacking official technical validation."
+  },
   "6d5a2d29f3": {
    "domain": "ecommerce",
    "llm_score": 7.5,
@@ -11499,6 +11553,20 @@
    "ts": 1797480443.538903,
    "url": "https://arxiv.org/abs/2612.23649",
    "why": "Insights into improving model reliability and metacognitive calibration for reasoning tasks."
+  },
+  "75ce3bd1be": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A deep learning framework is proposed for probabilistic bias correction of radar rainfall errors across the US.",
+   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://huggingface.co/papers/2612.40160",
+   "why": "Off-topic meteorological deep learning research with no relevance to AI or ecommerce."
   },
   "75f4bbc240": {
    "domain": "ai",
@@ -13375,6 +13443,20 @@
    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
    "why": "Provides practical developer tooling for querying data with AI assistance."
   },
+  "85c63f7564": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Venture capitalists and tech executives share five strategic lessons for AI startup founders competing with major labs in 2027.",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "why": "General startup advice rather than concrete model or infrastructure news."
+  },
   "8623c0de10": {
    "domain": "ecommerce",
    "llm_score": 6.0,
@@ -13954,6 +14036,21 @@
    "ts": 1797340600.8850498,
    "url": "https://arxiv.org/abs/2612.19047",
    "why": "Critical methodological caution for evaluating frontier LLM capabilities accurately."
+  },
+  "8b94ce338f": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper explores benchmarking multimodal LLMs on smart glasses for remembering and distinguishing recurring daily experiences.",
+   "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://huggingface.co/papers/2612.32646",
+   "why": "Relevant for assessing the memory limitations of multimodal AI assistants."
   },
   "8ba0af6b29": {
    "domain": "ai",
@@ -16587,6 +16684,20 @@
    "url": "https://www.digitalcommerce360.com/2026/12/11/edible-brands-plan-to-scale-last-mile-fulfillment/",
    "why": "Outlines last-mile delivery scaling tactics for time-sensitive retail orders."
   },
+  "a996544897": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "An opinion piece on using AI to completely manage and automate email inbox chores.",
+   "title": "I’m ready to hand my inbox over to AI",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "why": "Anecdotal consumer commentary on AI email management."
+  },
   "a9af9ae659": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -16980,6 +17091,20 @@
    "ts": 1797124493.9193912,
    "url": "https://huggingface.co/papers/2612.05288",
    "why": "Improves state tracking and architecture for building reliable LLM agents."
+  },
+  "addecce42e": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Presents SIFT-4D for learning selective transfer in feed-forward 4D reconstruction and tracking using noisy real-world video data.",
+   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://huggingface.co/papers/2612.40950",
+   "why": "Niche computer vision research paper with limited direct impact on LLMs or ecommerce."
   },
   "ae00497054": {
    "domain": "ai",
@@ -17668,6 +17793,20 @@
    "ts": 1798432266.1760116,
    "url": "https://huggingface.co/papers/2612.34357",
    "why": "Improves training optimization mechanics for large models."
+  },
+  "b5ded3646b": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "High-engagement Hacker News thread concerning allegations that Anthropic is banning researcher accounts and mishandling work.",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "why": "Community controversy discussion without primary technical insights."
   },
   "b65616f0f7": {
    "domain": "ai",
@@ -19628,6 +19767,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
    "why": "Useful pattern for platform and IT teams governing multi-model enterprise LLM deployments."
   },
+  "c9f18b4d6a": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Discusses how AI employment impacts are shifting junior developer roles and creating new cyber defense demands.",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "why": "General commentary on workplace trends rather than actionable technical news."
+  },
   "ca4e492657": {
    "domain": "other",
    "llm_score": 2.0,
@@ -20073,6 +20226,20 @@
    "ts": 1797964299.1631215,
    "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
    "why": "Major marketplace integration of external shopping agent platforms."
+  },
+  "ceb80ababb": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "An essay discussing the proliferation of AI-generated text across literature, publishing, and public media.",
+   "title": "The year AI broke our faith in the written world",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798505847.2114975,
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "why": "Broad commentary on generative text proliferation rather than technical updates."
   },
   "ceda3742fa": {
    "domain": "ai",
