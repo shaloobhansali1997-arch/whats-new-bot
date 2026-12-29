@@ -115,6 +115,21 @@
    "url": "https://arxiv.org/abs/2612.27668",
    "why": "Provides a robust framework for managing AI agent reliability in complex engineering tasks."
   },
+  "01a86b8b7c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "TerraWeld reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by combining a geometric scaffold with patch-wise depth alignment.",
+   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+   "topics": [
+    "research",
+    "multimodal"
+   ],
+   "ts": 1798521811.4866738,
+   "url": "https://huggingface.co/papers/2612.42213",
+   "why": "Advances spatial 3D world generation from visual views."
+  },
   "01f9511a12": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -129,6 +144,20 @@
    "ts": 1796842180.2313273,
    "url": "https://arxiv.org/abs/2612.11786",
    "why": "Useful analysis of prompt optimization techniques for developers."
+  },
+  "02098b1a61": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Hacker News",
+   "status": "sent",
+   "summary": "A discussion on Hacker News focuses on the removal of a fraud prevention test from Claude.",
+   "title": "Removing a fraud prevention test from Claude",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798521811.4866738,
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "why": "Relevant to model safety evaluations and model provider policy changes."
   },
   "0231bba7f3": {
    "domain": "ai",
@@ -662,6 +691,21 @@
    "ts": 1798072283.0589087,
    "url": "https://arxiv.org/abs/2612.36143",
    "why": "Demonstrates advanced process supervision frameworks for multi-turn agentic workflows."
+  },
+  "096c9337bc": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Code2World2Action uses code-guided world action models to improve robot manipulation task execution.",
+   "title": "Code2World2Action: Code-Guided World Action Models",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1798521811.4866738,
+   "url": "https://huggingface.co/papers/2612.42338",
+   "why": "Robotics research with limited direct application to standard software or ecommerce tech stacks."
   },
   "099f8dfab7": {
    "domain": "ai",
@@ -1888,7 +1932,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "The Verge AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "President Trump allowed a tough AI export control bill targeting advanced chips to become law without his signature.",
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
    "topics": [
@@ -2480,7 +2524,7 @@
    "domain": "ecommerce",
    "llm_score": 6.0,
    "source": "Practical Ecommerce",
-   "status": "pending",
+   "status": "sent",
    "summary": "Year-end 2026 trends indicate optimizing for generative AI search platforms closely mirrors traditional SEO practices.",
    "title": "GenAI Search Trends at Year-End 2026",
    "topics": [
@@ -4455,6 +4499,21 @@
    "url": "https://arxiv.org/abs/2612.30583",
    "why": "Highlights benchmark saturation challenges and solutions for software engineering agents."
   },
+  "2a48b3e683": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Stem Fission is a newly released open-source music source separation model shared on Hacker News.",
+   "title": "Show HN: Stem Fission, a new music source separation model",
+   "topics": [
+    "open-source",
+    "multimodal"
+   ],
+   "ts": 1798521811.4866738,
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "why": "Minor open-source model release for audio processing."
+  },
   "2a58bbae4c": {
    "domain": "ecommerce",
    "llm_score": 3.0,
@@ -4591,7 +4650,7 @@
    "domain": "ai",
    "llm_score": 4.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "The paper introduces R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression using geometric anchors.",
    "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
    "topics": [
@@ -6531,7 +6590,7 @@
    "domain": "ai",
    "llm_score": 4.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "OmniSpeak is a unified framework that jointly localizes visible speakers and predicts speaking activity directly from full-frame video using audio-visual synchronization.",
    "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
    "topics": [
@@ -8342,6 +8401,21 @@
    "url": "https://huggingface.co/papers/2612.40749",
    "why": "Provides empirical insights into failure modes when training reasoning models with auxiliary data."
   },
+  "5538c9c670": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "ContrastFlow is a test-time method that improves generalist robot policies by better grounding actions in text-to-vision attention regions.",
+   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1798521811.4866738,
+   "url": "https://huggingface.co/papers/2612.27445",
+   "why": "Improves robot policy execution without extra training."
+  },
   "554819691c": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -9372,6 +9446,20 @@
    "url": "https://huggingface.co/papers/2612.15097",
    "why": "Advances multi-modal and cross-task embedding architectures for advanced retrieval and perception."
   },
+  "5f0bafc670": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper presents an unsupervised method for joint segmentation and decipherment of historical substitution ciphers.",
+   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798521811.4866738,
+   "url": "https://huggingface.co/papers/2612.38874",
+   "why": "Niche historical text analysis with low relevance to ecommerce or core LLM engineering."
+  },
   "5f1c962486": {
    "domain": "ecommerce",
    "llm_score": 8.0,
@@ -9408,7 +9496,7 @@
    "domain": "ai",
    "llm_score": 4.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "PhysBarrier-WM presents a three-layer control and safety-shield architecture addressing failure modes in GPU-parallel controllers for contact-rich manipulation.",
    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
    "topics": [
@@ -10437,7 +10525,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "This paper reformulates knowledge distillation as a conditional generative problem called CondKD, offering a flexible framework for student-teacher representation.",
    "title": "Knowledge Distillation as Conditional Generation",
    "topics": [
@@ -10763,7 +10851,7 @@
    "domain": "ecommerce",
    "llm_score": 7.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "This paper introduces B2B-Parts-Rec, a novel dataset designed to study B2B recommendation problems, addressing the shortage of non-B2C benchmarks.",
    "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
    "topics": [
@@ -11095,6 +11183,21 @@
    "ts": 1797826947.3748887,
    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
    "why": "Reflects significant developer friction regarding major lab policy and licensing changes."
+  },
+  "70ef27dcf1": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Fashion tech startups are adopting AI-generated imagery and studying consumer reception to deceptive or synthetic ads.",
+   "title": "Consumers hate AI ads. What if they can’t tell?",
+   "topics": [
+    "retail-ai",
+    "ecommerce-trends"
+   ],
+   "ts": 1798521811.4866738,
+   "url": "https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Explores consumer reactions to AI visuals in fashion marketing."
   },
   "71505c1afc": {
    "domain": "ecommerce",
@@ -12195,6 +12298,20 @@
    "ts": 1797913006.955046,
    "url": "https://huggingface.co/papers/2612.13841",
    "why": "Explores world model capabilities for simulated interaction environments."
+  },
+  "7b5153965c": {
+   "domain": "ecommerce",
+   "llm_score": 4.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Better-for-you snacks expanded into major retail chains like Target and Walmart as consumer demand shifts toward cleaner ingredients.",
+   "title": "2026 was the year junk food got less junky",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798521811.4866738,
+   "url": "https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "General retail trend without specific technical or AI focus."
   },
   "7b716b1d14": {
    "domain": "ai",
@@ -14645,7 +14762,7 @@
    "domain": "other",
    "llm_score": 2.0,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Reports indicate North Korean hackers used AI and social engineering to compromise crypto exchange workers.",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "topics": [
@@ -14758,6 +14875,22 @@
    "ts": 1798158676.9353392,
    "url": "https://arxiv.org/abs/2612.38327",
    "why": "Highlights key reliability and safety failure modes in multi-agent workflows."
+  },
+  "92751f6dac": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "sent",
+   "summary": "Chronicle and WavAgentBench offer a unified framework and evaluation suite for real-time dual-brain voice agents.",
+   "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+   "topics": [
+    "agents",
+    "research",
+    "dev-tools"
+   ],
+   "ts": 1798521811.4866738,
+   "url": "https://huggingface.co/papers/2612.41890",
+   "why": "Provides structured tooling and benchmarks for complex voice agent architectures."
   },
   "92a6fdbf6f": {
    "domain": "ai",
@@ -15614,7 +15747,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "sent",
    "summary": "BenchSage is an autonomous pipeline that turns plain-language requests into verified AI agent benchmarks.",
    "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
    "topics": [
@@ -17521,7 +17654,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "Netflix Tech Blog",
-   "status": "pending",
+   "status": "sent",
    "summary": "Netflix rearchitected its machine learning catalog pipeline, slashing asset generation times from nine hours to one.",
    "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
    "topics": [
@@ -21045,7 +21178,7 @@
    "domain": "other",
    "llm_score": 4.0,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Japan's word of the year for AI job displacement reflects growing cultural awareness of automation. The post is a brief Hacker News link with no substantive technical or ecommerce data.",
    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "topics": [
@@ -21955,7 +22088,7 @@
    "domain": "ai",
    "llm_score": 4.0,
    "source": "Simon Willison",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Release of datasette-sparklines 0.1, a plugin built for Datasette data exploration.",
    "title": "datasette-sparklines 0.1",
    "topics": [
@@ -22806,7 +22939,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "sent",
    "summary": "UniVA-Skill is an open-source full-stack agent harness that packages commercial video production knowledge into specific skills and pipelines for automated video generation.",
    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
    "topics": [
@@ -22972,7 +23105,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "sent",
    "summary": "Amazon Bedrock Managed Agents for OpenAI enables stateful, long-running agent loops using OpenAI's Codex.",
    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
    "topics": [
@@ -24248,7 +24381,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "sent",
    "summary": "AWS outlines strategies for managing foundation model end-of-lifecycle transitions on Amazon Bedrock at design time.",
    "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
    "topics": [
@@ -24645,7 +24778,7 @@
    "domain": "ai",
    "llm_score": 3.0,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "dropped",
    "summary": "A new study reveals that AI chatbots frequently abandon safe medical advice when users push back against it.",
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
    "topics": [
