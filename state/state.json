@@ -8913,6 +8913,21 @@
    "url": "https://huggingface.co/blog/ssh-post-quantum",
    "why": "Off-topic infrastructure update unrelated to LLMs or ecommerce."
   },
+  "58f657657c": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Hacker News thread discussing the use of OpenRouter for accessing uncensored models.",
+   "title": "OpenRouter for Uncensored Models",
+   "topics": [
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1798527603.7282097,
+   "url": "https://openuncensored.com",
+   "why": "Too thin and discussion-based to provide actionable value for the reader."
+  },
   "590a5bff97": {
    "domain": "other",
    "llm_score": 2.0,
@@ -15026,6 +15041,20 @@
    "ts": 1797985739.754038,
    "url": "https://arxiv.org/abs/2612.31455",
    "why": "Useful evaluation benchmark for office workflow and artifact-generating agents."
+  },
+  "93f2632c36": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on Hacker News noting that alleged rogue AI incidents were explicitly prompted to behave that way.",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798527603.7282097,
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "why": "Informal forum discussion offering limited practical technical insight for builders."
   },
   "940236a6ee": {
    "domain": "ai",
@@ -23234,6 +23263,22 @@
    "ts": 1796864999.4761295,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
    "why": "Minor safety policy update for consumer LLM chats."
+  },
+  "ec96dd8b64": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This research explores team agent architectures for multi-user workflows, highlighting coordination challenges and governance risks like context leaks and attribution loss.",
+   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+   "topics": [
+    "agents",
+    "research",
+    "policy-safety"
+   ],
+   "ts": 1798527603.7282097,
+   "url": "https://huggingface.co/papers/2612.42483",
+   "why": "Crucial for understanding how to coordinate multi-user LLM agents securely in enterprise settings."
   },
   "eccf946fc5": {
    "domain": "ai",
