@@ -998,7 +998,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "sent",
    "summary": "Researchers introduced LLaDA3.0-Live, a full-duplex speech-to-speech model featuring a mixture-of-experts language backbone for real-time interaction and agent delegation.",
    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
    "topics": [
@@ -1341,7 +1341,7 @@
    "domain": "ai",
    "llm_score": 3.0,
    "source": "Google DeepMind",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Google DeepMind introduces dedicated cryptanalysis safeguards for Gemini, though text details are missing.",
    "title": "Dedicated cryptanalysis safeguards for Gemini",
    "topics": [
@@ -2543,7 +2543,7 @@
    "domain": "other",
    "llm_score": 4.0,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "The cost of AI debt insurance has surged to record levels according to recent discussions.",
    "title": "AI debt insurance cost surges to record level",
    "topics": [],
@@ -3326,7 +3326,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "NumericBridge is an open-source framework designed to diagnose and fix numerical discrepancies when moving LLMs between GPU and NPU stacks. It helps engineers tackle software version variations and cross-hardware inference inconsistencies.",
    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
    "topics": [
@@ -4518,6 +4518,21 @@
    "ts": 1797340600.8850498,
    "url": "https://arxiv.org/abs/2612.19057",
    "why": "Provides practical techniques for correcting model flaws without full retraining cycles."
+  },
+  "29fab4f810": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A Show HN project introduces a honeypot maze designed specifically to trap and study automated AI attack agents.",
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1798604569.5002737,
+   "url": "https://github.com/colombo-77/trapman",
+   "why": "Highlights emerging security challenges and defense strategies for autonomous agent systems."
   },
   "2a1271dd5d": {
    "domain": "ai",
@@ -5974,7 +5989,7 @@
    "domain": "ecommerce",
    "llm_score": 6.0,
    "source": "TechCrunch AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "XPeng CEO expects humanoid robotics to generate more profit than its automotive business within three to four years.",
    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
    "topics": [
@@ -6138,7 +6153,7 @@
    "domain": "ai",
    "llm_score": 2.0,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "A Hacker News discussion thread pondering long-term AI trajectories out to the year 2050.",
    "title": "AI in 2050: Three obsessions and a utopia",
    "topics": [
@@ -6904,7 +6919,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "sent",
    "summary": "Researchers introduce decision assistants powered by language models trained to predict action consequences in natural language, helping users evaluate choices.",
    "title": "Decision Assistants",
    "topics": [
@@ -7831,7 +7846,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "sent",
    "summary": "SpeedCUA introduces an asymmetric executor-supervisor architecture for computer-use agents, pairing a fast 4B model with a supervisor to cut latency.",
    "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
    "topics": [
@@ -8139,7 +8154,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "sent",
    "summary": "The Solo or Spawn benchmark evaluates whether coding agents effectively delegate work to subagents during CI repair tasks.",
    "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
    "topics": [
@@ -8529,7 +8544,7 @@
    "domain": "ecommerce",
    "llm_score": 3.0,
    "source": "Modern Retail",
-   "status": "pending",
+   "status": "dropped",
    "summary": "A satirical dictionary looking back at overused retail industry buzzwords from 2026.",
    "title": "The Modern Retail Dictionary, 2026 edition: The real meaning behind the industry’s most overused buzzwords",
    "topics": [
@@ -9058,7 +9073,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Discussion on Hacker News regarding an Anthropic engineer confirming a trojan in Claude Desktop.",
    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
    "topics": [
@@ -9141,7 +9156,7 @@
    "domain": "ai",
    "llm_score": 3.0,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "A Hacker News discussion on an Anthropic engineer's provocative remark about AI safety and hypothetical scenarios.",
    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
    "topics": [
@@ -9632,7 +9647,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "arXiv cs.AI",
-   "status": "pending",
+   "status": "sent",
    "summary": "Kanon proposes infrastructure-level recursive self-improvement for LLM accelerator kernels to optimize irregular operations on AI accelerators.",
    "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
    "topics": [
@@ -10781,7 +10796,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "JunctionAgent addresses fine-grained geometric errors in CAD-generating coding agents by providing training-free junction evidence for detailed model review.",
    "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
    "topics": [
@@ -10969,6 +10984,20 @@
    "ts": 1797531987.903929,
    "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
    "why": "Policy pressure involving major retail marketplaces."
+  },
+  "6c85a5020d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "Research explores coordination mechanisms and governance frameworks for multi-user, multi-agent team workflows.",
+   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+   "topics": [
+    "agents"
+   ],
+   "ts": 1798604569.5002737,
+   "url": "https://arxiv.org/abs/2612.42483",
+   "why": "Addresses coordination limits and governance hurdles in deploying collaborative LLM agents."
   },
   "6c93c0b996": {
    "domain": "ai",
@@ -11297,7 +11326,7 @@
    "domain": "ecommerce",
    "llm_score": 5.5,
    "source": "Practical Ecommerce",
-   "status": "pending",
+   "status": "sent",
    "summary": "Practical Ecommerce analyzes how children's subscription box provider KiwiCo elevates the online gift-buying experience.",
    "title": "Ecommerce Gifting Lessons from KiwiCo",
    "topics": [
@@ -11312,7 +11341,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "HOI-World bridges 2D video generation models and 3D interaction states to improve joint video and 4D geometry generation for hand-object interactions.",
    "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
    "topics": [
@@ -11548,7 +11577,7 @@
    "domain": "other",
    "llm_score": 2.0,
    "source": "Simon Willison",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Alex Chan migrated public Git repositories to static hosting using Git's dumb protocol over HTTP.",
    "title": "Publishing Git repos with a static site generator",
    "topics": [
@@ -12075,7 +12104,7 @@
    "domain": "ai",
    "llm_score": 5.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "A study shows that language models leave hidden statistical traces of assigned traits (like loving specific animals) when generating unrelated number sequences.",
    "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
    "topics": [
@@ -12235,7 +12264,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Talk2Switch introduces a benchmark and interactive agent harness for handling spoken interactions and mid-task intent revisions without resetting environments.",
    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
    "topics": [
@@ -14587,7 +14616,7 @@
    "domain": "ecommerce",
    "llm_score": 3.0,
    "source": "Modern Retail",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Research analysis on how different content formats shape creator campaign performance in retail partnerships.",
    "title": "Modern Retail+ Research: How content formats shape creator campaign performance",
    "topics": [
@@ -17397,7 +17426,7 @@
    "domain": "ecommerce",
    "llm_score": 2.0,
    "source": "Modern Retail",
-   "status": "pending",
+   "status": "dropped",
    "summary": "An executive interview detailing the founder's plans following a brand acquisition.",
    "title": "Inside Grüns founder Chad Janis’ transformative year",
    "topics": [
@@ -17513,7 +17542,7 @@
    "domain": "ai",
    "llm_score": 5.0,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Intel announces software readiness for evolving AI models on its GPU D270 hardware.",
    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
    "topics": [
@@ -17984,7 +18013,7 @@
    "domain": "ai",
    "llm_score": 8.0,
    "source": "AWS ML Blog",
-   "status": "pending",
+   "status": "sent",
    "summary": "The Reuse Layer architecture proposes a governed catalog for prompts, pipelines, and reviews so both human engineers and AI agents can reuse validated building blocks.",
    "title": "Reuse Layer: What compounds when AI engineers leave the room",
    "topics": [
@@ -18305,7 +18334,7 @@
    "domain": "ai",
    "llm_score": 6.5,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Researchers introduce Angle-Scheduled Muon to replace implicit step decay in neural network training with an explicit schedule, addressing weight norm growth.",
    "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
    "topics": [
@@ -18752,7 +18781,7 @@
    "domain": "ai",
    "llm_score": 8.5,
    "source": "Hacker News",
-   "status": "pending",
+   "status": "sent",
    "summary": "Marlin-4B is a compact 2.6 GB open model that achieves 115 tokens per second while outperforming larger models like Mistral 24B and Gemma 12B.",
    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "topics": [
@@ -19394,7 +19423,7 @@
    "domain": "ai",
    "llm_score": 6.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "TRACER provides a temporal response-aware calibration method to mitigate visual degradation during weight-activation quantization in causal world models.",
    "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
    "topics": [
@@ -19792,7 +19821,7 @@
    "domain": "ai",
    "llm_score": 7.0,
    "source": "HF Daily Papers",
-   "status": "pending",
+   "status": "dropped",
    "summary": "Skydive Duo introduces a differentiable latent bridging method to handle continuous sensory streams and full-duplex speech without degrading model reasoning or dropping paralinguistic cues.",
    "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
    "topics": [
@@ -21919,7 +21948,7 @@
    "domain": "ai",
    "llm_score": 7.5,
    "source": "arXiv cs.CL",
-   "status": "pending",
+   "status": "sent",
    "summary": "AutoResearch-SQL evaluates LLM agents on automating text-to-SQL model improvements from literature review through evaluation under fixed GPU budgets.",
    "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
    "topics": [
@@ -22447,6 +22476,21 @@
    "ts": 1797531987.903929,
    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
    "why": "Important infrastructure optimization strategies for distributed LLM training workloads."
+  },
+  "e0005709d2": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers evaluated Claude Fable 5.2 on poker strategy decisions using the Model Context Protocol to connect with an external solver.",
+   "title": "From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold'em",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798604569.5002737,
+   "url": "https://arxiv.org/abs/2612.42608",
+   "why": "Demonstrates practical tool use via MCP for reasoning tasks."
   },
   "e0030dd628": {
    "domain": "ai",
@@ -25358,6 +25402,22 @@
    "ts": 1798331286.2065494,
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
    "why": "General AI safety study lacking direct relevance to ecommerce or software engineering."
+  },
+  "fc18f52bc9": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "Simon Willison",
+   "status": "sent",
+   "summary": "A developer demonstrates using OpenAI's voice control features to direct 3D modeling and printing tools in real time.",
+   "title": "Jarvis",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "multimodal"
+   ],
+   "ts": 1798604569.5002737,
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "why": "Showcases practical, multimodal agentic voice control for developer and design workflows."
   },
   "fc55a24f9a": {
    "domain": "ai",
