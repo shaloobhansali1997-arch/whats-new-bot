@@ -1070,6 +1070,20 @@
    "url": "https://huggingface.co/papers/2612.10884",
    "why": "Crucial study on scaling agent memory and experience transfer well beyond standard context windows."
   },
+  "0c742d8bac": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Congress prepares for new regulatory actions targeting Big Tech and AI data center energy costs following the 2026 midterms.",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798613145.8393648,
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "why": "High-level policy discussion without immediate technical impact for builders."
+  },
   "0c8ca8f19c": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -7991,6 +8005,20 @@
    "url": "https://huggingface.co/papers/2612.39578",
    "why": "Advances generative world modeling and multimodal video capabilities."
   },
+  "4ea7a706f5": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Cetus characterizes energy-efficient multi-tenant MoE deployment decisions on resource-constrained heterogeneous hardware.",
+   "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1798613145.8393648,
+   "url": "https://arxiv.org/abs/2612.45601",
+   "why": "Relevant for optimizing infrastructure and deployment costs for large models."
+  },
   "4eccb338d5": {
    "domain": "ecommerce",
    "llm_score": 6.5,
@@ -9463,6 +9491,21 @@
    "url": "https://huggingface.co/papers/2612.09051",
    "why": "Highlights physical reasoning capabilities in frontier multimodal agents."
   },
+  "5b47fd9501": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google announced updates featuring Gemini Titanium, Nano Banana 3, and Lyria 4 models.",
+   "title": "The latest AI news we announced in December 2026",
+   "topics": [
+    "llm-models",
+    "multimodal"
+   ],
+   "ts": 1798613145.8393648,
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "why": "New frontier model releases and capabilities from major labs."
+  },
   "5b669b4304": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -9744,6 +9787,21 @@
    "ts": 1797275384.5373504,
    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
    "why": "Off-topic cultural commentary with no relevance to AI engineering or ecommerce."
+  },
+  "603570613a": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Aevum enables accurate and scalable verification of cloud LLM inference outputs via deterministic replay.",
+   "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1798613145.8393648,
+   "url": "https://arxiv.org/abs/2612.45611",
+   "why": "Important for ensuring reliability and correct settings in cloud LLM deployments."
   },
   "6038bf24f1": {
    "domain": "ai",
@@ -10627,6 +10685,21 @@
    "ts": 1796879691.4240804,
    "url": "https://www.retaildive.com/news/lululemon-ceo-outlines-strategy-reset-year/876823/",
    "why": "Major retail strategy pivot from a prominent brand."
+  },
+  "6a3fab2c66": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Examines accuracy, latency, and cost trade-offs when scaling routing across large collections of sub-agents and tools.",
+   "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798613145.8393648,
+   "url": "https://arxiv.org/abs/2612.45484",
+   "why": "Addresses scaling bottlenecks for complex multi-agent architectures."
   },
   "6a73d131bd": {
    "domain": "ai",
@@ -12275,6 +12348,21 @@
    "ts": 1798432266.1760116,
    "url": "https://huggingface.co/papers/2612.37610",
    "why": "Relevant benchmark for real-time, dynamic task-switching agents."
+  },
+  "7853dc75d0": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Review of how TikTok Shop successfully gained brand trust and mainstream adoption.",
+   "title": "How TikTok Shop earned its credibility in 2026",
+   "topics": [
+    "marketplaces",
+    "ecommerce-trends"
+   ],
+   "ts": 1798613145.8393648,
+   "url": "https://www.modernretail.co/operations/how-tiktok-shop-earned-its-credibility-in-2026/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Valuable insights into major marketplace shifts and social commerce growth."
   },
   "7875a3fd48": {
    "domain": "ai",
@@ -15771,6 +15859,22 @@
    "ts": 1797877798.2459974,
    "url": "https://huggingface.co/papers/2612.30946",
    "why": "Novel transparency and safety monitoring technique for LLM reasoning."
+  },
+  "97d5e319b9": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Research demonstrates that single-run benchmark testing frequently misjudges LLM agent updates, highlighting the need for robust evaluation.",
+   "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1798613145.8393648,
+   "url": "https://arxiv.org/abs/2612.45641",
+   "why": "Directly impacts how developers evaluate and iterate on production LLM agents."
   },
   "98485e87b1": {
    "domain": "ai",
@@ -20096,6 +20200,21 @@
    "url": "https://www.retaildive.com/news/podcast-the-backroom-doug-stephens-2026-consumers-retailers-reflection/886341/",
    "why": "Too high-level and lacks actionable AI or retail tech insights."
   },
+  "c6ac5f0c05": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "BRACE-KV introduces a risk-controlled budget selection framework for KV-cache compression to optimize long-context LLM inference memory.",
+   "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
+   "topics": [
+    "infra-cost",
+    "llm-models"
+   ],
+   "ts": 1798613145.8393648,
+   "url": "https://arxiv.org/abs/2612.45573",
+   "why": "Crucial for reducing long-context LLM inference costs and memory bottlenecks."
+  },
   "c6af3db0a2": {
    "domain": "ecommerce",
    "llm_score": 6.0,
@@ -21359,6 +21478,21 @@
    "ts": 1797037435.156578,
    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
    "why": "Broad commentary on automation paradigms rather than concrete LLM/ecommerce tooling."
+  },
+  "d3c10e6e4c": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "ORPilot 0.2 extends an operations research modeling agent with solution validation and intermediate representation RAG.",
+   "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798613145.8393648,
+   "url": "https://arxiv.org/abs/2612.45556",
+   "why": "Showcases advanced agentic reasoning and validation patterns for technical workflows."
   },
   "d4327896f5": {
    "domain": "other",
