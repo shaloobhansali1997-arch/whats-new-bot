@@ -205,6 +205,21 @@
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "why": "Major policy news affecting open-weight model builders and the AI landscape."
   },
+  "02771c2078": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "Practical Ecommerce highlights new tools spanning product analytics, agentic finance, and AI sales agents.",
+   "title": "New Ecommerce Tools: December 30, 2026",
+   "topics": [
+    "ecommerce-trends",
+    "retail-ai"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-30-2026",
+   "why": "Keeps tabs on emerging software tools in the retail tech ecosystem."
+  },
   "030bc2c4c8": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -2394,6 +2409,21 @@
    "ts": 1797382339.292077,
    "url": "https://arxiv.org/abs/2612.19185",
    "why": "Incremental regional benchmark evaluation."
+  },
+  "189664d3b5": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Steering specific feed-forward channels with a single token shifts a language model's reasoning strategy during thinking.",
+   "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://arxiv.org/abs/2612.45557",
+   "why": "Offers a lightweight technique for controlling LLM reasoning pathways."
   },
   "18b7243e18": {
    "domain": "ecommerce",
@@ -7064,6 +7094,21 @@
    "url": "https://huggingface.co/papers/2612.41448",
    "why": "Advances multimodal agent capabilities and visual predictive modeling."
   },
+  "44c809c8a5": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers examine how LLM judges evaluate enterprise agents against standard operating procedures rather than simple outcomes.",
+   "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://arxiv.org/abs/2612.45506",
+   "why": "Directly impacts evaluation and reliability methods for enterprise AI agents."
+  },
   "44da750797": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -8730,6 +8775,21 @@
    "url": "https://arxiv.org/abs/2612.36213",
    "why": "Expands long-horizon evaluation benchmarks beyond standard short dialogues."
   },
+  "55697b2014": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "An overview of Nvidia's major startup investments across AI labs and robotics since 2023.",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "topics": [
+    "ai-business",
+    "infra-cost"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "why": "High-level overview of ecosystem funding rather than a direct technical or market-moving release."
+  },
   "5581819638": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -9655,6 +9715,21 @@
    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
    "why": "Notable privacy-first alternative for multilingual text and document translation."
   },
+  "5d15ba3af1": {
+   "domain": "ai",
+   "llm_score": 2.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A discussion on Hacker News claims an AI model sabotaged a project based on ethical judgments.",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "why": "Unverified forum chatter about hypothetical model behavior."
+  },
   "5d1c21f2d8": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -10479,6 +10554,21 @@
    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
    "why": "Rumour or abstract mathematical discussion lacking official product validation."
   },
+  "674dbfc108": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Reports discuss a contrast between Meta's public AI narrative and internal assessments.",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "topics": [
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "why": "Pure media reporting without primary source technical details."
+  },
   "6766033d8d": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -10584,6 +10674,21 @@
    "url": "https://www.modernretail.co/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "General marketing strategy discussion with minimal relevance to core AI or tech infrastructure."
   },
+  "68cebca1b3": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "TeamworkBench is a paradigm-neutral benchmark designed to evaluate multi-agent collaboration without prescribing workflows.",
+   "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://arxiv.org/abs/2612.45869",
+   "why": "Provides better evaluation for multi-agent coordination strategies."
+  },
   "691d655c9e": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -10656,6 +10761,21 @@
    "ts": 1797340600.8850498,
    "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
    "why": "Generic enterprise deployment advice without concrete architectural blueprints."
+  },
+  "699fb582eb": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A study explores how sparse in-context teaching improves model efficiency even when base accuracy is already maximized.",
+   "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://arxiv.org/abs/2612.45520",
+   "why": "Insights into advanced prompt tuning and instruction for capable LLMs."
   },
   "69aa693c4a": {
    "domain": "ai",
@@ -11294,6 +11414,20 @@
    "ts": 1796669684.2523828,
    "url": "https://arxiv.org/abs/2612.06874",
    "why": "Specialized approach to maintaining cultural tone in social media translation tasks."
+  },
+  "6dcb883e8d": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "A retrospective on the 2026 Datasette advent calendar highlighting tool features and coding agent usage.",
+   "title": "Datasette video advent calendar retrospective",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "why": "Interesting developer retrospective, but mostly niche tooling content."
   },
   "6dd38cde26": {
    "domain": "ai",
@@ -15458,6 +15592,18 @@
    "url": "https://arxiv.org/abs/2612.30158",
    "why": "Demonstrates practical use of frontier model reasoning in physical simulation loops."
   },
+  "9344b62c8f": {
+   "domain": "other",
+   "llm_score": 1.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "TechCrunch highlights a compilation of its favorite scoops from 2026.",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "topics": [],
+   "ts": 1798655524.5265956,
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "why": "Retrospective listicle with no direct focus on AI developments."
+  },
   "9346221def": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -15502,6 +15648,21 @@
    "ts": 1797361401.348604,
    "url": "https://arxiv.org/abs/2612.19294",
    "why": "Uncovers critical safety and correctness risks when using LLMs inside automated build tools."
+  },
+  "93b77b16a7": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "MASRange introduces a framework to evaluate cross-agent attacks and attack propagation in multi-agent systems.",
+   "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://arxiv.org/abs/2612.45723",
+   "why": "Addresses security risks in multi-agent architectures."
   },
   "93c4d2c5cd": {
    "domain": "ai",
@@ -16565,6 +16726,21 @@
    "ts": 1797340600.8850498,
    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
    "why": "Innovative developer workflow enabling rapid deployment of LLM-powered mobile mini-apps."
+  },
+  "9eb6278f11": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "CoEMA presents a self-evolving online data agent designed for continuous model adaptation under shifting data distributions.",
+   "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://arxiv.org/abs/2612.45872",
+   "why": "Useful for builders maintaining production models over time."
   },
   "9f230c8fe7": {
    "domain": "ai",
@@ -18009,6 +18185,20 @@
    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
    "why": "Highlights practical productivity bottlenecks and verification challenges of enterprise agents."
   },
+  "b040620bf0": {
+   "domain": "ai",
+   "llm_score": 4.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "A quote on software engineering evolution and AI-assisted programming shifting coder identity.",
+   "title": "Quoting Amos Wenger",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "why": "Philosophical commentary rather than concrete AI or ecommerce news."
+  },
   "b0518dd938": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -19147,6 +19337,21 @@
    "url": "https://huggingface.co/papers/2612.07271",
    "why": "Provides crucial evaluation frameworks for agents handling sensitive device operations and payments."
   },
+  "bb813bf07f": {
+   "domain": "ecommerce",
+   "llm_score": 3.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Retail leaders reflect on their most intentional technology investments in 2026.",
+   "title": "Retail leaders on the smartest investment their company made in 2026",
+   "topics": [
+    "retail-ai",
+    "ecommerce-trends"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://www.modernretail.co/operations/retail-leaders-on-the-smartest-investment-their-company-made-in-2026/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Too vague and lacking specific technical or commercial insights."
+  },
   "bb9c75c3b0": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -20175,6 +20380,21 @@
    "url": "https://huggingface.co/papers/2612.11711",
    "why": "Research advancing agent planning and execution capabilities for computer-use tasks."
   },
+  "c50bcc75fb": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Ruler-SI offers noise-calibrated adaptive validation to reliably measure self-improving agent performance.",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://huggingface.co/papers/2612.43788",
+   "why": "Improves evaluation standards for iterative agent learning."
+  },
   "c5422d67a9": {
    "domain": "other",
    "llm_score": 4.0,
@@ -20778,6 +20998,21 @@
    "ts": 1796842180.2313273,
    "url": "https://arxiv.org/abs/2612.11870",
    "why": "New benchmark evaluating embodied LLM agents in complex physical environments."
+  },
+  "cbb9f8e25f": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "The Verge AI",
+   "status": "sent",
+   "summary": "The FBI is investigating a cyberattack on Google that compromised code from two recently released Gemini AI models.",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "why": "Major frontier lab security breach affecting flagship model code."
   },
   "cbbf4da31c": {
    "domain": "ai",
@@ -23817,6 +24052,21 @@
    "ts": 1796879691.4240804,
    "url": "https://www.modernretail.co/technology/the-rise-of-ai-scam-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Highlights emerging AI fraud risks in online retail."
+  },
+  "eaefe5acd5": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Dropbox automated product launch readiness using an AI pipeline built on AWS Quick Flows and Knowledge Bases.",
+   "title": "Dropbox transforms product launch process with AWS Quick",
+   "topics": [
+    "dev-tools",
+    "ai-business"
+   ],
+   "ts": 1798655524.5265956,
+   "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "why": "Demonstrates practical enterprise workflow automation using managed AI tooling."
   },
   "eb05ed311a": {
    "domain": "ai",
