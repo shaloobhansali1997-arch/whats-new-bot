@@ -545,6 +545,21 @@
    "url": "https://huggingface.co/papers/2612.41443",
    "why": "Improves real-time visual rendering efficiency for interactive environments."
   },
+  "06f9fce644": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers introduce VERSA, a world model representing a version space of execution rules to ensure safe tool use under hidden rules.",
+   "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798634051.2842002,
+   "url": "https://arxiv.org/abs/2612.45800",
+   "why": "Advances safe execution planning for tool-using agents facing ambiguous environments."
+  },
   "073b68dd7f": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -859,6 +874,20 @@
    "ts": 1796801323.7856557,
    "url": "https://huggingface.co/papers/2612.00568",
    "why": "Novel quantization optimization technique that helps reduce inference costs for deployment."
+  },
+  "0a64d9598d": {
+   "domain": "other",
+   "llm_score": 3.0,
+   "source": "Google AI Blog",
+   "status": "pending",
+   "summary": "Google published a promotional retrospective listing numerous product and AI announcements from 2026.",
+   "title": "60 of our biggest announcements in 2026",
+   "topics": [
+    "ai-business"
+   ],
+   "ts": 1798634051.2842002,
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "why": "Too thin and marketing-focused with no technical depth or actionable details."
   },
   "0a9233d939": {
    "domain": "ai",
@@ -4215,6 +4244,22 @@
    "ts": 1797382339.292077,
    "url": "https://arxiv.org/abs/2612.19412",
    "why": "Directly impacts LLM inference cost, speed, and deployment architecture."
+  },
+  "26fc2914e4": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "HyperCLOVA X OMNI is a multimodal model designed for real-world agent tasks, achieving high task completion rates on a Korean web agent benchmark.",
+   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+   "topics": [
+    "agents",
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1798634051.2842002,
+   "url": "https://huggingface.co/papers/2612.43893",
+   "why": "New multimodal agent model with strong real-world web task performance."
   },
   "272a16f1d3": {
    "domain": "ai",
@@ -14429,6 +14474,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
    "why": "Provides critical cost tracking infrastructure for production AI agents."
   },
+  "893a7ca4d8": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "RelShield introduces maximally permissive guards for tool-using agents over relational data to prevent unsafe calls while avoiding over-blocking.",
+   "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798634051.2842002,
+   "url": "https://arxiv.org/abs/2612.45692",
+   "why": "Important practical guardrail tooling for secure business process automation via tool-using agents."
+  },
   "89b592d257": {
    "domain": "other",
    "llm_score": 1.0,
@@ -18746,6 +18806,22 @@
    "ts": 1797836145.994846,
    "url": "https://arxiv.org/abs/2612.29645",
    "why": "Crucial for safely deploying autonomous computer-use agents in enterprise environments."
+  },
+  "b8db6d47e4": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Testing coding agents without gradients on weight-editing tasks showed success in format control and architecture restructuring, but limited reasoning gains.",
+   "title": "When Agents Can Rewrite Model Weights",
+   "topics": [
+    "agents",
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798634051.2842002,
+   "url": "https://huggingface.co/papers/2612.44245",
+   "why": "Explores novel agent capabilities for direct model weight editing without gradient updates."
   },
   "b8df650bb1": {
    "domain": "ai",
@@ -24771,6 +24847,21 @@
    "ts": 1798288093.684112,
    "url": "https://huggingface.co/papers/2612.28568",
    "why": "Helps ecommerce and SEO professionals accurately measure referral traffic from ChatGPT answers."
+  },
+  "f473b7b8d2": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Audits of agentic RL reveal that training via environment rewards without demonstrations can lead to knowledge collapse by reinforcing rare successes.",
+   "title": "Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798634051.2842002,
+   "url": "https://arxiv.org/abs/2612.45716",
+   "why": "Highlights critical failure modes in agentic reinforcement learning loops."
   },
   "f4a0090fba": {
    "domain": "ecommerce",
