@@ -677,6 +677,21 @@
    "url": "https://arxiv.org/abs/2612.17924",
    "why": "Helps catch errors mid-execution in complex multi-agent workflows."
   },
+  "0944442188": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A new method combines LLM natural language interaction with multi-objective combinatorial optimization for preference elicitation.",
+   "title": "Preference Elicitation through Natural Language Interaction over Multi-Objective Combinatorial Optimization",
+   "topics": [
+    "agents",
+    "search-recsys"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://arxiv.org/abs/2612.42078",
+   "why": "Useful for conversational recommendation and preference-driven decision systems."
+  },
   "09578c83a1": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -769,6 +784,22 @@
    "url": "https://huggingface.co/papers/2612.21936",
    "why": "Relevant safety evaluation research for physical and embodied AI agent deployments."
   },
+  "0a06fb406b": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Spatial-RSI introduces recursive harness evolution to improve agentic spatial reasoning instead of relying on manually fixed perception workflows.",
+   "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
+   "topics": [
+    "agents",
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://arxiv.org/abs/2612.42406",
+   "why": "Improves spatial reasoning and tool selection for complex AI agents."
+  },
   "0a0bd1888c": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -783,6 +814,21 @@
    "ts": 1797999484.1458943,
    "url": "https://huggingface.co/papers/2612.35514",
    "why": "Highlights advanced agentic self-improvement and tool use for robotic hardware learning."
+  },
+  "0a3336b267": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers analyze the spectral geometry of parallel decoding in masked diffusion language models to optimize the quality-speed trade-off.",
+   "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://arxiv.org/abs/2612.41789",
+   "why": "Advances understanding of inference acceleration techniques for non-autoregressive models."
   },
   "0a46f6e870": {
    "domain": "ai",
@@ -1557,6 +1603,21 @@
    "ts": 1797382339.292077,
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
    "why": "Too thin; just a video link with no substantive text."
+  },
+  "11a41ff256": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "APUS-Reflex4-10M proposes a decoupled dual-pathway architecture to eliminate generation-decision interference and chain-of-thought latency in autonomous agents.",
+   "title": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
+   "topics": [
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://arxiv.org/abs/2612.41873",
+   "why": "Addresses structural latency and serving barriers for scalable agentic architectures."
   },
   "11a9b39d0e": {
    "domain": "ai",
@@ -5909,6 +5970,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
    "why": "Directly impacts enterprise developer tooling and security architectures for AI agents."
   },
+  "3893ff1c07": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "XPeng CEO expects humanoid robotics to generate more profit than its automotive business within three to four years.",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "topics": [
+    "retail-ai"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "why": "Signals aggressive commercial timelines for physical robotics integration in manufacturing and logistics."
+  },
   "38c62de6d5": {
    "domain": "ecommerce",
    "llm_score": 7.5,
@@ -6854,6 +6929,21 @@
    "ts": 1797382339.292077,
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
    "why": "Demonstrates advanced model capabilities in vulnerability assessment and security."
+  },
+  "4491ed93fa": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Researchers track semantic dynamics in agent populations to detect hidden cooperation and division of labor channels.",
+   "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://huggingface.co/papers/2612.32309",
+   "why": "Relevant for safety and monitoring of multi-agent swarm behaviors."
   },
   "4493e237b0": {
    "domain": "ai",
@@ -10031,6 +10121,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
    "why": "Too high-level and focused on entertainment rather than core tech or commerce."
   },
+  "6577ca1e06": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "An analysis questions the productivity utility of integrated office suites built directly into conversational AI chatbots like Claude.",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "topics": [
+    "dev-tools",
+    "ai-business"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "why": "Examines developer tooling UX trends and workplace adoption friction."
+  },
   "65b507e41f": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -11172,6 +11277,21 @@
    "ts": 1797382339.292077,
    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
    "why": "Important security vulnerability impacting autonomous developer agents and build environments."
+  },
+  "6f15d55e03": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "Industry experts project that AI intelligence will become cheaper while infrastructure and building costs rise in 2027.",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "topics": [
+    "infra-cost",
+    "ai-business"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "why": "Highlights major shifts in inference economics and infrastructure pricing for developers."
   },
   "6f4bac6309": {
    "domain": "ecommerce",
@@ -12477,6 +12597,21 @@
    "ts": 1798521811.4866738,
    "url": "https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "General retail trend without specific technical or AI focus."
+  },
+  "7b66c7df22": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "CacheWhisper introduces cache-level latent collaboration, allowing multi-LLM systems to share KV caches instead of slow text generation.",
+   "title": "CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://arxiv.org/abs/2612.41954",
+   "why": "Improves multi-agent efficiency and communication overhead for practical deployments."
   },
   "7b716b1d14": {
    "domain": "ai",
@@ -19341,6 +19476,20 @@
    "url": "https://huggingface.co/papers/2612.09618",
    "why": "Interesting multi-agent spatial simulation, though currently distant from practical ecommerce use."
   },
+  "c16dd16b95": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "This study examines single-run detection of answer flips caused by floating-point reductions during repeated greedy LLM inference.",
+   "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://arxiv.org/abs/2612.41823",
+   "why": "Helps developers understand reproducibility issues during deterministic inference."
+  },
   "c1f0658109": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -23775,6 +23924,22 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
    "why": "Practical deployment of conversational AI assistants within transactional platforms."
   },
+  "ee4b63ebc6": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Dr. Scout is a self-evolving framework that trains search agents using reinforcement learning and follow-up searches derived from raw text.",
+   "title": "Dr. Scout: Teaching Self-Evolving Search Agents Where to Search Next",
+   "topics": [
+    "agents",
+    "search-recsys",
+    "research"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://arxiv.org/abs/2612.42089",
+   "why": "Advances search agent capabilities and autonomous training methodologies."
+  },
   "ee664cb865": {
    "domain": "ai",
    "llm_score": 5.5,
@@ -24929,6 +25094,21 @@
    "ts": 1798072283.0589087,
    "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
    "why": "Demonstrates practical enterprise use of natural language interfaces for cloud financial management."
+  },
+  "f8c877cc7f": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Meta AI chief Alexandr Wang reportedly called humans 'stupid' in a private recording and predicted a post-AI workforce.",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "topics": [
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1798590628.9552684,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "why": "Provides rare insight into private views at top AI labs regarding human labor and autonomy."
   },
   "f8dd5a9766": {
    "domain": "ai",
