@@ -10767,6 +10767,21 @@
    "url": "https://arxiv.org/abs/2612.25625",
    "why": "Crucial reliability insight for builders deploying autonomous agents to make critical decisions."
   },
+  "6721465e5e": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Youtu-VL-GUI is an open GUI-only computer-use agent that operates macOS, Windows, and Ubuntu using only screenshots, mouse, and keyboard.",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "topics": [
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1798720698.0115757,
+   "url": "https://huggingface.co/papers/2612.48633",
+   "why": "Provides an open-weight foundation for cross-platform GUI operating agents."
+  },
   "672f85fba0": {
    "domain": "other",
    "llm_score": 3.0,
@@ -12624,6 +12639,22 @@
    "ts": 1797037435.156578,
    "url": "https://news.ycombinator.com/item?id=50854831",
    "why": "Community reading list thread with no primary technical announcements."
+  },
+  "76ddc8da43": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "Practical Ecommerce",
+   "status": "pending",
+   "summary": "Explores three distinct technical approaches for how recipient AI assistants can find, interpret, and act on promotional emails.",
+   "title": "3 Approaches to AI Inbox Optimization",
+   "topics": [
+    "retail-ai",
+    "search-recsys",
+    "ecommerce-trends"
+   ],
+   "ts": 1798720698.0115757,
+   "url": "https://www.practicalecommerce.com/3-approaches-to-ai-inbox-optimization",
+   "why": "Directly impacts how retail brands approach AI inbox optimization and agentic shopping."
   },
   "7720acea4a": {
    "domain": "ai",
@@ -19808,6 +19839,21 @@
    "url": "https://huggingface.co/papers/2612.40783",
    "why": "Advances multi-modal agent learning and execution feedback handling."
   },
+  "bc28f0d12d": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SkyCUA is a dual-speed computer-use framework that predicts direct actions fast while keeping explicit reasoning on a shared backbone.",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "topics": [
+    "agents",
+    "llm-models"
+   ],
+   "ts": 1798720698.0115757,
+   "url": "https://huggingface.co/papers/2612.48821",
+   "why": "Advances real-time GUI agent execution speed without sacrificing model reasoning."
+  },
   "bc70442d24": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -21206,6 +21252,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
    "why": "Useful pattern for platform and IT teams governing multi-model enterprise LLM deployments."
   },
+  "c9b900ac4d": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Summary--Witness is a causal history-compression algorithm that shrinks retired tool history into compact state summaries and source excerpts for agent SFT.",
+   "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798720698.0115757,
+   "url": "https://arxiv.org/abs/2612.47560",
+   "why": "Solves context growth and supervision cost issues in long-running agent trajectories."
+  },
   "c9f18b4d6a": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -21621,6 +21682,21 @@
    "ts": 1797051358.0317256,
    "url": "https://huggingface.co/papers/2612.01299",
    "why": "Advances high-resolution 3D reconstruction speed and memory efficiency."
+  },
+  "cd9f2fb5fb": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A technique allowing zero-shot multi-label classification in a single forward pass by listing labels and reading 'yes' probabilities at colons.",
+   "title": "Answer Every Label at Once: One-Pass Multi-Label Classification with a Pre-Filled Answer Sheet",
+   "topics": [
+    "dev-tools",
+    "llm-models"
+   ],
+   "ts": 1798720698.0115757,
+   "url": "https://arxiv.org/abs/2612.47496",
+   "why": "Drastically reduces inference cost and latency for multi-label classification tasks."
   },
   "cdc41b42f5": {
    "domain": "ai",
