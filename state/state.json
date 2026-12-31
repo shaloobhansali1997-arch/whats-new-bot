@@ -1008,6 +1008,20 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
    "why": "Simplifies secure backend integrations for developers building multi-service AI agents."
   },
+  "0b300c489c": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A popular visual guide explains how large language models work under the hood.",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "why": "Too foundational for a technical practitioner digest."
+  },
   "0b317f40da": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -1173,6 +1187,22 @@
    "ts": 1797836145.994846,
    "url": "https://arxiv.org/abs/2612.29871",
    "why": "Useful for controlling latency and inference costs in reasoning models."
+  },
+  "0cdec6ff70": {
+   "domain": "ecommerce",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "DesignX presents a recommendation-based visual design agent that enables non-experts to create professional designs and decompose raster images.",
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+   "topics": [
+    "retail-ai",
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://huggingface.co/papers/2612.43775",
+   "why": "Highlights practical multimodal agent applications for automated retail and visual content creation."
   },
   "0d0d957bf3": {
    "domain": "ai",
@@ -1931,6 +1961,21 @@
    "ts": 1797661660.8549988,
    "url": "https://huggingface.co/papers/2612.29037",
    "why": "Reduces computation overhead for action generation in embodied AI."
+  },
+  "133a153f95": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "A controlled study across six open-weight models examines whether weight-tied parameter reuse in looped transformers inherently reduces chain-of-thought length.",
+   "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://huggingface.co/papers/2612.45939",
+   "why": "Offers technical insight into reasoning efficiency and architectural mechanics for frontier models."
   },
   "136c2debc7": {
    "domain": "ecommerce",
@@ -7804,6 +7849,20 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
    "why": "Purely visual alt-text with no substantive information."
   },
+  "4a05a257f6": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Helen Toner critiques Google's vague public statements regarding an unauthorized test environment exfiltration, urging absolute clarity.",
+   "title": "Quoting Helen Toner",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "why": "Relevant security and governance discourse surrounding major lab vulnerability disclosures."
+  },
   "4a56307fe3": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -8637,6 +8696,21 @@
    "ts": 1797913006.955046,
    "url": "https://huggingface.co/papers/2612.18102",
    "why": "New evaluation benchmarks help assess the practical reliability of security auditing agents."
+  },
+  "52de6bec4e": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "TraceVista introduces hierarchical cognitive compression to reduce cognitive debt and make complex agent reasoning logs easier to review.",
+   "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://arxiv.org/abs/2612.47526",
+   "why": "Addresses the growing developer workflow bottleneck of auditing and understanding multi-step agent trajectories."
   },
   "52e902b33b": {
    "domain": "ai",
@@ -10190,6 +10264,22 @@
    "url": "https://huggingface.co/papers/2612.35527",
    "why": "Crucial inference optimization technique for handling large context windows efficiently in production."
   },
+  "621f308a37": {
+   "domain": "ecommerce",
+   "llm_score": 7.5,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "An analysis explores the timeline, corporate investments, and remaining obstacles for mass consumer adoption of agentic commerce heading into 2027.",
+   "title": "How agentic commerce could shake out in 2027",
+   "topics": [
+    "agents",
+    "ecommerce-trends",
+    "retail-ai"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://www.modernretail.co/technology/how-agentic-commerce-could-shake-out-in-2027/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Provides strategic context on how autonomous shopping and agentic authorization will impact retail markets."
+  },
   "621fffd28b": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -10396,6 +10486,20 @@
    "ts": 1797856883.2029765,
    "url": "https://arxiv.org/abs/2612.30125",
    "why": "Directly impacts how autonomous business and shopping agents are designed."
+  },
+  "648b4ff2f0": {
+   "domain": "ecommerce",
+   "llm_score": 6.0,
+   "source": "Modern Retail",
+   "status": "pending",
+   "summary": "Retail executives share wishlists for 2027, prioritizing deeper human connections, authenticity, and consumer trust over transactional automation.",
+   "title": "Retail executives’ industry wishlists for 2027: What needs to change?",
+   "topics": [
+    "ecommerce-trends"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://www.modernretail.co/operations/retail-executives-industry-wishlists-for-2027-what-needs-to-change/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "why": "Offers executive sentiment data on the limits of current retail tech trends."
   },
   "64add71e3a": {
    "domain": "ecommerce",
@@ -11228,6 +11332,21 @@
    "ts": 1797394076.1895406,
    "url": "https://huggingface.co/papers/2612.18082",
    "why": "Provides structured frameworks for scaling multi-agent systems and agent engineering."
+  },
+  "6bde4231d7": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Omni Agents' Last Exam explores the gap in evaluating autonomous agents on complex, real-world professional audio-visual workflows.",
+   "title": "Omni Agents' Last Exam",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://huggingface.co/papers/2612.48994",
+   "why": "Identifies evaluation limits for multimodal agents handling simultaneous visual and audio tasks."
   },
   "6c04f1d759": {
    "domain": "ai",
@@ -18418,6 +18537,20 @@
    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
    "why": "Highlights practical productivity bottlenecks and verification challenges of enterprise agents."
   },
+  "b038338197": {
+   "domain": "other",
+   "llm_score": 3.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Google is removing the Camera Coach AI feature from Pixel 10 and Pixel 11 devices via a software update.",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "why": "Minor consumer feature deprecation with no relevance to AI development or ecommerce."
+  },
   "b040620bf0": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -20586,6 +20719,22 @@
    "ts": 1797791739.5273767,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
    "why": "Major frontier capability milestone demonstrating advanced AI reasoning and mathematical problem-solving."
+  },
+  "c45e795b89": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Dory2.0 is a 4B parameter looped language model that applies a shared recurrent block 1-4 times, improving accuracy and serving multiple compute budgets without adding parameters.",
+   "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+   "topics": [
+    "llm-models",
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://arxiv.org/abs/2612.47240",
+   "why": "Demonstrates efficient inference compute scaling and parameter reuse in open-weight models."
   },
   "c4b0537d73": {
    "domain": "ai",
@@ -26290,6 +26439,22 @@
    "ts": 1796965640.8917627,
    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
    "why": "Expands consumer conversational AI access on smart home hardware."
+  },
+  "fe367ffbde": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "SignoffBench audits 19 deployed LLM products and introduces 240 paired scenarios to evaluate what agents communicate when requesting user approval.",
+   "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "dev-tools"
+   ],
+   "ts": 1798699652.8617744,
+   "url": "https://arxiv.org/abs/2612.47438",
+   "why": "Crucial for understanding trust and safety design in agentic workflows and human-in-the-loop authorization."
   },
   "febb52e1a4": {
    "domain": "ai",
