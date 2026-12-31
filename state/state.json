@@ -1576,6 +1576,21 @@
    "url": "https://huggingface.co/papers/2612.17132",
    "why": "Improves real-time robotic control and action execution speed."
   },
+  "10fa30ede3": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Introduces Privasis Enterprise to evaluate need-to-know text sanitization based on shifting sharing contexts.",
+   "title": "Privasis Enterprise: Learning Need-to-Know Text Sanitization from the Sharing Context",
+   "topics": [
+    "policy-safety",
+    "llm-models"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://arxiv.org/abs/2612.45799",
+   "why": "Addresses enterprise data privacy and dynamic disclosure constraints for language models."
+  },
   "1112027d59": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -1959,6 +1974,21 @@
    "ts": 1797424595.2697587,
    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
    "why": "Consumer robotics speculation with little immediate relevance to LLMs or ecommerce."
+  },
+  "14b2d58091": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Nvidia's extensive financial investments in specialized cloud providers ('neoclouds') face turbulence heading into 2027.",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "topics": [
+    "infra-cost",
+    "ai-business"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "why": "Highlights potential shifts in AI compute availability and infrastructure pricing dynamics."
   },
   "14edffff12": {
    "domain": "ai",
@@ -8604,6 +8634,21 @@
    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
    "why": "New model capability integrated directly into major consumer search infrastructure."
   },
+  "540c742d3b": {
+   "domain": "ecommerce",
+   "llm_score": 5.0,
+   "source": "Retail Dive",
+   "status": "pending",
+   "summary": "DXL has called off its planned merger with plus-apparel conglomerate FullBeauty.",
+   "title": "DXL calls off merger with plus-apparel conglomerate FullBeauty",
+   "topics": [
+    "marketplaces",
+    "ecommerce-trends"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/",
+   "why": "Retail consolidation news with limited broad technology or ecommerce platform implications."
+  },
   "5420415420": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -9242,6 +9287,22 @@
    "ts": 1796755575.17012,
    "url": "https://huggingface.co/blog/ssh-post-quantum",
    "why": "Off-topic infrastructure update unrelated to LLMs or ecommerce."
+  },
+  "58bff79232": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Senpex built a self-serve logistics and delivery agent using Amazon Bedrock AgentCore for plain-language operational queries.",
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "retail-ai",
+    "payments-logistics"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "why": "Demonstrates practical agentic workflow automation in last-mile delivery and logistics."
   },
   "58f657657c": {
    "domain": "ai",
@@ -11149,6 +11210,21 @@
    "url": "https://arxiv.org/abs/2612.19275",
    "why": "Crucial insights for builders relying on LLM-as-a-judge for safety and monitoring pipelines."
   },
+  "6c3656a207": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Identifies 'experience mirage' in financial LLM agents, showing how real trading history can produce misleading memory optimization.",
+   "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://arxiv.org/abs/2612.45911",
+   "why": "Highlights memory and learning reliability pitfalls in autonomous financial and business agents."
+  },
   "6c5bc784dd": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -11750,6 +11826,22 @@
    "ts": 1798521811.4866738,
    "url": "https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
    "why": "Explores consumer reactions to AI visuals in fashion marketing."
+  },
+  "7102fd1106": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "arXiv cs.AI",
+   "status": "sent",
+   "summary": "HistBound introduces a framework for checking and enforcing authorization history scopes for persistent LLM agents.",
+   "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+   "topics": [
+    "agents",
+    "policy-safety",
+    "dev-tools"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://arxiv.org/abs/2612.45906",
+   "why": "Crucial for securing multi-session, tool-driven agent architectures against permission drift."
   },
   "711573dcb6": {
    "domain": "ai",
@@ -12616,6 +12708,22 @@
    "ts": 1797037435.156578,
    "url": "https://www.retaildive.com/news/rent-the-runway-adds-another-nordstrom-alum-c-suite-chief-technology-officer/877060/",
    "why": "Executive leadership change in an online apparel rental platform."
+  },
+  "78ce597c98": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "LossSlice decouples context access from token updates in Shared-KV Transformers to optimize multi-turn agent training.",
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "topics": [
+    "infra-cost",
+    "llm-models",
+    "dev-tools"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://huggingface.co/papers/2612.46746",
+   "why": "Optimizes memory and computational overhead for long-context agent training runs."
   },
   "7911e428e8": {
    "domain": "ai",
@@ -14170,6 +14278,22 @@
    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
    "why": "General startup advice rather than concrete model or infrastructure news."
   },
+  "85d2d946dd": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "BaseQuant presents a high-fidelity quantization technique for local LLM inference that minimizes tensor-level error.",
+   "title": "BaseQuant: High-Fidelity Quantisation for Local LLM Inference",
+   "topics": [
+    "llm-models",
+    "infra-cost",
+    "open-source"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://arxiv.org/abs/2612.45785",
+   "why": "Improves local model performance and reduces compounding errors in multi-step agent setups."
+  },
   "8623c0de10": {
    "domain": "ecommerce",
    "llm_score": 6.0,
@@ -14722,6 +14846,22 @@
    "ts": 1797575554.2730098,
    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
    "why": "Geopolitical and regulatory news without direct builder impact."
+  },
+  "8a60ef83e2": {
+   "domain": "ai",
+   "llm_score": 6.8,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers explore weight-space programming (WSP), where LLMs use short programs to edit the weights of other models instead of gradient training. The study examines whether these edits can improve general model fluency and where knowledge transfer fails.",
+   "title": "Evaluating Fluency and Knowledge Transfer in LLM Weight Editing",
+   "topics": [
+    "llm-models",
+    "research",
+    "open-source"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://arxiv.org/abs/2612.45923",
+   "why": "Relevant to open-weight model adaptation and recursive self-improvement techniques."
   },
   "8a8078fe23": {
    "domain": "ai",
@@ -16573,6 +16713,21 @@
    "ts": 1796755575.17012,
    "url": "https://openai.com/index/millennium-expands-openai-access",
    "why": "Enterprise adoption milestone for OpenAI models in finance."
+  },
+  "9dad24a0ed": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Analyzes credit-assignment failures in long-horizon LLM reinforcement learning and proposes focal advantage adjustments.",
+   "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://huggingface.co/papers/2612.37570",
+   "why": "Directly impacts training efficiency and reasoning capabilities for complex agent tasks."
   },
   "9e301a2a19": {
    "domain": "ai",
@@ -19517,6 +19672,22 @@
    "url": "https://arxiv.org/abs/2612.07134",
    "why": "Directly addresses context overhead and efficiency challenges for deploying advanced LLM agents."
   },
+  "bd55ba7eb9": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This paper combines weight-space programming with recursive self-improvement, allowing a strong language model to edit the weights of smaller open-weight models using trial forward passes. The approach aims to automate iterative model self-improvement without traditional training costs.",
+   "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+   "topics": [
+    "llm-models",
+    "research",
+    "open-source"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://arxiv.org/abs/2612.45929",
+   "why": "Presents novel methods for automated open-weight model editing and self-improvement."
+  },
   "bd65a0cba8": {
    "domain": "other",
    "llm_score": 4.0,
@@ -22096,6 +22267,21 @@
    "ts": 1797877798.2459974,
    "url": "https://huggingface.co/papers/2612.30758",
    "why": "Improves scaling efficiency for 3D computer vision and reconstruction models."
+  },
+  "d775942587": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Amazon SageMaker now offers optimized generative AI inference recommendations directly on HyperPod clusters.",
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1798677023.427316,
+   "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "why": "Streamlines infrastructure selection and deployment configurations for production LLMs."
   },
   "d776b157e8": {
    "domain": "ai",
