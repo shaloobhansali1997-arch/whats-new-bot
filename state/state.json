@@ -6806,6 +6806,22 @@
    "url": "https://arxiv.org/abs/2612.40341",
    "why": "Practical operational use case for LLM agents in industrial supply chain and quality assurance."
   },
+  "3f5034555c": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "ATLAS combines unsupervised clustering with iterative LLM-guided refinement to distill custom topic classifiers into compact T5 models.",
+   "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
+   "topics": [
+    "llm-models",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1798741899.5250182,
+   "url": "https://arxiv.org/abs/2612.47363",
+   "why": "Practical distillation method for deploying domain-specific text classifiers efficiently."
+  },
   "3f850ce7c1": {
    "domain": "other",
    "llm_score": 3.0,
@@ -6860,6 +6876,20 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06498",
    "why": "Methodological research on cross-lingual safety evaluation."
+  },
+  "409a095bc8": {
+   "domain": "other",
+   "llm_score": 6.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Amazon EBS Adaptive Volumes bill storage based on actual data stored rather than provisioned capacity, lowering migration costs.",
+   "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "topics": [
+    "infra-cost"
+   ],
+   "ts": 1798741899.5250182,
+   "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "why": "Infrastructure cost optimization directly relevant to cloud-hosted system builders."
   },
   "40bcf391c4": {
    "domain": "ai",
@@ -6963,6 +6993,18 @@
    "ts": 1798309439.6074445,
    "url": "https://huggingface.co/papers/2612.35372",
    "why": "Specialized audio-visual research with little direct impact on text/multimodal commerce applications."
+  },
+  "41d836294a": {
+   "domain": "ai",
+   "llm_score": 3.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "A running list of discontinued AI projects and startup closures.",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "topics": [],
+   "ts": 1798741899.5250182,
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "why": "General industry retrospective lacking deep technical or market substance."
   },
   "427c5cab29": {
    "domain": "ecommerce",
@@ -8230,6 +8272,22 @@
    "ts": 1796665757.7199414,
    "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
    "why": "Demonstrates enterprise architecture patterns for production-grade agentic data systems."
+  },
+  "4e230cbb3f": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Part 1 of Samsung's multiagent AIOps journey covers runtime, observability, evaluation, and guardrails on Amazon Bedrock AgentCore.",
+   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "policy-safety"
+   ],
+   "ts": 1798741899.5250182,
+   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+   "why": "Valuable patterns for production agent operations and safety guardrails."
   },
   "4e3d89fc57": {
    "domain": "ai",
@@ -9956,6 +10014,22 @@
    "ts": 1797661660.8549988,
    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
    "why": "High-level commentary on AI risk perspectives."
+  },
+  "5d38687d9c": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "AWS ML Blog",
+   "status": "pending",
+   "summary": "Samsung Account's SRE team details practical use cases of a multiagent AIOps system built on Amazon Bedrock AgentCore.",
+   "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1798741899.5250182,
+   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+   "why": "Real-world production insights on deploying agentic architectures for massive-scale services."
   },
   "5d94d1309a": {
    "domain": "ai",
@@ -13721,6 +13795,22 @@
    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
    "why": "Highlights practical limits of deploying agent swarms."
   },
+  "80aa29dd13": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Recursive Diffusion Transformer (R-DiT) introduces recursion depth as a new compute-scaling axis to improve generation without massive parameter footprints.",
+   "title": "R-DiT: Recursive Diffusion Transformers",
+   "topics": [
+    "llm-models",
+    "research",
+    "infra-cost"
+   ],
+   "ts": 1798741899.5250182,
+   "url": "https://huggingface.co/papers/2612.48479",
+   "why": "Novel architectural scaling axis that could improve inference efficiency for generative models."
+  },
   "80b033061a": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -15334,6 +15424,21 @@
    "ts": 1797394076.1895406,
    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
    "why": "Significant funding and market valuation for a prominent AI interpretability and safety auditor."
+  },
+  "8d7a5b02e2": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Research shows LLM knowledge graph extraction errors exhibit protagonist bias rather than acting as independent noise.",
+   "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798741899.5250182,
+   "url": "https://arxiv.org/abs/2612.47326",
+   "why": "Identifies systematic extraction biases for engineers building RAG or knowledge graphs."
   },
   "8d7b033f16": {
    "domain": "ai",
@@ -16956,6 +17061,21 @@
    "ts": 1798677023.427316,
    "url": "https://huggingface.co/papers/2612.37570",
    "why": "Directly impacts training efficiency and reasoning capabilities for complex agent tasks."
+  },
+  "9e05771b03": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Presents a framework for LLMs to iteratively improve search rules and algorithm development in the HiGHS mixed-integer programming solver.",
+   "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
+   "topics": [
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1798741899.5250182,
+   "url": "https://arxiv.org/abs/2612.47670",
+   "why": "Interesting application of LLMs optimizing high-performance production optimization code."
   },
   "9e301a2a19": {
    "domain": "ai",
@@ -18949,6 +19069,22 @@
    "ts": 1798690938.2715418,
    "url": "https://arxiv.org/abs/2612.45628",
    "why": "Relevant for evaluating automated curation and RAG novelty scoring."
+  },
+  "b44df0c948": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Introduces WoRV-0, a compact 9B vision-language model trained in simulation for native robot control with memory and reasoning.",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "topics": [
+    "llm-models",
+    "multimodal",
+    "agents"
+   ],
+   "ts": 1798741899.5250182,
+   "url": "https://huggingface.co/papers/2612.47164",
+   "why": "Demonstrates efficient small multimodal models achieving complex agentic control tasks."
   },
   "b46d12a8fa": {
    "domain": "ai",
@@ -22308,6 +22444,20 @@
    "ts": 1798613145.8393648,
    "url": "https://arxiv.org/abs/2612.45556",
    "why": "Showcases advanced agentic reasoning and validation patterns for technical workflows."
+  },
+  "d415fc49f8": {
+   "domain": "other",
+   "llm_score": 2.0,
+   "source": "TechCrunch AI",
+   "status": "pending",
+   "summary": "A consumer guide on how to disable Gemini AI pop-ups in Google Docs.",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "topics": [
+    "dev-tools"
+   ],
+   "ts": 1798741899.5250182,
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "why": "UI annoyance fix with no relevance to AI development or ecommerce."
   },
   "d4327896f5": {
    "domain": "other",
