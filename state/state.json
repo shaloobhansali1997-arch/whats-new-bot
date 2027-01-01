@@ -5143,6 +5143,21 @@
    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
    "why": "Regulatory and policy shifts affecting AI deployment in education."
   },
+  "2d8cc52cf1": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces the System-Specification Alignment Problem (SSAP) as a design framework for forming and assessing reliable artificial agents.",
+   "title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798827950.4956641,
+   "url": "https://arxiv.org/abs/2612.49639",
+   "why": "Provides foundational systems thinking for aligning agent competence with intended specifications."
+  },
   "2dd5cb59a3": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -8701,6 +8716,18 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
    "why": "Enterprise workflow automation tool release."
   },
+  "5149b68ba3": {
+   "domain": "other",
+   "llm_score": 5.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "A toy phone sold on Amazon was found to contain a hidden program that secretly checked in and sent text messages.",
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "topics": [],
+   "ts": 1798827950.4956641,
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "why": "Minor marketplace security and product safety issue."
+  },
   "515dc3851d": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -11052,6 +11079,21 @@
    "ts": 1797311392.7139225,
    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
    "why": "Consumer deployment milestones for Apple's device-level AI rollout."
+  },
+  "678537726a": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Proposes a qualification-based auditing framework where LLM agents earn authorization for infrastructure inspection by discovering hidden faults.",
+   "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1798827950.4956641,
+   "url": "https://arxiv.org/abs/2612.49412",
+   "why": "Addresses critical challenges in safely auditing autonomous AI agents in high-stakes systems."
   },
   "67aa6e5ef2": {
    "domain": "ai",
@@ -16558,6 +16600,21 @@
    "url": "https://huggingface.co/papers/2612.40502",
    "why": "Massively cuts long-context inference memory bottlenecks and hardware costs for builders."
   },
+  "953292800c": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Anthropic disclosed it unintentionally sent Claude user chat titles and location data to third-party fraud platform Sift for over two years.",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "topics": [
+    "policy-safety",
+    "ai-business"
+   ],
+   "ts": 1798827950.4956641,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "why": "Major privacy and data leakage failure by a frontier lab affecting user trust."
+  },
   "95555c4fae": {
    "domain": "ecommerce",
    "llm_score": 8.0,
@@ -21593,6 +21650,20 @@
    "url": "https://huggingface.co/papers/2612.41441",
    "why": "Assesses the reliability of video generation models under trajectory changes."
   },
+  "c6fd94d540": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "New state-level tech laws take effect, establishing transparency mandates for frontier AI models and restrictions on algorithmic feeds.",
+   "title": "Meet the new tech laws of 2027",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798827950.4956641,
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "why": "Highlights the evolving regulatory compliance landscape for AI deployment and platforms."
+  },
   "c787554bca": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -23516,6 +23587,21 @@
    "url": "https://arxiv.org/abs/2612.29698",
    "why": "Game theory exercise with minimal practical AI engineering relevance."
   },
+  "d9ceb4312b": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "AlignKG introduces an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs using marketing as a testbed.",
+   "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+   "topics": [
+    "research",
+    "ai-business"
+   ],
+   "ts": 1798827950.4956641,
+   "url": "https://arxiv.org/abs/2612.49363",
+   "why": "Demonstrates practical domain-specific knowledge graph construction for business applications."
+  },
   "d9de6819c0": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -23560,6 +23646,21 @@
    "ts": 1796665757.7199414,
    "url": "https://arxiv.org/abs/2612.06456",
    "why": "Addresses RAG reliability and evidence evaluation for agentic workflows."
+  },
+  "da0cc4a33f": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Uses a Markovian abstraction framework to quantify structural variation and uncertainty in LLM-generated reasoning traces across repeated stochastic inference.",
+   "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798827950.4956641,
+   "url": "https://arxiv.org/abs/2612.49431",
+   "why": "Offers methodology to evaluate prompt-induced structural uncertainty in model reasoning."
   },
   "da48763b7b": {
    "domain": "ai",
@@ -27139,6 +27240,36 @@
    "ts": 1797037435.156578,
    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
    "why": "Policy and regulatory challenges affecting top talent in national AI labs."
+  },
+  "fd1ba3256c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A study tests how open-weight LLM agents gather evidence and evaluate ambiguous electrical waveforms using various investigation protocols.",
+   "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798827950.4956641,
+   "url": "https://arxiv.org/abs/2612.49295",
+   "why": "Explores agentic behavior and evidence-gathering reliability in specialized domains."
+  },
+  "fd2a6a4be5": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers apply causal interventions to hidden states of open-weight LLMs to trace how questions shape inferences during reasoning tasks.",
+   "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798827950.4956641,
+   "url": "https://arxiv.org/abs/2612.49349",
+   "why": "Provides technical insight into internal LLM reasoning mechanisms."
   },
   "fd5314a234": {
    "domain": "ai",
