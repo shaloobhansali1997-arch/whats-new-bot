@@ -8890,6 +8890,21 @@
    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
    "why": "New model capability integrated directly into major consumer search infrastructure."
   },
+  "53f01f9d4d": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "ZizkaDB is evaluated as an agent-native compliance database meeting EU AI Act, DORA, and GDPR requirements for automated record keeping.",
+   "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1798786216.4750016,
+   "url": "https://arxiv.org/abs/2612.49247",
+   "why": "Essential compliance infrastructure for deploying autonomous AI agents in regulated enterprise environments."
+  },
   "540c742d3b": {
    "domain": "ecommerce",
    "llm_score": 5.0,
@@ -13251,6 +13266,22 @@
    "url": "https://huggingface.co/papers/2612.28590",
    "why": "Embodied AI research addressing simulation challenges across varied physical setups."
   },
+  "7a19a7d45a": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Assayer is an agent compiler designed for deploying tool-using LLM agents safely on edge devices through multi-layer compilation.",
+   "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1798786216.4750016,
+   "url": "https://arxiv.org/abs/2612.49335",
+   "why": "Directly addresses safety and reliability bottlenecks for edge-deployed tool-using AI agents."
+  },
   "7a211479a0": {
    "domain": "ai",
    "llm_score": 6.5,
@@ -14523,6 +14554,21 @@
    "ts": 1796755575.17012,
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
    "why": "Educational program announcement with limited technical depth."
+  },
+  "84c7dd9ab1": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "TokenDSP is a training-free prompt compression method using spectral residual and information-theoretic analysis to reduce inference cost and latency.",
+   "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1798786216.4750016,
+   "url": "https://arxiv.org/abs/2612.49230",
+   "why": "Crucial for reducing LLM inference costs and latency without heavy supervised classifiers."
   },
   "84da11aad7": {
    "domain": "ai",
@@ -25267,6 +25313,21 @@
    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
    "why": "Interesting agent capability case study, but lacks primary engineering documentation or benchmarks."
   },
+  "ed6442f42e": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Multi-Turn FlowBalance and FlowRL introduce outcome-grounded self-improvement frameworks for multi-turn reasoning agents.",
+   "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798786216.4750016,
+   "url": "https://huggingface.co/papers/2612.48151",
+   "why": "Advances self-improvement techniques for interactive agents operating over long execution histories."
+  },
   "ed76c0b96e": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -25311,6 +25372,21 @@
    "ts": 1796994681.6584733,
    "url": "https://huggingface.co/papers/2612.16984",
    "why": "Crucial benchmark for assessing advanced agentic capabilities in building core retrieval infrastructure."
+  },
+  "ed8be17efa": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "SLMCoach introduces context-adaptive LM-head caching with cross-turn reuse to optimize small language model inference on edge devices.",
+   "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+   "topics": [
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1798786216.4750016,
+   "url": "https://arxiv.org/abs/2612.49216",
+   "why": "Improves small language model inference efficiency by addressing memory and data-movement bottlenecks."
   },
   "edd33ae5f1": {
    "domain": "ai",
