@@ -3045,6 +3045,21 @@
    "url": "https://huggingface.co/papers/2612.39353",
    "why": "Advances self-improving agent architectures for autonomous task execution."
   },
+  "1cff4beda9": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "DofiAvatar is a cost-efficient multimodal avatar generation framework supporting real-time streaming with a 5B model.",
+   "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+   "topics": [
+    "multimodal",
+    "llm-models"
+   ],
+   "ts": 1798807049.3859463,
+   "url": "https://huggingface.co/papers/2612.47762",
+   "why": "Demonstrates efficient multimodal generation architectures for real-time deployment."
+  },
   "1d334f1fc6": {
    "domain": "other",
    "llm_score": 2.0,
@@ -6732,6 +6747,22 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
    "why": "Security regulation and foundational cryptography warning for builders."
   },
+  "3e1a63f970": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Self-Critic Reinforcement Learning trains language models to improve themselves by judging outputs against structured rubrics.",
+   "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+   "topics": [
+    "llm-models",
+    "agents",
+    "research"
+   ],
+   "ts": 1798807049.3859463,
+   "url": "https://arxiv.org/abs/2612.49345",
+   "why": "Advances self-improving LLMs without relying on external teacher models."
+  },
   "3e457bc640": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -8437,6 +8468,21 @@
    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
    "why": "Offers perspective on the practical impact of AI coding assistants."
   },
+  "4faffcd09e": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers show that chat templates can inflate reported reinforcement learning gains in math language models.",
+   "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798807049.3859463,
+   "url": "https://arxiv.org/abs/2612.49352",
+   "why": "Exposes evaluation artifacts in RLVR training for reasoning models."
+  },
   "4fd2cc89ad": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -8522,6 +8568,21 @@
    "ts": 1797913006.955046,
    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
    "why": "Major industry alignment moves shape the governance and safety landscape for frontier models."
+  },
+  "5093f817dc": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "CIMA is a new open-source toolkit integrating circuit discovery, causal validation, and mechanistic analysis workflows.",
+   "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
+   "topics": [
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1798807049.3859463,
+   "url": "https://arxiv.org/abs/2612.49266",
+   "why": "Provides a unified developer tool for mechanistic interpretability of language models."
   },
   "509cf7353f": {
    "domain": "ai",
@@ -11037,6 +11098,21 @@
    "url": "https://huggingface.co/papers/2612.29342",
    "why": "Optimizes inference latency for domain-specific robot control models."
   },
+  "67e14067cb": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "A retrospective study on Metaculus questions evaluates whether structured rationales improve LLM probability estimates.",
+   "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798807049.3859463,
+   "url": "https://arxiv.org/abs/2612.49225",
+   "why": "Assesses the reliability of structured prompting for forecasting tasks."
+  },
   "683e5dc1ea": {
    "domain": "ecommerce",
    "llm_score": 7.0,
@@ -12777,6 +12853,21 @@
    "ts": 1796690961.1897337,
    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
    "why": "General security funding announcement without direct AI or ecommerce focus."
+  },
+  "76b7fc4306": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "MedParity measures how clinical language models alter answers when irrelevant patient demographic details are added.",
+   "title": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity",
+   "topics": [
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1798807049.3859463,
+   "url": "https://arxiv.org/abs/2612.49387",
+   "why": "Highlights robustness issues and demographic sensitivity in specialized models."
   },
   "76c553220f": {
    "domain": "ecommerce",
@@ -16350,6 +16441,21 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
    "why": "Expands developer and consumer access to free desktop-level agentic automation tools."
   },
+  "943c3227d9": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "DreamOne uses video-only dreaming to improve world-action models for robotic task generalization.",
+   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798807049.3859463,
+   "url": "https://huggingface.co/papers/2612.51192",
+   "why": "Advances world-action models bridging video knowledge and robotic control."
+  },
   "943cb21e64": {
    "domain": "ai",
    "llm_score": 3.0,
@@ -17786,6 +17892,21 @@
    "url": "https://huggingface.co/papers/2612.20507",
    "why": "Improves serving efficiency and lowers inference costs for complex iterative LLM architectures."
   },
+  "a280e0ca91": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Reflex-RUA pairs a frontier vision-language model with a fast action policy to lower robot control latency and costs.",
+   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1798807049.3859463,
+   "url": "https://huggingface.co/papers/2612.47935",
+   "why": "Optimizes inference cost and performance for real-world multimodal agent systems."
+  },
   "a2b4c1d7b0": {
    "domain": "ecommerce",
    "llm_score": 6.5,
@@ -17875,6 +17996,21 @@
    "ts": 1797234715.3391435,
    "url": "https://arxiv.org/abs/2612.17804",
    "why": "Guides production deployment and scaling of enterprise agent fleets."
+  },
+  "a445a69c7d": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "RoboITT uses proactive and reactive takeovers to retrain vision-language-action policies from failed robot trials.",
+   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798807049.3859463,
+   "url": "https://huggingface.co/papers/2612.51119",
+   "why": "Improves robot learning efficiency from failures in closed-loop environments."
   },
   "a45748937c": {
    "domain": "ai",
@@ -26883,6 +27019,21 @@
    "ts": 1797942998.6132545,
    "url": "https://arxiv.org/abs/2612.31639",
    "why": "Potential to improve model training efficiency using existing, often ignored, interaction data."
+  },
+  "fbbb2646fe": {
+   "domain": "ai",
+   "llm_score": 5.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "This paper investigates shared drift in benchmarks generated and solved by LLM agents.",
+   "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+   "topics": [
+    "research",
+    "agents"
+   ],
+   "ts": 1798807049.3859463,
+   "url": "https://arxiv.org/abs/2612.49496",
+   "why": "Examines reliability issues in agent-generated evaluation environments."
   },
   "fbf963ccd1": {
    "domain": "ai",
