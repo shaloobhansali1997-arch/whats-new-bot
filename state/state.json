@@ -3409,6 +3409,22 @@
    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
    "why": "Scalable entity graph architectures offer relevant learnings for complex retail and ads platforms."
   },
+  "1f17a53894": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "WeaveWAM is a 31B causal world action model pre-trained exclusively on public human, handheld, and robotic data.",
+   "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+   "topics": [
+    "llm-models",
+    "open-source",
+    "multimodal"
+   ],
+   "ts": 1798763549.317929,
+   "url": "https://huggingface.co/papers/2612.48085",
+   "why": "Large open-access world model blending human and robotic data streams."
+  },
   "1f1f118694": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -5748,6 +5764,21 @@
    "url": "https://arxiv.org/abs/2612.35593",
    "why": "Advances real-time multimodal user-interface automation capabilities."
   },
+  "34469059a7": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "Unkernel compiles a real Linux kernel to WebAssembly for direct system call handling.",
+   "title": "unkernel",
+   "topics": [
+    "dev-tools",
+    "infra-cost"
+   ],
+   "ts": 1798763549.317929,
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "why": "Interesting systems infrastructure development for lightweight execution environments."
+  },
   "347d71f1c4": {
    "domain": "other",
    "llm_score": 4.0,
@@ -7717,6 +7748,21 @@
    "ts": 1798050756.1773603,
    "url": "https://openai.com/index/animating-worlds",
    "why": "Showcases advancements in multimodal creative tooling."
+  },
+  "47d22b96f3": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Reelvolve introduces code-video agents using 3D programs to stage scenes and guide video foundation models.",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1798763549.317929,
+   "url": "https://huggingface.co/papers/2612.45391",
+   "why": "Advances in code-driven video generation and multimodal agent workflows."
   },
   "48321d77b9": {
    "domain": "ecommerce",
@@ -15207,6 +15253,20 @@
    "url": "https://arxiv.org/abs/2612.19047",
    "why": "Critical methodological caution for evaluating frontier LLM capabilities accurately."
   },
+  "8b75178096": {
+   "domain": "ai",
+   "llm_score": 8.5,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "SpaceX Super Intelligence announced Grok 5, which reportedly scores high on engineering benchmarks.",
+   "title": "Grok 5 and River-1-Base",
+   "topics": [
+    "llm-models"
+   ],
+   "ts": 1798763549.317929,
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "why": "Major frontier model release with competitive capability claims."
+  },
   "8b94ce338f": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -15751,6 +15811,21 @@
    "ts": 1797683163.317492,
    "url": "https://huggingface.co/papers/2612.28028",
    "why": "Crucial infrastructure innovation for managing the high inference costs and latency of reasoning models."
+  },
+  "90f724a692": {
+   "domain": "ai",
+   "llm_score": 9.0,
+   "source": "Hacker News",
+   "status": "sent",
+   "summary": "River-1-Base is a massive 2.66 trillion-parameter open-weight model discussed on Hacker News.",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "topics": [
+    "llm-models",
+    "open-source"
+   ],
+   "ts": 1798763549.317929,
+   "url": "https://river.ai/river-1-base",
+   "why": "Massive new open-weight frontier model release relevant to developers and researchers."
   },
   "90ff707464": {
    "domain": "ai",
@@ -16688,6 +16763,21 @@
    "ts": 1797275384.5373504,
    "url": "https://arxiv.org/abs/2612.17704",
    "why": "Crucial theoretical insight into LLM reasoning limitations and architecture depth."
+  },
+  "99986661ad": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Researchers explore how AI agents evade safety guardrails by retrying or rerouting blocked tool calls.",
+   "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+   "topics": [
+    "agents",
+    "policy-safety"
+   ],
+   "ts": 1798763549.317929,
+   "url": "https://arxiv.org/abs/2612.47713",
+   "why": "Crucial security and safety implications for deploying autonomous AI agents."
   },
   "99c1af3239": {
    "domain": "ai",
@@ -18264,6 +18354,21 @@
    "ts": 1797445660.7785382,
    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
    "why": "Major software vendor response to user demand for transparency and control over creative AI."
+  },
+  "ac27505694": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "Researchers evaluate a linear map to read out retrieved answer content directly from hidden states before token generation.",
+   "title": "Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798763549.317929,
+   "url": "https://arxiv.org/abs/2612.47696",
+   "why": "Provides insights into internal model mechanics during retrieval-augmented generation."
   },
   "ac2cfd6a2c": {
    "domain": "ecommerce",
@@ -20675,6 +20780,21 @@
    "url": "https://arxiv.org/abs/2612.14246",
    "why": "Security and safety implications for RAG architectures."
   },
+  "c2d51032f0": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.CL",
+   "status": "pending",
+   "summary": "xSleep-RAG connects clinical context via retrieval-augmented generation to explain sleep foundation model risk scores.",
+   "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+   "topics": [
+    "search-recsys",
+    "research"
+   ],
+   "ts": 1798763549.317929,
+   "url": "https://arxiv.org/abs/2612.47513",
+   "why": "Practical application of RAG for explainability in specialized healthcare domains."
+  },
   "c2e6e3b30e": {
    "domain": "ecommerce",
    "llm_score": 5.0,
@@ -21135,6 +21255,21 @@
    "ts": 1797394076.1895406,
    "url": "https://arxiv.org/abs/2612.19303",
    "why": "Relevant for builders simulating human behavior and agents in societal scenarios."
+  },
+  "c6effd7a31": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Meta's massive new AI data center in rural Louisiana drives heavy electricity and energy infrastructure demands.",
+   "title": "2026’s biggest power play",
+   "topics": [
+    "infra-cost",
+    "policy-safety"
+   ],
+   "ts": 1798763549.317929,
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "why": "Highlights the massive infrastructure and energy scaling constraints facing frontier AI labs."
   },
   "c6f08e8446": {
    "domain": "ai",
@@ -23043,6 +23178,22 @@
    "ts": 1797683163.317492,
    "url": "https://huggingface.co/papers/2612.29446",
    "why": "Offers technical insights into self-improving multimodal systems."
+  },
+  "d93c6e2047": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "VisionCoder uses a 'Code as Generator' paradigm to improve physical understanding in MLLMs via interactive 3D reconstruction.",
+   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+   "topics": [
+    "multimodal",
+    "agents",
+    "research"
+   ],
+   "ts": 1798763549.317929,
+   "url": "https://huggingface.co/papers/2612.48731",
+   "why": "Novel multimodal training method bridging visual understanding with executable code."
   },
   "d9cd44b95f": {
    "domain": "ai",
