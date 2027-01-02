@@ -545,6 +545,22 @@
    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
    "why": "Political scrutiny of chipmakers with limited technical or builder relevance."
   },
+  "06cdbbbcfa": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Tikhonov adapters propose backpropagation-free adaptation of large language models via closed-form layer-wise residual branches solved from forward passes.",
+   "title": "Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
+   "topics": [
+    "research",
+    "infra-cost",
+    "dev-tools"
+   ],
+   "ts": 1798892850.3491223,
+   "url": "https://arxiv.org/abs/2612.49813",
+   "why": "Significantly lowers the memory and compute overhead of adapting language models."
+  },
   "06d65145c2": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -2573,6 +2589,21 @@
    "ts": 1798690938.2715418,
    "url": "https://arxiv.org/abs/2612.46053",
    "why": "Addresses core challenges in agent autonomy and self-improving software harnesses."
+  },
+  "18db1f58e6": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "This paper shows that offline evaluation of in-context agents using fixed histories can fail even when rankings appear reliable, because deployed agents must act in closed loops.",
+   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798892850.3491223,
+   "url": "https://huggingface.co/papers/2612.45616",
+   "why": "Crucial insights for reliably evaluating autonomous agents before real-world deployment."
   },
   "18ec4c3ba8": {
    "domain": "ai",
@@ -5615,6 +5646,21 @@
    "ts": 1797489394.4541695,
    "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
    "why": "Off-topic environmental and wildlife content."
+  },
+  "317b6133b5": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "DChord introduces schema-aware speculative decoding to accelerate structured generation for LLM agents and tool invocation workloads.",
+   "title": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
+   "topics": [
+    "dev-tools",
+    "llm-models"
+   ],
+   "ts": 1798892850.3491223,
+   "url": "https://arxiv.org/abs/2612.49951",
+   "why": "Improves inference efficiency and reduces latency for production tool-using agents."
   },
   "31933f54da": {
    "domain": "ai",
@@ -12218,6 +12264,21 @@
    "ts": 1796864999.4761295,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
    "why": "Government administrative use-case for AI tool deployment."
+  },
+  "6df598163a": {
+   "domain": "ai",
+   "llm_score": 6.5,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Formalizes prior exposure as membership of an address in a context to evaluate language model memory and retrieval under false denials.",
+   "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798892850.3491223,
+   "url": "https://arxiv.org/abs/2612.49257",
+   "why": "Provides theoretical grounding for context memory limitations and retrieval behaviors."
   },
   "6e041aacb5": {
    "domain": "ai",
@@ -20219,6 +20280,21 @@
    "url": "https://arxiv.org/abs/2612.17451",
    "why": "Advances methods for extracting reusable modular procedures from sequential agent logs."
   },
+  "b7d6206bf5": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Simon Willison",
+   "status": "pending",
+   "summary": "An essay reflecting on how modern coding models and imagination-class architectures have fundamentally changed software engineering definitions of 'trivial' problems.",
+   "title": "No more trivial problems",
+   "topics": [
+    "dev-tools",
+    "agents"
+   ],
+   "ts": 1798892850.3491223,
+   "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+   "why": "Reflects the shifting nature of software development tooling in the age of advanced LLMs."
+  },
   "b7d80ee06f": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -21144,6 +21220,21 @@
    "ts": 1797877798.2459974,
    "url": "https://arxiv.org/abs/2612.29963",
    "why": "Exposes novel security vulnerabilities in multimodal embodied AI deployments."
+  },
+  "c000bd5450": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "SCOPE is a training-free framework that uses constraint solvers to help LLM agents decide when to acquire more information and when to stop.",
+   "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798892850.3491223,
+   "url": "https://arxiv.org/abs/2612.50002",
+   "why": "Addresses core agentic efficiency and reasoning bottlenecks in information-seeking tasks."
   },
   "c03ac78212": {
    "domain": "ecommerce",
