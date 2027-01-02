@@ -220,6 +220,21 @@
    "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-30-2026",
    "why": "Keeps tabs on emerging software tools in the retail tech ecosystem."
   },
+  "028c8610c4": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Surveys speech, audio-visual, and embodied datasets for pretraining, detailing resource entries and predictive targets.",
+   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+   "topics": [
+    "multimodal",
+    "research"
+   ],
+   "ts": 1798914318.6204348,
+   "url": "https://huggingface.co/papers/2612.47699",
+   "why": "Catalogs foundational training data structures for multimodal intelligence."
+  },
   "030bc2c4c8": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -591,6 +606,21 @@
    "url": "https://arxiv.org/abs/2612.45800",
    "why": "Advances safe execution planning for tool-using agents facing ambiguous environments."
   },
+  "070dd80e1f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Proposes CIPS as a cheaper prefix-level scoring baseline for reinforcement learning with verifiable rewards, avoiding spurious context noise.",
+   "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+   "topics": [
+    "research",
+    "llm-models"
+   ],
+   "ts": 1798914318.6204348,
+   "url": "https://huggingface.co/papers/2612.36549",
+   "why": "Improves reasoning model training efficiency with better credit assignment."
+  },
   "073b68dd7f": {
    "domain": "ai",
    "llm_score": 7.5,
@@ -829,6 +859,21 @@
    "ts": 1797531987.903929,
    "url": "https://huggingface.co/papers/2612.21936",
    "why": "Relevant safety evaluation research for physical and embodied AI agent deployments."
+  },
+  "09dbbc9074": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces BatchBench, a GUI benchmark evaluating whether agents can adaptively batch actions and decide when to wait for new observations.",
+   "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
+   "topics": [
+    "agents",
+    "dev-tools"
+   ],
+   "ts": 1798914318.6204348,
+   "url": "https://arxiv.org/abs/2612.50070",
+   "why": "Evaluates crucial efficiency and timing for autonomous GUI agents."
   },
   "0a06fb406b": {
    "domain": "ai",
@@ -2619,6 +2664,21 @@
    "ts": 1797985739.754038,
    "url": "https://arxiv.org/abs/2612.32019",
    "why": "Practical alignment technique for controlling model behavior during generation."
+  },
+  "18fd5790a5": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Discussions show a 27B model running at 15 tokens per second on consumer hardware like an old Dell Optiplex.",
+   "title": "Old Dell Optiplex running 27B model at 15 tps",
+   "topics": [
+    "llm-models",
+    "infra-cost"
+   ],
+   "ts": 1798914318.6204348,
+   "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+   "why": "Highlights practical local inference performance improvements on modest hardware."
   },
   "1917646d70": {
    "domain": "ai",
@@ -9140,6 +9200,21 @@
    "url": "https://huggingface.co/papers/2612.48539",
    "why": "Advances open-weight multimodal agents handling complex 3D generation tasks."
   },
+  "530166595f": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Explores ontology world models to give LLM agents explicit, unified representations of their operating environments for better reliability.",
+   "title": "Ontology World Models",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798914318.6204348,
+   "url": "https://arxiv.org/abs/2612.50332",
+   "why": "Targets core reliability and environmental constraints for multi-step agent execution."
+  },
   "5325968aae": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -11015,6 +11090,20 @@
    "ts": 1797394076.1895406,
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
    "why": "Too high-level and focused on entertainment rather than core tech or commerce."
+  },
+  "65581a48e6": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Compares prompted model personas with human participants across matched situations to evaluate stability of expressed traits.",
+   "title": "Language model personas express traits despite attenuated person-situation dynamics",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798914318.6204348,
+   "url": "https://arxiv.org/abs/2612.50055",
+   "why": "Assesses behavioral consistency when using LLMs as human proxies."
   },
   "6577ca1e06": {
    "domain": "ai",
@@ -15342,6 +15431,21 @@
    "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
    "why": "Solves critical enterprise data governance and security hurdles for production AI agents."
   },
+  "871f6b6ce1": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Presents FD-ToolBench, a benchmark for full-duplex voice agents managing live tool calling and asynchronous results across conversations.",
+   "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+   "topics": [
+    "agents",
+    "multimodal"
+   ],
+   "ts": 1798914318.6204348,
+   "url": "https://arxiv.org/abs/2612.50110",
+   "why": "Addresses real-time tool execution capabilities for conversational agents."
+  },
   "87873746dd": {
    "domain": "ai",
    "llm_score": 8.0,
@@ -16184,6 +16288,20 @@
    "ts": 1798266604.3537085,
    "url": "https://huggingface.co/papers/2612.30876",
    "why": "Relevant research for advancing multimodal spatial understanding and vision models."
+  },
+  "8e82b1e506": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "Hacker News",
+   "status": "pending",
+   "summary": "Anthropic issued an apology following an incident where user chat and location data were inadvertently shared.",
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798914318.6204348,
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "why": "Major privacy and data security update involving a leading frontier lab."
   },
   "8e9429aaad": {
    "domain": "ai",
@@ -19585,6 +19703,21 @@
    "ts": 1798245016.3841512,
    "url": "https://arxiv.org/abs/2612.40302",
    "why": "Addresses agent memory persistence and security controls relevant to builders."
+  },
+  "b09d6c3ace": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Presents a human-in-the-loop methodology using multimodal LLMs for artifact-driven metadata schema development on institutional documents.",
+   "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+   "topics": [
+    "multimodal",
+    "dev-tools"
+   ],
+   "ts": 1798914318.6204348,
+   "url": "https://arxiv.org/abs/2612.49306",
+   "why": "Demonstrates practical document understanding and metadata bootstrapping."
   },
   "b0b2b282de": {
    "domain": "ai",
@@ -27801,6 +27934,20 @@
    "ts": 1796887947.32666,
    "url": "https://arxiv.org/abs/2612.13750",
    "why": "Provides a practical, cost-effective pattern for adapting smaller LLMs for enterprise support logs."
+  },
+  "fc86a7050e": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Argues that dataset distillation methods need consistency alongside accuracy to make foundation model training feasible.",
+   "title": "In Search of Lost Consistency in Dataset Distillation",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798914318.6204348,
+   "url": "https://huggingface.co/papers/2612.43762",
+   "why": "Examines data condensation limits for training foundation models."
   },
   "fc8f0cb170": {
    "domain": "ai",
