@@ -6255,6 +6255,21 @@
    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
    "why": "Regulatory actions and export controls impact AI infrastructure supply chains."
   },
+  "37c6a54e13": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Wsp-compiler is an open-source framework for deterministic weight-space programming that avoids LLMs or gradient descent.",
+   "title": "Weight-Space Programming as Compilation",
+   "topics": [
+    "dev-tools",
+    "open-source"
+   ],
+   "ts": 1798871390.8700778,
+   "url": "https://huggingface.co/papers/2612.46094",
+   "why": "Enables direct, reproducible manipulation of neural network weights as code."
+  },
   "37ef355da3": {
    "domain": "ai",
    "llm_score": 5.0,
@@ -8409,6 +8424,20 @@
    "url": "https://arxiv.org/abs/2612.25687",
    "why": "Directly impacts inference efficiency and memory management for long-form agentic workloads."
   },
+  "4dd6e534a7": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "CausalMix benchmarks hybrid causal discovery combining numerical data and large language model semantic priors.",
+   "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798871390.8700778,
+   "url": "https://huggingface.co/papers/2612.47348",
+   "why": "Incremental academic study on causal graph recovery methods."
+  },
   "4dfa9feace": {
    "domain": "ai",
    "llm_score": 6.0,
@@ -8904,6 +8933,20 @@
    "ts": 1797445660.7785382,
    "url": "https://arxiv.org/abs/2612.23488",
    "why": "New embedding models tailored for dense document search and retrieval."
+  },
+  "51d23a277c": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "The Verge AI",
+   "status": "pending",
+   "summary": "Plaud AI voice recorder announced a data breach where unauthorized parties may have accessed private audio recordings and summaries.",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "topics": [
+    "policy-safety"
+   ],
+   "ts": 1798871390.8700778,
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "why": "Important security and privacy warning regarding enterprise and consumer AI hardware tools."
   },
   "51dbd305d9": {
    "domain": "ai",
@@ -12234,6 +12277,21 @@
    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
    "why": "New messaging channel distribution for conversational AI agents."
   },
+  "6eb7115aa2": {
+   "domain": "ai",
+   "llm_score": 6.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "A new evaluation pipeline uses helper LLMs to discover covert group-conditional behaviors introduced by fine-tuning or prompting.",
+   "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+   "topics": [
+    "policy-safety",
+    "research"
+   ],
+   "ts": 1798871390.8700778,
+   "url": "https://arxiv.org/abs/2612.49353",
+   "why": "Addresses safety and alignment risks of hidden biased behavior in customized models."
+  },
   "6ec7e19a83": {
    "domain": "ai",
    "llm_score": 3.0,
@@ -13029,6 +13087,20 @@
    "ts": 1797311392.7139225,
    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
    "why": "High-level interview lacks concrete technical or ecommerce substance."
+  },
+  "766d014b7c": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Introduces CatPass, a physics-in-the-loop generative framework for heterogeneous catalyst discovery via kinetics pathways.",
+   "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+   "topics": [
+    "research"
+   ],
+   "ts": 1798871390.8700778,
+   "url": "https://huggingface.co/papers/2612.48191",
+   "why": "Specialized scientific material discovery rather than general LLM/ecommerce advancement."
   },
   "7672bfbc0b": {
    "domain": "ai",
@@ -13928,6 +14000,21 @@
    "ts": 1797234715.3391435,
    "url": "https://huggingface.co/papers/2612.16349",
    "why": "Optimizes efficiency for video generation architectures."
+  },
+  "7db7be0264": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Newtonometry benchmarks AI agents across 41 applied science and engineering tasks using complex multi-file folders and rigorous rubrics.",
+   "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798871390.8700778,
+   "url": "https://arxiv.org/abs/2612.49532",
+   "why": "Evaluates practical agent capabilities on complex, messy real-world engineering workflows."
   },
   "7dc10b1025": {
    "domain": "ai",
@@ -15685,6 +15772,22 @@
    "ts": 1798763549.317929,
    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
    "why": "Major frontier model release with competitive capability claims."
+  },
+  "8b94172297": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "SessionFarmer is an automated framework that converts raw conversational coding logs ('vibe coding') into executable SWE tasks.",
+   "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+   "topics": [
+    "agents",
+    "dev-tools",
+    "research"
+   ],
+   "ts": 1798871390.8700778,
+   "url": "https://huggingface.co/papers/2611.02440",
+   "why": "Provides reproducible developer benchmarks from real agent collaboration sessions."
   },
   "8b94ce338f": {
    "domain": "ai",
@@ -19569,6 +19672,21 @@
    "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
    "why": "Key logistics and fulfillment update from a major retail marketplace."
   },
+  "b2895feaf4": {
+   "domain": "ai",
+   "llm_score": 7.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Research shows that retrievable consolidated agent memory does not guarantee the stability of downstream decisions.",
+   "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798871390.8700778,
+   "url": "https://arxiv.org/abs/2612.49782",
+   "why": "Highlights critical memory reliability failure modes for production AI agents."
+  },
   "b2d85243ac": {
    "domain": "ai",
    "llm_score": 4.0,
@@ -20875,6 +20993,21 @@
    "ts": 1796879691.4240804,
    "url": "https://huggingface.co/papers/2612.13699",
    "why": "New benchmark testing multi-image visual tool use for agents."
+  },
+  "beab61504d": {
+   "domain": "ai",
+   "llm_score": 5.0,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Proposes a hierarchical block-size policy for diffusion large language models to improve multi-domain generalization.",
+   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+   "topics": [
+    "llm-models",
+    "research"
+   ],
+   "ts": 1798871390.8700778,
+   "url": "https://huggingface.co/papers/2612.47860",
+   "why": "Niche research into architectural efficiency for diffusion LLMs."
   },
   "beabcd4d73": {
    "domain": "ai",
@@ -26260,6 +26393,21 @@
    "ts": 1797101555.6399472,
    "url": "https://huggingface.co/papers/2612.17335",
    "why": "Too narrow or incremental for readers tracking core LLMs and retail systems."
+  },
+  "f09e2bd367": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "FullStackArena evaluates browser agents in dynamic, stateful web environments with asynchronous requests and real-time interactions.",
+   "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798871390.8700778,
+   "url": "https://arxiv.org/abs/2612.49404",
+   "why": "Tests agent performance against realistic, non-deterministic modern web architectures."
   },
   "f0fa39951e": {
    "domain": "ai",
