@@ -2661,6 +2661,21 @@
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "why": "No meaningful content provided."
   },
+  "19ea3914a6": {
+   "domain": "ai",
+   "llm_score": 7.5,
+   "source": "HF Daily Papers",
+   "status": "pending",
+   "summary": "Proposes Agentic World Optimization to adapt human-oriented environments to fit the constraints of AI agents.",
+   "title": "MetaEnv: Learning to Build an Agent-Native World",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798849767.8639755,
+   "url": "https://huggingface.co/papers/2612.39189",
+   "why": "Offers a fresh perspective on designing agent-native digital ecosystems and workflows."
+  },
   "19ec5b8992": {
    "domain": "ai",
    "llm_score": 7.0,
@@ -15321,6 +15336,21 @@
    "url": "https://arxiv.org/abs/2612.45692",
    "why": "Important practical guardrail tooling for secure business process automation via tool-using agents."
   },
+  "89a965eb3b": {
+   "domain": "ai",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Introduces a progress-aware action generation method to fix web agents' high failure rates caused by greedy reasoning.",
+   "title": "Progress-Aware Action Generation and Selection for Web Agents",
+   "topics": [
+    "agents",
+    "research"
+   ],
+   "ts": 1798849767.8639755,
+   "url": "https://arxiv.org/abs/2612.49652",
+   "why": "Crucial for building reliable web-navigation agents that track multi-step task execution."
+  },
   "89b592d257": {
    "domain": "other",
    "llm_score": 1.0,
@@ -22360,6 +22390,21 @@
    "ts": 1797597113.2795389,
    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
    "why": "Regulatory and geopolitical context affecting enterprise AI hardware supply chains."
+  },
+  "ce3831b229": {
+   "domain": "ecommerce",
+   "llm_score": 8.0,
+   "source": "arXiv cs.AI",
+   "status": "pending",
+   "summary": "Presents B-Alive, a training objective that prevents beam search from prematurely dropping target items in generative recommenders.",
+   "title": "Across the Beam, Along the Path: Learning to Survive Beam Search in Generative Recommendation",
+   "topics": [
+    "search-recsys",
+    "research"
+   ],
+   "ts": 1798849767.8639755,
+   "url": "https://arxiv.org/abs/2612.49878",
+   "why": "Directly improves generative recommendation and retrieval accuracy in ecommerce discovery systems."
   },
   "ce505b0728": {
    "domain": "ai",
